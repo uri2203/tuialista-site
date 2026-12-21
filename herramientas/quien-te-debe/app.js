@@ -11,9 +11,9 @@
   "use strict";
 
   var CONFIG = {
-    // Endpoint que guarda SOLO {correo, acepta_correos, ...}. Vacío = no se envía nada.
-    // Debe estar permitido en connect-src de la CSP de index.html.
-    leadsEndpoint: "",
+    // Ruta del núcleo que guarda SOLO {correo, acepta_correos, fuente} (uri2203/tuialista,
+    // POST /api/leads). Vacío = no se envía nada. Debe estar en connect-src de la CSP.
+    leadsEndpoint: "https://tuialista-xrtd.onrender.com/api/leads",
     fuente: "quien-te-debe",
     textoCasilla: "Quiero recibir consejos de cobranza y novedades de TuIAlista por correo. Me puedo dar de baja cuando quiera.",
     avisoUrl: "/legal/privacidad/",
@@ -374,10 +374,8 @@
     registrarCorreo({
       correo: correo,
       acepta_correos: $("optin").checked,
-      texto_casilla: CONFIG.textoCasilla,
-      aviso_privacidad: CONFIG.avisoUrl,
       fuente: CONFIG.fuente,
-      idioma: "es"
+      website: $("website").value // campo trampa: las personas no lo ven
     }).then(function () {
       try { localStorage.setItem(CONFIG.claveDesbloqueo, "1"); } catch (e) {}
       btn.disabled = false;
