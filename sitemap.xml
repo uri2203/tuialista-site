@@ -8,6 +8,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tuialista.com/"/>
   </url>
   <url>
+    <loc>https://tuialista.com/herramientas/quien-te-debe/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://tuialista.com/herramientas/quien-te-debe/"/>
+  </url>
+  <url>
     <loc>https://tuialista.com/afiliados/</loc>
     <lastmod>2026-08-06</lastmod>
     <changefreq>weekly</changefreq>

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Esta política es la garantía técnica de que los XML no salen del navegador:
+     la página solo puede conectarse a Plausible (visitas) y al servidor de TuIAlista
+     (solo para guardar el correo si el usuario lo deja). -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://plausible.io; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://plausible.io https://tuialista-xrtd.onrender.com; form-action 'self'; base-uri 'self'; object-src 'none'; worker-src 'none'; frame-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Descubre quién te debe: cuentas por cobrar desde tus XML de CFDI, gratis — TuIAlista</title>
+<meta name="description" content="Sube los XML de tus facturas (CFDI 3.3 y 4.0) y ve al momento cuánto te debe cada cliente y desde cuándo: PUE y PPD, complementos de pago cruzados por UUID y antigüedad de saldos. Gratis y sin subir tus archivos.">
+<link rel="canonical" href="https://tuialista.com/herramientas/quien-te-debe/">
+<meta property="og:title" content="Descubre quién te debe — cuentas por cobrar desde tus XML de CFDI">
+<meta property="og:description" content="Gratis. Tus XML se leen en tu navegador y no se suben a ningún servidor.">
+<meta property="og:url" content="https://tuialista.com/herramientas/quien-te-debe/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://tuialista.com/assets/img/icon-512.png">
+<meta property="og:site_name" content="TuIAlista">
+<meta property="og:locale" content="es_MX">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Descubre quién te debe","url":"https://tuialista.com/herramientas/quien-te-debe/","applicationCategory":"BusinessApplication","operatingSystem":"Navegador web","inLanguage":"es-MX","offers":{"@type":"Offer","price":"0","priceCurrency":"MXN"},"publisher":{"@type":"Organization","name":"TuIAlista","url":"https://tuialista.com"}}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script defer data-domain="tuialista.com" src="https://plausible.io/js/script.js"></script>
+<style>
+:root{--steel-900:#0f1922;--steel-700:#1f3543;--paper:#f5f6f4;--paper-2:#eceee9;--ink:#0f1922;--muted:#5a6b73;--signal:#e8821e;--signal-dim:#c46a12;--line:#d4d8d2;--ok:#1d9e75;--rojo:#c0392b;--card:#fff}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;letter-spacing:-.02em;line-height:1.1}
+a{color:var(--signal-dim)}
+header{position:sticky;top:0;background:rgba(245,246,244,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+.nav{max-width:1040px;margin:0 auto;padding:0 24px;height:60px;display:flex;align-items:center;justify-content:space-between}
+.nav a.back{color:var(--muted);text-decoration:none;font-size:14px}
+main{max-width:1040px;margin:0 auto;padding:36px 24px 80px}
+.eyebrow{display:inline-block;font-size:12.5px;font-weight:600;color:var(--signal-dim);background:rgba(232,130,30,.1);padding:5px 12px;border-radius:6px;margin-bottom:16px}
+h1{font-size:clamp(34px,5vw,52px);margin-bottom:14px}
+.lead{font-size:18px;color:var(--muted);max-width:60ch;margin-bottom:18px}
+.trust{display:flex;gap:20px;flex-wrap:wrap;font-size:14px;color:var(--muted);margin-bottom:28px}
+.trust span::before{content:"✓ ";color:var(--ok);font-weight:700}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;margin-bottom:22px}
+.zona{border:2px dashed var(--line);border-radius:12px;padding:34px 20px;text-align:center;transition:.15s;background:var(--paper)}
+.zona.encima{border-color:var(--signal);background:rgba(232,130,30,.06)}
+.zona p{color:var(--muted);margin-bottom:16px}
+.zona strong{color:var(--ink);font-size:17px;display:block;margin-bottom:4px}
+.btn{font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:15px;padding:11px 20px;border-radius:8px;border:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;text-decoration:none;transition:.15s}
+.btn-solid{background:var(--steel-900);color:var(--paper)}
+.btn-solid:hover{background:var(--steel-700)}
+.btn-signal{background:var(--signal);color:#1a1206}
+.btn-signal:hover{background:var(--signal-dim)}
+.btn-ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--steel-700)}
+.btn:disabled{opacity:.6;cursor:wait}
+.fila{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.opciones{display:flex;gap:22px;flex-wrap:wrap;margin-top:18px;font-size:14px;color:var(--muted);align-items:center}
+.opciones label{display:flex;gap:8px;align-items:center}
+input[type=date],select,input[type=email]{font:inherit;font-size:14.5px;border:1px solid var(--line);border-radius:7px;padding:7px 10px;background:#fff;color:var(--ink)}
+.progreso{margin-top:14px;font-size:14px;color:var(--muted);min-height:1.4em}
+.progreso.error{color:var(--rojo)}
+.privacidad{background:var(--steel-900);color:#dfe5e8;border-radius:14px;padding:22px 24px;margin-bottom:22px}
+.privacidad h2{font-size:19px;color:#fff;margin-bottom:8px}
+.privacidad ul{margin-left:20px;font-size:14.5px}
+.privacidad li{margin:5px 0}
+.privacidad code{background:rgba(255,255,255,.1);padding:1px 5px;border-radius:4px;font-size:13px}
+.res-cab{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:16px;align-items:baseline}
+.res-cab h2{font-size:24px}
+.res-cab span{color:var(--muted);font-size:14px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:22px}
+.kpi{background:var(--paper);border-radius:10px;padding:14px 16px}
+.kpi b{display:block;font-family:'Space Grotesk';font-size:26px;letter-spacing:-.02em}
+.kpi span{font-size:13px;color:var(--muted)}
+.kpi.rojo b{color:var(--rojo)}
+@media(max-width:760px){.kpis{grid-template-columns:repeat(2,1fr)}}
+.tramo{display:grid;grid-template-columns:110px 1fr 130px;gap:12px;align-items:center;font-size:14px;margin:7px 0}
+.t-barra{height:12px;background:var(--paper-2);border-radius:6px;overflow:hidden}
+.t-barra i{display:block;height:100%;border-radius:6px}
+.t-ok{background:var(--ok)}.t-ambar{background:var(--signal)}.t-rojo{background:var(--rojo)}
+.t-val{text-align:right;font-variant-numeric:tabular-nums}
+h3{font-size:17px;margin:24px 0 10px}
+.tabla{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:12.5px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.03em}
+td small{display:block;color:var(--muted);font-size:12px}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+td.rojo{color:var(--rojo);font-weight:600}
+.nota{font-size:13.5px;color:var(--muted);margin-top:10px}
+.leido{font-size:13.5px;color:var(--muted);margin:6px 0 0 20px}
+.descarga{background:var(--paper);border-radius:12px;padding:20px;margin-top:24px}
+.descarga h3{margin-top:0}
+.descarga form{display:grid;gap:12px;max-width:560px}
+.descarga input[type=email]{width:100%;font-size:15px;padding:10px 12px}
+.casilla{display:flex;gap:10px;font-size:14px;align-items:flex-start}
+.casilla input{margin-top:4px}
+.legal{font-size:12.5px;color:var(--muted)}
+.cta{background:linear-gradient(135deg,#16242f,#1f3543);color:#e6e9e7;border-radius:14px;padding:28px;display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:22px}
+.cta h2{color:#fff;font-size:24px;margin-bottom:6px}
+.cta p{max-width:56ch;color:#c4ced3}
+.faq details{border-bottom:1px solid var(--line);padding:12px 0}
+.faq summary{cursor:pointer;font-weight:600}
+.faq p,.faq ul{margin-top:8px;color:#243541;font-size:14.5px}
+.faq ul{margin-left:20px}
+footer{background:var(--steel-900);color:#aeb8bd;text-align:center;padding:24px;font-size:13px}
+footer a{color:#cdd5d9;text-decoration:none}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header><div class="nav"><a href="/"><img src="/assets/img/logo.png" alt="TuIAlista" height="48" style="display:block"></a><a class="back" href="/">← Ir a TuIAlista</a></div></header>
+<main>
+  <span class="eyebrow">Herramienta gratis · para despachos contables y pymes</span>
+  <h1>Descubre quién te debe</h1>
+  <p class="lead">Sube los XML de las facturas que emitiste y en segundos ves cuánto te debe cada cliente y desde hace cuánto. Cruzamos tus complementos de pago contra cada factura por su UUID.</p>
+  <div class="trust"><span>Tus XML no salen de tu computadora</span><span>Sin crear cuenta</span><span>CFDI 3.3 y 4.0</span></div>
+
+  <section class="card" aria-labelledby="t-subir">
+    <h2 id="t-subir" style="font-size:20px;margin-bottom:14px">1. Sube tus XML</h2>
+    <div class="zona" id="zona">
+      <strong>Arrastra aquí tu carpeta de XML (o el .zip que bajaste del SAT)</strong>
+      <p>Incluye las facturas y los complementos de pago. Si mezclas emitidas y recibidas, no pasa nada: solo cuentan las que emitiste.</p>
+      <div class="fila">
+        <button type="button" class="btn btn-signal" id="btn-carpeta">Elegir carpeta</button>
+        <button type="button" class="btn btn-ghost" id="btn-archivos">Elegir archivos .xml o .zip</button>
+      </div>
+      <input type="file" id="in-carpeta" webkitdirectory directory multiple hidden>
+      <input type="file" id="in-archivos" accept=".xml,.zip,text/xml,application/xml,application/zip" multiple hidden>
+    </div>
+    <div class="opciones">
+      <label>Fecha de corte <input type="date" id="corte"></label>
+      <label id="caja-rfc" hidden>Empresa <select id="sel-rfc"></select></label>
+    </div>
+    <div class="progreso" id="progreso" role="status" aria-live="polite"></div>
+  </section>
+
+  <section class="privacidad" aria-labelledby="t-priv">
+    <h2 id="t-priv">Tus archivos no se suben a ningún lado</h2>
+    <ul>
+      <li>Esta página lee los XML dentro de tu navegador. No se envían a TuIAlista, a ningún servidor ni a ninguna inteligencia artificial.</li>
+      <li>El reporte en Excel también se arma aquí mismo, en tu computadora.</li>
+      <li>Compruébalo: abre la página, desconecta el internet y sube tus archivos. Funciona igual.</li>
+      <li>Para quien quiera revisarlo a fondo: la página trae una política de seguridad (<code>Content-Security-Policy</code>) que solo le permite conectarse a Plausible, para contar visitas sin cookies, y a nuestro servidor, solo para guardar tu correo si lo dejas.</li>
+    </ul>
+  </section>
+
+  <section class="card" id="resultados" hidden aria-labelledby="t-res">
+    <div class="res-cab"><h2 id="t-res">2. Esto te deben</h2><span><span id="r-empresa"></span> · corte al <span id="r-corte"></span></span></div>
+    <div class="kpis">
+      <div class="kpi"><b id="k-total">—</b><span>Total por cobrar (MXN)</span></div>
+      <div class="kpi rojo"><b id="k-90">—</b><span>Con más de 90 días</span></div>
+      <div class="kpi"><b id="k-clientes">—</b><span>Clientes con saldo</span></div>
+      <div class="kpi"><b id="k-facturas">—</b><span>Facturas PPD con saldo</span></div>
+    </div>
+    <h3>Antigüedad de saldos</h3>
+    <div id="tramos"></div>
+    <p class="nota">Los días se cuentan desde la fecha de cada factura, porque el XML no trae fecha de vencimiento. Si das crédito a 30 días, lo de 0 a 30 días todavía no vence.</p>
+
+    <h3>Los clientes que más te deben</h3>
+    <div class="tabla"><table>
+      <thead><tr><th>Cliente</th><th class="n">0-30</th><th class="n">31-60</th><th class="n">61-90</th><th class="n">90+</th><th class="n">Total</th></tr></thead>
+      <tbody id="tabla-clientes"></tbody>
+    </table></div>
+    <p class="nota" id="mas-clientes"></p>
+
+    <h3>Qué leímos</h3>
+    <ul class="leido" id="leido"></ul>
+    <p class="nota" id="revisar"></p>
+
+    <div class="descarga">
+      <h3>3. Baja el reporte completo en Excel</h3>
+      <p class="nota" style="margin:0 0 12px">Todos tus clientes, cada factura con su saldo, los pagos aplicados y la lista de cosas por revisar. También en CSV.</p>
+      <form id="form-correo" novalidate>
+        <label for="correo" style="font-size:14px;font-weight:600">Tu correo</label>
+        <input type="email" id="correo" name="correo" autocomplete="email" placeholder="tu@despacho.mx" required>
+        <label class="casilla"><input type="checkbox" id="optin" name="optin"><span id="txt-casilla"></span></label>
+        <p class="legal">Usamos tu correo para darte la descarga y, solo si marcas la casilla, para mandarte correos. Lo que subiste y el reporte no se envían. Consulta el <a href="/legal/privacidad/" target="_blank" rel="noopener">aviso de privacidad</a>.</p>
+        <div><button type="submit" class="btn btn-solid" id="btn-correo">Desbloquear descarga</button></div>
+      </form>
+      <div class="fila" id="botones-descarga" hidden style="justify-content:flex-start">
+        <button type="button" class="btn btn-solid" id="btn-excel">Bajar Excel</button>
+        <button type="button" class="btn btn-ghost" id="btn-csv">Bajar CSV (facturas con saldo)</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" aria-labelledby="t-cta">
+    <div>
+      <h2 id="t-cta">¿Quieres esto cada semana sin armarlo a mano?</h2>
+      <p>Cobranza y pagos de TuIAlista revisa tus XML en tu computadora, te dice a quién cobrarle primero y qué complementos de pago te faltan. Tus datos se quedan contigo.</p>
+    </div>
+    <a class="btn btn-signal" href="/catalogo/">Conoce Cobranza y pagos</a>
+  </section>
+
+  <section class="card faq" aria-labelledby="t-faq">
+    <h2 id="t-faq" style="font-size:20px;margin-bottom:6px">Qué lee y qué no</h2>
+    <details><summary>¿Qué facturas cuentan?</summary>
+      <p>Solo los CFDI de ingreso que emitió tu RFC. Si en la carpeta hay de varias empresas, eliges cuál revisar. Los CFDI recibidos, de nómina y de traslado no cuentan.</p></details>
+    <details><summary>¿Cómo sabe qué sigue pendiente?</summary>
+      <ul>
+        <li>Las facturas <b>PUE</b> se toman como pagadas al emitirse.</li>
+        <li>A cada factura <b>PPD</b> se le restan los pagos de sus complementos de pago (REP 1.0 y 2.0), buscándola por su UUID.</li>
+        <li>También se restan las notas de crédito, devoluciones y aplicaciones de anticipo que la relacionan.</li>
+        <li>Si un CFDI sustituyó a otro (relación 04), el viejo ya no cuenta.</li>
+      </ul></details>
+    <details><summary>¿Y las facturas canceladas?</summary>
+      <p>El XML no dice si una factura se canceló ante el SAT. Si subes canceladas, aparecen como saldo pendiente. Quítalas de la carpeta o revisa su estatus en el portal del SAT antes de cobrar.</p></details>
+    <details><summary>¿Facturas en dólares u otra moneda?</summary>
+      <p>El saldo se muestra en su moneda y se pasa a pesos con el tipo de cambio que trae la propia factura. No es el tipo de cambio de hoy.</p></details>
+    <details><summary>¿Qué hago si falta un pago?</summary>
+      <p>El reporte trae una hoja «Revisar» con los complementos de pago de facturas que no subiste, las notas de crédito que no se pudieron aplicar y los casos donde el último complemento dice un saldo distinto. Casi siempre significa que falta un XML en la carpeta.</p></details>
+    <details><summary>¿Cuántos archivos aguanta?</summary>
+      <p>Miles. Todo depende de tu computadora, porque el trabajo lo hace tu navegador. Funciona en Chrome, Edge, Firefox y Safari recientes.</p></details>
+  </section>
+</main>
+<footer>&copy; <span id="y"></span> TuIAlista &middot; <a href="/">Inicio</a> &middot; <a href="/soporte/">Soporte</a> &middot; <a href="/legal/privacidad/">Aviso de privacidad</a> &middot; <a href="/legal/terminos/">Términos</a></footer>
+<script src="cartera.js"></script>
+<script src="zip.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
