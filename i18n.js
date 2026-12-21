@@ -1,7 +1,7 @@
 // TuIAlista — Sistema multi-idioma (i18n)
 const I18N = {
   es: {
-    "nav.how":"Cómo funciona","nav.agents":"Agentes","nav.pricing":"Precios","nav.affiliates":"Afiliados","nav.enter":"Entrar","nav.support":"Soporte",
+    "nav.how":"Cómo funciona","nav.agents":"Agentes","nav.pricing":"Precios","nav.affiliates":"Afiliados","nav.enter":"Entrar","nav.support":"Soporte","nav.download":"Descargar",
     "hero.eyebrow":"IA LOCAL · TUS DATOS NUNCA SALEN",
     "hero.lead":"No es otro chatbot en la nube. Son agentes que corren en tu propio equipo, operan tus sistemas y archivos, y mantienen tus datos donde deben estar: contigo.",
     "hero.cta_main":"Ver los agentes","hero.cta_alt":"Cómo funciona",
@@ -58,7 +58,7 @@ const I18N = {
     "price.month":"/ mes",
     "price.from":"Desde",
     "pricing.p1_title":"Licencia mensual, sin ataduras",
-    "pricing.p1_text":"Eliges los agentes que necesitas y pagas solo por esos. Cada uno tiene 7 días de prueba. Cancela cuando quieras desde tu panel.",
+    "pricing.p1_text":"Eliges los agentes que necesitas y pagas solo por esos. Cada uno tiene 7 días de prueba: hoy no se te cobra y el primer cargo llega al día 8. El precio que ves es el total, sin cargos extra. Cancela cuando quieras desde tu panel.",
     "pricing.p1_cta":"Empezar prueba gratis",
     "pricing.p2_title":"Gana vendiendo TuIAlista",
     "pricing.p2_text":"Programa de afiliados con comisión recurrente cada mes que tu cliente siga activo. Te damos el material; tú compartes tu enlace.",
@@ -68,7 +68,7 @@ const I18N = {
     "final.cta":"Ver los agentes"
   },
   en: {
-    "nav.how":"How it works","nav.agents":"Agents","nav.pricing":"Pricing","nav.affiliates":"Affiliates","nav.enter":"Sign in","nav.support":"Support",
+    "nav.how":"How it works","nav.agents":"Agents","nav.pricing":"Pricing","nav.affiliates":"Affiliates","nav.enter":"Sign in","nav.support":"Support","nav.download":"Download",
     "hero.eyebrow":"LOCAL AI · YOUR DATA NEVER LEAVES",
     "hero.lead":"Not another cloud chatbot. These are agents that run on your own machine, operate your systems and files, and keep your data where it belongs: with you.",
     "hero.cta_main":"See the agents","hero.cta_alt":"How it works",
@@ -125,7 +125,7 @@ const I18N = {
     "price.month":"/ mo",
     "price.from":"From",
     "pricing.p1_title":"Monthly license, no strings attached",
-    "pricing.p1_text":"Choose the agents you need and pay only for those. Each has a 7-day trial. Cancel anytime from your dashboard.",
+    "pricing.p1_text":"Choose the agents you need and pay only for those. Each has a 7-day trial: nothing is charged today and the first charge comes on day 8. The price you see is the total, no extra fees. Cancel anytime from your dashboard.",
     "pricing.p1_cta":"Start free trial",
     "pricing.p2_title":"Earn by selling TuIAlista",
     "pricing.p2_text":"Affiliate program with a recurring commission every month your customer stays active. We give you the material; you share your link.",
@@ -135,7 +135,7 @@ const I18N = {
     "final.cta":"See the agents"
   },
   pt: {
-    "nav.how":"Como funciona","nav.agents":"Agentes","nav.pricing":"Preços","nav.affiliates":"Afiliados","nav.enter":"Entrar","nav.support":"Suporte",
+    "nav.how":"Como funciona","nav.agents":"Agentes","nav.pricing":"Preços","nav.affiliates":"Afiliados","nav.enter":"Entrar","nav.support":"Suporte","nav.download":"Baixar",
     "hero.eyebrow":"IA LOCAL · SEUS DADOS NUNCA SAEM",
     "hero.lead":"Não é mais um chatbot na nuvem. São agentes que rodam no seu próprio equipamento, operam seus sistemas e arquivos, e mantêm seus dados onde devem estar: com você.",
     "hero.cta_main":"Ver os agentes","hero.cta_alt":"Como funciona",
@@ -192,7 +192,7 @@ const I18N = {
     "price.month":"/ mês",
     "price.from":"A partir de",
     "pricing.p1_title":"Licença mensal, sem amarras",
-    "pricing.p1_text":"Você escolhe os agentes que precisa e paga só por eles. Cada um tem 7 dias de teste. Cancele quando quiser pelo seu painel.",
+    "pricing.p1_text":"Você escolhe os agentes que precisa e paga só por eles. Cada um tem 7 dias de teste: hoje nada é cobrado e a primeira cobrança chega no dia 8. O preço que você vê é o total, sem taxas extras. Cancele quando quiser pelo seu painel.",
     "pricing.p1_cta":"Começar teste grátis",
     "pricing.p2_title":"Ganhe vendendo a TuIAlista",
     "pricing.p2_text":"Programa de afiliados com comissão recorrente a cada mês que o seu cliente continuar ativo. Damos o material; você compartilha o seu link.",
@@ -202,7 +202,7 @@ const I18N = {
     "final.cta":"Ver os agentes"
   },
   fr: {
-    "nav.how":"Comment ça marche","nav.agents":"Agents","nav.pricing":"Tarifs","nav.affiliates":"Affiliés","nav.enter":"Se connecter","nav.support":"Support",
+    "nav.how":"Comment ça marche","nav.agents":"Agents","nav.pricing":"Tarifs","nav.affiliates":"Affiliés","nav.enter":"Se connecter","nav.support":"Support","nav.download":"Télécharger",
     "hero.eyebrow":"IA LOCALE · VOS DONNÉES NE SORTENT JAMAIS",
     "hero.lead":"Ce n'est pas un énième chatbot dans le cloud. Ce sont des agents qui s'exécutent sur votre propre machine, pilotent vos systèmes et vos fichiers, et gardent vos données là où elles doivent être : chez vous.",
     "hero.cta_main":"Voir les agents","hero.cta_alt":"Comment ça marche",
@@ -259,7 +259,7 @@ const I18N = {
     "price.month":"/ mois",
     "price.from":"À partir de",
     "pricing.p1_title":"Licence mensuelle, sans engagement",
-    "pricing.p1_text":"Choisissez les agents dont vous avez besoin et ne payez que ceux-là. Chacun a 7 jours d'essai. Résiliez quand vous voulez depuis votre tableau de bord.",
+    "pricing.p1_text":"Choisissez les agents dont vous avez besoin et ne payez que ceux-là. Chacun a 7 jours d'essai : rien n'est prélevé aujourd'hui et le premier prélèvement arrive le 8e jour. Le prix affiché est le total, sans frais supplémentaires. Résiliez quand vous voulez depuis votre tableau de bord.",
     "pricing.p1_cta":"Commencer l'essai gratuit",
     "pricing.p2_title":"Gagnez en vendant TuIAlista",
     "pricing.p2_text":"Programme d'affiliation avec une commission récurrente chaque mois où votre client reste actif. Nous fournissons le matériel ; vous partagez votre lien.",
@@ -269,7 +269,7 @@ const I18N = {
     "final.cta":"Voir les agents"
   },
   de: {
-    "nav.how":"Wie es funktioniert","nav.agents":"Agenten","nav.pricing":"Preise","nav.affiliates":"Partner","nav.enter":"Anmelden","nav.support":"Support",
+    "nav.how":"Wie es funktioniert","nav.agents":"Agenten","nav.pricing":"Preise","nav.affiliates":"Partner","nav.enter":"Anmelden","nav.support":"Support","nav.download":"Herunterladen",
     "hero.eyebrow":"LOKALE KI · IHRE DATEN VERLASSEN SIE NIE",
     "hero.lead":"Kein weiterer Chatbot in der Cloud. Das sind Agenten, die auf Ihrem eigenen Gerät laufen, Ihre Systeme und Dateien bedienen und Ihre Daten dort halten, wo sie hingehören: bei Ihnen.",
     "hero.cta_main":"Agenten ansehen","hero.cta_alt":"Wie es funktioniert",
@@ -326,7 +326,7 @@ const I18N = {
     "price.month":"/ Monat",
     "price.from":"Ab",
     "pricing.p1_title":"Monatliche Lizenz, ohne Bindung",
-    "pricing.p1_text":"Wählen Sie die Agenten, die Sie brauchen, und zahlen Sie nur für diese. Jeder hat 7 Tage Testphase. Kündigen Sie jederzeit über Ihr Dashboard.",
+    "pricing.p1_text":"Wählen Sie die Agenten, die Sie brauchen, und zahlen Sie nur für diese. Jeder hat 7 Tage Testphase: Heute wird nichts abgebucht, die erste Abbuchung erfolgt am 8. Tag. Der angezeigte Preis ist der Gesamtpreis, ohne Zusatzkosten. Kündigen Sie jederzeit über Ihr Dashboard.",
     "pricing.p1_cta":"Kostenlos testen",
     "pricing.p2_title":"Verdienen Sie mit dem Verkauf von TuIAlista",
     "pricing.p2_text":"Partnerprogramm mit wiederkehrender Provision für jeden Monat, in dem Ihr Kunde aktiv bleibt. Wir liefern das Material; Sie teilen Ihren Link.",
@@ -336,7 +336,7 @@ const I18N = {
     "final.cta":"Agenten ansehen"
   },
   it: {
-    "nav.how":"Come funziona","nav.agents":"Agenti","nav.pricing":"Prezzi","nav.affiliates":"Affiliati","nav.enter":"Accedi","nav.support":"Assistenza",
+    "nav.how":"Come funziona","nav.agents":"Agenti","nav.pricing":"Prezzi","nav.affiliates":"Affiliati","nav.enter":"Accedi","nav.support":"Assistenza","nav.download":"Scarica",
     "hero.eyebrow":"IA LOCALE · I TUOI DATI NON ESCONO MAI",
     "hero.lead":"Non è l'ennesimo chatbot nel cloud. Sono agenti che girano sul tuo dispositivo, gestiscono i tuoi sistemi e file, e mantengono i tuoi dati dove devono stare: con te.",
     "hero.cta_main":"Vedi gli agenti","hero.cta_alt":"Come funziona",
@@ -393,7 +393,7 @@ const I18N = {
     "price.month":"/ mese",
     "price.from":"Da",
     "pricing.p1_title":"Licenza mensile, senza vincoli",
-    "pricing.p1_text":"Scegli gli agenti che ti servono e paghi solo quelli. Ognuno ha 7 giorni di prova. Annulla quando vuoi dal tuo pannello.",
+    "pricing.p1_text":"Scegli gli agenti che ti servono e paghi solo quelli. Ognuno ha 7 giorni di prova: oggi non paghi nulla e il primo addebito arriva l'8° giorno. Il prezzo che vedi è il totale, senza costi extra. Annulla quando vuoi dal tuo pannello.",
     "pricing.p1_cta":"Inizia la prova gratuita",
     "pricing.p2_title":"Guadagna vendendo TuIAlista",
     "pricing.p2_text":"Programma di affiliazione con commissione ricorrente ogni mese in cui il tuo cliente resta attivo. Ti diamo il materiale; tu condividi il tuo link.",
