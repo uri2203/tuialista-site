@@ -80,7 +80,8 @@
       <li id="step3">Descarga el agente e ingresa tu clave de licencia para activarlo.</li>
     </ol>
     <div class="btns">
-      <a class="btn btn-solid" href="/portal/" id="btn-portal"><i class="ti ti-layout-dashboard"></i> Ir a mi portal</a>
+      <a class="btn btn-solid" href="/descargar/" id="btn-download"><i class="ti ti-download"></i> Descargar mi agente</a>
+      <a class="btn btn-ghost" href="/portal/" id="btn-portal"><i class="ti ti-layout-dashboard"></i> Ir a mi portal</a>
       <a class="btn btn-ghost" href="/catalogo/" id="btn-more"><i class="ti ti-plus"></i> Agregar más agentes</a>
     </div>
   </div>
@@ -93,7 +94,7 @@
     <div class="keybox" id="keybox">
       <div class="k" id="key-val"></div>
       <div class="s" id="key-status"></div>
-      <div class="hint" id="key-activate">Actívala con la variable <b>TUIALISTA_LICENSE_KEY</b> o desde tu portal.</div>
+      <div class="hint" id="key-activate">Abre el agente que descargaste: la primera vez te pide esta clave. Pégala y pulsa <b>Activar</b>.</div>
     </div>
   </div>
 </main>
@@ -106,9 +107,11 @@
   var EN=LANG==="en";
   function L(o){return o[LANG]||o.es;}
   document.getElementById("y").textContent=new Date().getFullYear();
-  var dt=null;
-  try{dt=new URLSearchParams(location.search).get("dt");}catch(e){}
+  var dt=null, agent=null;
+  try{var qs=new URLSearchParams(location.search);dt=qs.get("dt");agent=qs.get("agent");}catch(e){}
   var $=function(id){return document.getElementById(id);};
+  // El botón de descarga lleva directo a la tarjeta del agente que compró.
+  if(agent&&/^[a-z0-9-]{2,40}$/.test(agent)){$("btn-download").href="/descargar/?agent="+agent;}
   if(LANG!=="es"){
     document.documentElement.lang=LANG;
     $("title").textContent=L({es:"¡Gracias por tu compra!",en:"Thank you for your purchase!",pt:"Obrigado pela sua compra!",fr:"Merci pour votre achat !",de:"Danke für deinen Kauf!",it:"Grazie per il tuo acquisto!"});
@@ -122,7 +125,8 @@
     document.querySelector("#look-title span").textContent=L({es:"Tu licencia",en:"Your license",pt:"Sua licença",fr:"Votre licence",de:"Deine Lizenz",it:"La tua licenza"});
     $("look-sub").textContent=L({es:"Aquí tienes tu clave (también te la enviamos por correo).",en:"Here's your key (it's also emailed to you).",pt:"Aqui está sua chave (também enviada por e-mail).",fr:"Voici votre clé (également envoyée par e-mail).",de:"Hier ist dein Schlüssel (auch per E-Mail gesendet).",it:"Ecco la tua chiave (te l'abbiamo inviata anche via e-mail)."});
     $("look-loading").textContent=L({es:"Cargando tu licencia…",en:"Loading your license…",pt:"Carregando sua licença…",fr:"Chargement de votre licence…",de:"Lade deine Lizenz…",it:"Caricamento della licenza…"});
-    $("key-activate").innerHTML=L({es:"Actívala con la variable <b>TUIALISTA_LICENSE_KEY</b> o desde tu portal.",en:"Activate it with the <b>TUIALISTA_LICENSE_KEY</b> variable or from your portal.",pt:"Ative-a com a variável <b>TUIALISTA_LICENSE_KEY</b> ou pelo seu portal.",fr:"Activez-la avec la variable <b>TUIALISTA_LICENSE_KEY</b> ou depuis votre espace.",de:"Aktiviere sie mit der Variable <b>TUIALISTA_LICENSE_KEY</b> oder über dein Portal.",it:"Attivala con la variabile <b>TUIALISTA_LICENSE_KEY</b> o dal tuo portale."});
+    $("key-activate").innerHTML=L({es:"Abre el agente que descargaste: la primera vez te pide esta clave. Pégala y pulsa <b>Activar</b>.",en:"Open the agent you downloaded: the first time it asks for this key. Paste it and click <b>Activate</b>.",pt:"Abra o agente que você baixou: na primeira vez ele pede esta chave. Cole e clique em <b>Ativar</b>.",fr:"Ouvrez l'agent téléchargé : la première fois, il demande cette clé. Collez-la et cliquez sur <b>Activer</b>.",de:"Öffne den heruntergeladenen Agenten: Beim ersten Start fragt er nach diesem Schlüssel. Füge ihn ein und klicke auf <b>Aktivieren</b>.",it:"Apri l'agente che hai scaricato: la prima volta ti chiede questa chiave. Incollala e premi <b>Attiva</b>."});
+    $("btn-download").innerHTML='<i class="ti ti-download"></i> '+L({es:"Descargar mi agente",en:"Download my agent",pt:"Baixar meu agente",fr:"Télécharger mon agent",de:"Meinen Agenten herunterladen",it:"Scarica il mio agente"});
   }
   function setErr(m){var e=$("look-err");if(!m){e.style.display="none";return;}e.textContent=m;e.style.display="block";}
   function fail(m){$("look-loading").style.display="none";setErr(m);}
@@ -137,6 +141,10 @@
           $("look-loading").style.display="none";
           $("key-val").textContent=res.j.license_key;
           $("key-status").textContent=L({es:"Estado: ",en:"Status: ",pt:"Status: ",fr:"Statut : ",de:"Status: ",it:"Stato: "})+res.j.status;
+          if(res.j.status==="trial"){
+            // Compra con prueba: hoy no se cobró nada. Se dice tal cual.
+            $("lead").textContent=L({es:"Tu prueba de 7 días ya empezó. Hoy no se te cobró nada: el primer cargo llega al terminar la prueba, y si cancelas antes no pagas.",en:"Your 7-day trial has started. Nothing was charged today: the first charge comes when the trial ends, and if you cancel before, you pay nothing.",pt:"Seu teste de 7 dias começou. Nada foi cobrado hoje: a primeira cobrança chega ao fim do teste, e se cancelar antes não paga nada.",fr:"Votre essai de 7 jours a commencé. Rien n'a été prélevé aujourd'hui : le premier prélèvement arrive à la fin de l'essai, et si vous annulez avant, vous ne payez rien.",de:"Deine 7-tägige Testphase hat begonnen. Heute wurde nichts abgebucht: Die erste Abbuchung erfolgt am Ende der Testphase, und wenn du vorher kündigst, zahlst du nichts.",it:"La tua prova di 7 giorni è iniziata. Oggi non ti è stato addebitato nulla: il primo addebito arriva alla fine della prova e, se annulli prima, non paghi nulla."});
+          }
           $("keybox").style.display="block";
         } else if(res.s===404 && attempt<3){
           setTimeout(function(){tryLookup(attempt+1);},2500);   // el webhook puede tardar un momento

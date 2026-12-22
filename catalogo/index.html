@@ -36,6 +36,7 @@
   .card p{font-size:13.5px;color:var(--muted);line-height:1.55;flex:1;margin-bottom:14px}
   .price{font-family:'Space Grotesk';font-size:22px;font-weight:500;margin-bottom:14px}
   .price small{font-size:13px;color:var(--muted);font-weight:400}
+  .price .fin{font-family:inherit;font-size:12px;color:var(--muted);font-weight:400;margin-top:2px}
   .card.is-soon{opacity:.78}
   .soon-badge{display:inline-flex;align-items:center;gap:6px;font-family:'Space Grotesk';font-size:13.5px;font-weight:500;color:#c46a12;background:#fbf1e3;border:1px solid #ecd8bd;border-radius:999px;padding:7px 14px;align-self:flex-start}
   .buy{width:100%;padding:11px;border:none;border-radius:9px;background:var(--steel-900);color:#fff;font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:14px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:7px;transition:.15s}
@@ -121,6 +122,7 @@
     document.getElementById("l-support").textContent=L({es:"Soporte",en:"Support",pt:"Suporte",fr:"Support",de:"Support",it:"Supporto"});
     document.getElementById("l-portal").textContent=L({es:"Entrar",en:"Sign in",pt:"Entrar",fr:"Se connecter",de:"Anmelden",it:"Accedi"});
   }
+  var FIN=L({es:"USD · precio final, sin cargos extra",en:"USD · final price, no extra fees",pt:"USD · preço final, sem taxas extras",fr:"USD · prix final, sans frais supplémentaires",de:"USD · Endpreis, ohne Zusatzkosten",it:"USD · prezzo finale, senza costi extra"});
   var BUY=L({es:"Suscribirme",en:"Subscribe",pt:"Assinar",fr:"S'abonner",de:"Abonnieren",it:"Abbonati"}), MO=L({es:" / mes",en:" / mo",pt:" / mês",fr:" / mois",de:" / Mon.",it:" / mese"});
   function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
   var byId={};
@@ -130,7 +132,7 @@
     var icon=ICON[a.id]||"robot";
     var foot = soon
       ? '<div class="soon-badge"><i class="ti ti-clock"></i> '+SOON+'</div>'
-      : '<div class="price">$'+Number(a.price_usd).toFixed(0)+'<small>'+MO+'</small></div>'+
+      : '<div class="price">$'+Number(a.price_usd).toFixed(0)+'<small>'+MO+'</small><div class="fin">'+FIN+'</div></div>'+
         '<button class="buy" data-agent="'+esc(a.id)+'"><i class="ti ti-arrow-right"></i> '+BUY+'</button>';
     return '<div class="card'+(soon?' is-soon':'')+'">'+
       '<div class="ico"><i class="ti ti-'+icon+'"></i></div>'+

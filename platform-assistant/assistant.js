@@ -298,6 +298,7 @@
         name: (this.el.humanName.value || "").trim(),
         message: message,
         transcript: this.history.slice(-10),
+        lang: this.lang,
       }),
     })
       .then(function (res) { return res.ok ? res.json() : Promise.reject(); })
