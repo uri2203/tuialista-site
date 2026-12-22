@@ -79,14 +79,14 @@
   <h1>Warranty Claims Agent</h1>
   <p class="sub">Tracks your warranties, warns you before they expire, and generates the claim letter ready to send.</p>
   <div class="hero-row">
-    <span class="price">$19 USD / month</span>
+    <span class="price">$29 USD / month</span>
     <a class="cta" href="/descargar/?agent=garantias"><i class="ti ti-download"></i> Download this agent</a>
   </div>
 
   <div class="quick">
     <h3>What does it solve and what do you need?</h3>
     <p>People and businesses lose money on warranties that expire with nobody checking them: an appliance, a laptop, a tool that broke while it was still covered. This agent turns your scattered receipts, invoices and proofs of purchase into an active recovery system.</p>
-    <ul><li><b>You need:</b> your license key (<font face='Courier'>TIA-XXXX-XXXX-XXXX-XXXX</font>) and the folder with your receipts. No Python, no technical knowledge.</li><li><b>First result in under 5 minutes:</b> install, activate, pick your folder, and run <font face='Courier-Bold'>status</font> to see the status of all your warranties.</li><li><b>Your receipts never leave your computer</b> — the analysis runs locally.</li></ul>
+    <ul><li><b>You need:</b> your license key (<font face='Courier'>TIA-XXXX-XXXX-XXXX-XXXX</font>) and the folder with your receipts. No Python, no technical knowledge.</li><li><b>First result in under 5 minutes:</b> install, activate, pick your folder, and run <font face='Courier-Bold'>status</font> to see the status of all your warranties.</li><li><b>Your receipts never leave your computer</b> — the analysis runs locally.</li><li><b>Starts in local-only mode:</b> it sends nothing to the cloud AI until you type &ldquo;use the cloud&rdquo;.</li></ul>
     <div class="callout cal-amber"><b>Notice:</b> warranty terms depend on each manufacturer and retailer. This agent organizes and alerts; <b>it doesn't replace legal advice</b>. For unresolved claims in Mexico, you can turn to <b>PROFECO</b> (the consumer protection agency).</div>
     <div class="callout cal-amber"><b>Questions?</b> Email us at <code>soporte@tuialista.com</code> or visit <a href="/soporte/"><code>tuialista.com/soporte</code></a> — we usually reply the same business day.</div>
   </div>
@@ -125,7 +125,7 @@
 <h4>Fill in what's missing</h4>
 <p><font face='Courier'>missing</font> — you find out which receipts need more data before you can claim.</p>
 <h2 class="sec"><span class="n">5</span> Frequently asked questions</h2>
-<details class="acc"><summary>Do my receipts get uploaded to the internet?</summary><div class="acc-body">No. Everything is processed on your computer (see Privacy, section 7).</div></details>
+<details class="acc"><summary>Do my receipts get uploaded to the internet?</summary><div class="acc-body">No. Everything is processed on your computer (see Privacy, section 7). By default the agent starts in <b>local-only mode</b> and sends nothing to the cloud AI; if you type &ldquo;use the cloud&rdquo;, every answer that uses it tells you what traveled.</div></details>
 <details class="acc"><summary>What formats does it accept?</summary><div class="acc-body">Text (.txt), Markdown (.md), PDF (.pdf), Word (.docx), Excel (.xlsx) and CSV (.csv). In spreadsheets, each row is treated as one receipt.</div></details>
 <details class="acc"><summary>How does it know the date, the amount and the warranty?</summary><div class="acc-body">It extracts them automatically from the receipt text (looks for &ldquo;purchase date&rdquo;, &ldquo;total&rdquo;, &ldquo;X-year/month warranty&rdquo;, serial number, store...). Very useful, but it can get confused with unusually formatted receipts.</div></details>
 <details class="acc"><summary>What happens if the receipt doesn't state the warranty period?</summary><div class="acc-body">The agent assumes <b>1 year</b> by default. If your product has a different warranty, verify it and take that into account when claiming.</div></details>
@@ -133,18 +133,18 @@
 <details class="acc"><summary>What language does it reply in?</summary><div class="acc-body">Whatever language you write to it in. Data extraction is optimized for Spanish.</div></details>
 <details class="acc"><summary>Does it read a scanned PDF?</summary><div class="acc-body">Not reliably: if it's an image with no selectable text, it won't be able to read it.</div></details>
 <details class="acc"><summary>Does it modify my files?</summary><div class="acc-body">No. The agent only <b>reads</b> your receipts.</div></details>
-<details class="acc"><summary>Can I change the folder?</summary><div class="acc-body">Yes. Reopen the agent and click &ldquo;Choose&hellip;&rdquo; to change it (if it doesn't ask, delete <font face='Courier'>config.json</font> inside <font face='Courier'>%USERPROFILE%\.tuialista</font> so it asks again).</div></details>
+<details class="acc"><summary>Can I change the folder?</summary><div class="acc-body">Yes. In the agent's window, open <b>Folders</b> in the sidebar: that's where you add or remove folders, and when you save it reads your files again.</div></details>
 <details class="acc"><summary>Does it replace legal or consumer advice?</summary><div class="acc-body">No. It's an organization and support tool. For unresolved claims, turn to PROFECO or an advisor.</div></details>
 <h2 class="sec"><span class="n">6</span> Troubleshooting</h2>
 <details class="acc"><summary>It won't read a .pdf, .docx or .xlsx</summary><div class="acc-body">Make sure the PDF has real text (not scanned). If the problem persists, contact support.</div></details>
 <details class="acc"><summary>It shows &ldquo;0 receipts&rdquo;</summary><div class="acc-body">The folder is empty or the path is wrong. Check that you chose the right folder when activating the agent.</div></details>
 <details class="acc"><summary>It says &ldquo;Invalid license&rdquo; or asks to reconnect</summary><div class="acc-body">Check that the key you pasted is correct (no extra spaces), make sure you have internet the first time you activate, and if you've been offline for more than 3 days, reconnect once to revalidate.</div></details>
-<details class="acc"><summary>&ldquo;No AI providers configured&rdquo;</summary><div class="acc-body"><font face='Courier'>claim</font> and free-form questions use AI — if the engine isn't configured, contact support. <font face='Courier'>status</font>, <font face='Courier'>expiring</font>, <font face='Courier'>claimable</font>, <font face='Courier'>missing</font> and <font face='Courier'>covered</font> still work locally, without AI.</div></details>
+<details class="acc"><summary>It says it's in LOCAL ONLY mode</summary><div class="acc-body">That's the default: the question needed the cloud AI and the agent sent nothing. It shows you what it can do without the cloud. If you want it to use the cloud, type &ldquo;use the cloud&rdquo; and ask again. If, with the cloud on, it says it couldn't connect, check your internet and try again in a couple of minutes; if it keeps happening, contact support.</div></details>
 <p><b>None of these fixed your problem?</b> Write to us directly — we'll gladly look into it with you.</p>
 <div class="callout cal-amber"><b>Questions?</b> Email us at <code>soporte@tuialista.com</code> or visit <a href="/soporte/"><code>tuialista.com/soporte</code></a> — we usually reply the same business day.</div>
 <h2 class="sec"><span class="n">7</span> Privacy and confidentiality</h2>
-<p><b>Your receipts never leave your computer.</b></p>
-<ul><li>The agent reads and analyzes the files <b>locally</b>, on your own machine. It doesn't upload them to any server.</li><li>Purchase data extraction and validity calculations happen <b>on your machine</b>.</li><li>The only thing that travels over the internet is: (1) a check that your license is active — which doesn't include your receipts —, and (2) when generating a claim letter or asking a free-form question, a relevant fragment of information is sent to the AI engine to draft that reply.</li></ul>
+<p><b>By default, your files don't leave your computer.</b></p>
+<ul><li>TuIAlista starts in <b>local-only mode</b>: it sends nothing to the cloud AI.</li><li>The agent reads and analyzes the files <b>locally</b>, on your own machine. It doesn't upload them to any server.</li><li>Purchase data extraction and validity calculations happen <b>on your machine</b>.</li><li>The only thing that travels over the internet is the check that your license is active, which carries nothing from your files.</li><li>If you want answers from the cloud AI, type &ldquo;use the cloud&rdquo; in the agent's window. From then on, when an answer needs it, your question and the excerpts it requires travel encrypted; they are not stored or used for training.</li><li>In every answer that uses the cloud, the agent tells you how many characters traveled. To keep everything local again, type &ldquo;local only&rdquo;.</li></ul>
 <div class="callout cal-steel">The confidentiality of your purchases is guaranteed by design: base processing (reading, status, covered-value calculation) is 100% local. Only <font face='Courier'>claim</font> and free-form questions share a fragment of data with the AI provider so it can reply.</div>
 <div class="callout cal-amber"><b>Important reminder:</b> this agent helps you not lose warranties, but it's not a lawyer or PROFECO. It extracts dates, amounts and periods automatically, and may miss or mix up data in unusually formatted receipts. Verify critical expiration dates and your warranty terms against the receipt and the manufacturer before acting. For unresolved claims, turn to PROFECO.</div>
 

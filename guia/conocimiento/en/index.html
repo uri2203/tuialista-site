@@ -79,14 +79,14 @@
   <h1>Internal Knowledge Agent</h1>
   <p class="sub">Turns all of your company's documents into a knowledge base that answers questions while citing the source.</p>
   <div class="hero-row">
-    <span class="price">$39 USD / month</span>
+    <span class="price">$79 USD / month</span>
     <a class="cta" href="/descargar/?agent=conocimiento"><i class="ti ti-download"></i> Download this agent</a>
   </div>
 
   <div class="quick">
     <h3>What does it solve and what do you need?</h3>
     <p>In every company, knowledge is scattered: policies in a PDF, processes in a Word doc, prices in an Excel sheet, onboarding in a PowerPoint. The answer to &ldquo;how many vacation days do I get&rdquo; exists, but nobody knows which file it's in. This agent indexes everything and answers by citing exactly where each fact came from.</p>
-    <ul><li><b>You need:</b> your license key (<font face='Courier'>TIA-XXXX-XXXX-XXXX-XXXX</font>) and the folder with your internal documents. No Python, no technical knowledge.</li><li><b>First result in under 5 minutes:</b> install, activate, pick your folder, and just ask whatever you need to know.</li><li><b>Your company's knowledge never leaves your computer</b> — the index is built and queried locally.</li></ul>
+    <ul><li><b>You need:</b> your license key (<font face='Courier'>TIA-XXXX-XXXX-XXXX-XXXX</font>) and the folder with your internal documents. No Python, no technical knowledge.</li><li><b>First result in under 5 minutes:</b> install, activate, pick your folder, and just ask whatever you need to know.</li><li><b>Your company's knowledge never leaves your computer</b> — the index is built and queried locally.</li><li><b>Starts in local-only mode:</b> it sends nothing to the cloud AI until you type &ldquo;use the cloud&rdquo;.</li></ul>
     <div class="callout cal-amber"><b>Notice:</b> the agent answers based on what's in your documents; its usefulness depends on the documentation being up to date. <b>It's not a source of legal or regulatory truth</b> — use it as a search and organization tool for existing knowledge.</div>
     <div class="callout cal-amber"><b>Questions?</b> Email us at <code>soporte@tuialista.com</code> or visit <a href="/soporte/"><code>tuialista.com/soporte</code></a> — we usually reply the same business day.</div>
   </div>
@@ -121,7 +121,7 @@
 <h4>Find who's responsible</h4>
 <p><font face='Courier'>directory</font></p>
 <h2 class="sec"><span class="n">5</span> Frequently asked questions</h2>
-<details class="acc"><summary>Do my company's documents get uploaded to the internet?</summary><div class="acc-body">No. They're indexed and queried on your machine (see Privacy, section 7).</div></details>
+<details class="acc"><summary>Do my company's documents get uploaded to the internet?</summary><div class="acc-body">No. They're indexed and queried on your machine (see Privacy, section 7). By default the agent starts in <b>local-only mode</b> and sends nothing to the cloud AI; if you type &ldquo;use the cloud&rdquo;, every answer that uses it tells you what traveled.</div></details>
 <details class="acc"><summary>What formats does it accept?</summary><div class="acc-body">PDF, Word (.docx), Excel (.xlsx/.xls), CSV, PowerPoint (.pptx), text (.txt), Markdown (.md) and reStructuredText (.rst), even in subfolders.</div></details>
 <details class="acc"><summary>Does it really cite the source?</summary><div class="acc-body">Yes. Every relevant fact in the reply comes with <font face='Courier'>[Source: file_name, section]</font> so you can verify it.</div></details>
 <details class="acc"><summary>What happens if the answer isn't in the documents?</summary><div class="acc-body">The agent clearly replies &ldquo;I couldn't find this information in the current knowledge base&rdquo;. It doesn't make things up.</div></details>
@@ -136,12 +136,12 @@
 <details class="acc"><summary>It says &ldquo;0 documents indexed&rdquo;</summary><div class="acc-body">The folder is empty, the path is wrong, or the files aren't a supported format. Check that you chose the right folder when activating the agent.</div></details>
 <details class="acc"><summary>An answer cites the wrong document</summary><div class="acc-body">The search works by word matching; rephrase the question with more specific terms or use <font face='Courier'>summary &lt;topic&gt;</font>.</div></details>
 <details class="acc"><summary>It says &ldquo;Invalid license&rdquo; or asks to reconnect</summary><div class="acc-body">Check that the key you pasted is correct (no extra spaces), make sure you have internet the first time you activate, and if you've been offline for more than 3 days, reconnect once to revalidate.</div></details>
-<details class="acc"><summary>&ldquo;No AI providers configured&rdquo;</summary><div class="acc-body">Answers and summaries use AI — if the engine isn't configured, contact support. <font face='Courier'>topics</font>, <font face='Courier'>gaps</font>, <font face='Courier'>directory</font> and <font face='Courier'>analyze</font> still work locally, without AI.</div></details>
+<details class="acc"><summary>It says it's in LOCAL ONLY mode</summary><div class="acc-body">That's the default: the question needed the cloud AI and the agent sent nothing. It shows you what it can do without the cloud. If you want it to use the cloud, type &ldquo;use the cloud&rdquo; and ask again. If, with the cloud on, it says it couldn't connect, check your internet and try again in a couple of minutes; if it keeps happening, contact support.</div></details>
 <p><b>None of these fixed your problem?</b> Write to us directly — we'll gladly look into it with you.</p>
 <div class="callout cal-amber"><b>Questions?</b> Email us at <code>soporte@tuialista.com</code> or visit <a href="/soporte/"><code>tuialista.com/soporte</code></a> — we usually reply the same business day.</div>
 <h2 class="sec"><span class="n">7</span> Privacy and confidentiality</h2>
-<p><b>Your company's knowledge never leaves your computer.</b></p>
-<ul><li>The agent reads, chunks and indexes the documents <b>locally</b>, on your own machine. It doesn't upload them to any server.</li><li>Searches, topics, gaps and the directory are all calculated <b>on your machine</b>.</li><li>The only thing that travels over the internet is: (1) a check that your license is active — which doesn't include your documents —, and (2) when answering a question or generating a summary, the <b>most relevant chunks</b> are sent to the AI engine to draft the reply. The rest of the knowledge stays local.</li></ul>
+<p><b>By default, your files don't leave your computer.</b></p>
+<ul><li>TuIAlista starts in <b>local-only mode</b>: it sends nothing to the cloud AI.</li><li>The agent reads, chunks and indexes the documents <b>locally</b>, on your own machine. It doesn't upload them to any server.</li><li>Searches, topics, gaps and the directory are all calculated <b>on your machine</b>.</li><li>The only thing that travels over the internet is the check that your license is active, which carries nothing from your files.</li><li>If you want answers from the cloud AI, type &ldquo;use the cloud&rdquo; in the agent's window. From then on, when an answer needs it, your question and the excerpts it requires travel encrypted; they are not stored or used for training.</li><li>In every answer that uses the cloud, the agent tells you how many characters traveled. To keep everything local again, type &ldquo;local only&rdquo;.</li></ul>
 <div class="callout cal-steel">The confidentiality of internal information is guaranteed by design: indexing, topics, gaps and the directory are 100% local. Only questions and summaries share the relevant chunks with the AI provider.</div>
 <div class="callout cal-amber"><b>Important reminder:</b> the agent answers based on what's in your documents; its usefulness depends on the documentation being current. If a document is outdated, the agent will cite that outdated fact (naming the source, so you can catch it). Use it as a search and organization tool for existing knowledge, not as a source of legal or regulatory truth.</div>
 

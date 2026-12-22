@@ -66,7 +66,7 @@
 </head>
 <body>
 <header><div class="nav">
-  <a class="logo" href="/"><span class="dot"></span>Tu<b>IA</b>lista</a>
+  <a class="logo" href="/"><img src="/assets/img/logo.png" alt="TuIAlista" height="52" style="display:block"></a>
   <div class="r">
     <a class="hide-sm" href="/catalogo/">Cat&aacute;logo</a>
     <a class="hide-sm" href="/soporte/">Soporte</a>
@@ -86,7 +86,7 @@
   <div class="quick">
     <h3>&iquest;Qué resuelve y qué necesitas?</h3>
     <p>Un abogado cobra entre $100 y $300 por revisar un contrato. Este agente lo hace al instante, las veces que quieras, con privacidad total, para los contratos del día a día: arrendamiento, telefonía, gimnasio, crédito, un trabajo.</p>
-    <ul><li><b>Necesitas:</b> tu clave de licencia (<font face='Courier'>TIA-XXXX-XXXX-XXXX-XXXX</font>) y el contrato (o la carpeta con tus contratos). Nada de Python ni conocimientos técnicos.</li><li><b>Primer resultado en menos de 5 minutos:</b> instalas, activas, cargas tu contrato con <font face='Courier-Bold'>cargar</font> y corres <font face='Courier-Bold'>peligros</font> para ver qué cláusulas revisar.</li><li><b>Tu contrato nunca sale de tu computadora</b> — el análisis corre localmente.</li></ul>
+    <ul><li><b>Necesitas:</b> tu clave de licencia (<font face='Courier'>TIA-XXXX-XXXX-XXXX-XXXX</font>) y el contrato (o la carpeta con tus contratos). Nada de Python ni conocimientos técnicos.</li><li><b>Primer resultado en menos de 5 minutos:</b> instalas, activas, cargas tu contrato con <font face='Courier-Bold'>cargar</font> y corres <font face='Courier-Bold'>peligros</font> para ver qué cláusulas revisar.</li><li><b>Tu contrato nunca sale de tu computadora</b> — el análisis corre localmente.</li><li><b>Arranca en modo solo local:</b> no manda nada a la IA en la nube hasta que tú escribes &laquo;usar la nube&raquo;.</li></ul>
     <div class="callout cal-amber"><b>Aviso:</b> este análisis es informativo. Para contratos de alto valor (crédito grande, hipoteca, laboral complejo) conviene consultar a un abogado o a la <b>PROFECO</b>. El agente mismo te lo recuerda al final de cada análisis.</div>
     <div class="callout cal-amber"><b>&iquest;Tienes dudas?</b> Escr&iacute;benos a <code>soporte@tuialista.com</code> o entra a <a href="/soporte/"><code>tuialista.com/soporte</code></a> — normalmente respondemos el mismo d&iacute;a h&aacute;bil.</div>
   </div>
@@ -123,7 +123,7 @@
 <h4>Una duda puntual</h4>
 <p><i>&iquest;qué pasa si me quiero salir antes de los 18 meses?</i></p>
 <h2 class="sec"><span class="n">5</span> Preguntas frecuentes</h2>
-<details class="acc"><summary>&iquest;Mi contrato se sube a internet?</summary><div class="acc-body">No. Se lee y analiza en tu computadora (ver Privacidad, sección 7).</div></details>
+<details class="acc"><summary>&iquest;Mi contrato se sube a internet?</summary><div class="acc-body">No. Se lee y analiza en tu computadora (ver Privacidad, sección 7). De entrada el agente arranca en <b>modo solo local</b> y no manda nada a la IA en la nube; si escribes &laquo;usar la nube&raquo;, cada respuesta que la use te dice qué viajó.</div></details>
 <details class="acc"><summary>&iquest;Qué formatos acepta?</summary><div class="acc-body">Texto (.txt), Markdown (.md), PDF (.pdf) y Word (.docx).</div></details>
 <details class="acc"><summary>&iquest;Esto reemplaza a un abogado?</summary><div class="acc-body">No. Es apoyo informativo. Para contratos importantes (crédito grande, hipoteca, laboral complejo), consulta a un abogado o a la PROFECO.</div></details>
 <details class="acc"><summary>&iquest;Cómo detecta las cláusulas peligrosas?</summary><div class="acc-body">Con patrones sobre el texto (busca frases como &ldquo;renovación automática&rdquo;, &ldquo;permanencia mínima&rdquo;, &ldquo;penalización por cancelación&rdquo;...). Puede no detectar una cláusula redactada de forma inusual: no reemplaza tu lectura.</div></details>
@@ -138,12 +138,12 @@
 <details class="acc"><summary>Dice que no pudo leer el contrato</summary><div class="acc-body">Revisa la ruta o el nombre. Si ya lo cargaste, puedes usar parte del nombre en lugar de la ruta completa.</div></details>
 <details class="acc"><summary>No detecta una cláusula que sé que está</summary><div class="acc-body">Los patrones cubren las cláusulas más comunes; si está redactada de forma inusual, puede escaparse. Usa <font face='Courier'>explica</font> y una pregunta libre para revisarla.</div></details>
 <details class="acc"><summary>Dice &ldquo;Licencia no válida&rdquo; o pide reconectar</summary><div class="acc-body">Revisa que la clave pegada sea correcta (sin espacios de más), confirma que tienes internet la primera vez que activas, y si estuviste más de 3 días sin conexión, reconéctate una vez para revalidar.</div></details>
-<details class="acc"><summary>&ldquo;No hay proveedores de IA configurados&rdquo;</summary><div class="acc-body"><font face='Courier'>explica</font>, <font face='Courier'>obligaciones</font>, <font face='Courier'>costos</font>, <font face='Courier'>cancelar</font>, <font face='Courier'>preguntas</font> y las preguntas libres usan IA — si falta configurar el motor, contacta a soporte. <font face='Courier'>peligros</font> sigue funcionando (es local).</div></details>
+<details class="acc"><summary>Me dice que está en modo SOLO LOCAL</summary><div class="acc-body">Es lo normal de arranque: esa pregunta necesitaba la IA en la nube y el agente no mandó nada. Te enseña lo que sí hace sin nube. Si quieres que use la nube, escribe &laquo;usar la nube&raquo; y vuelve a preguntar. Si con la nube activada te dice que no pudo conectarse, revisa tu internet y vuelve a intentarlo en un par de minutos; si sigue, escribe a soporte.</div></details>
 <p><b>&iquest;Ninguna de estas soluciones resolvió tu problema?</b> Escríbenos directamente — con gusto lo revisamos contigo.</p>
 <div class="callout cal-amber"><b>&iquest;Tienes dudas?</b> Escr&iacute;benos a <code>soporte@tuialista.com</code> o entra a <a href="/soporte/"><code>tuialista.com/soporte</code></a> — normalmente respondemos el mismo d&iacute;a h&aacute;bil.</div>
 <h2 class="sec"><span class="n">7</span> Privacidad y confidencialidad</h2>
-<p><b>Tu contrato nunca sale de tu computadora.</b></p>
-<ul><li>El agente lee y analiza el contrato <b>localmente</b>, en tu propio equipo. No lo sube a ningún servidor ni lo comparte con nadie.</li><li>La detección de cláusulas peligrosas (<font face='Courier'>peligros</font>) ocurre <b>100% en tu máquina</b>.</li><li>Lo único que viaja por internet es: (1) una comprobación de que tu licencia está activa — que no incluye tu contrato —, y (2) para las explicaciones y preguntas, se envía un fragmento del contrato (hasta unos 7,000 caracteres) al motor de IA para redactar la respuesta.</li></ul>
+<p><b>De entrada, tus archivos no salen de tu computadora.</b></p>
+<ul><li>TuIAlista arranca en <b>modo solo local</b>: no manda nada a la IA en la nube.</li><li>El agente lee y analiza el contrato <b>localmente</b>, en tu propio equipo. No lo sube a ningún servidor ni lo comparte con nadie.</li><li>La detección de cláusulas peligrosas (<font face='Courier'>peligros</font>) ocurre <b>100% en tu máquina</b>.</li><li>Lo único que viaja por internet es la comprobación de que tu licencia está activa, que no lleva nada de tus archivos.</li><li>Si quieres respuestas con la IA en la nube, escribe &laquo;usar la nube&raquo; en la ventana del agente. Desde ahí, cuando una respuesta la necesite, viajan cifrados tu pregunta y los fragmentos que hacen falta; no se guardan ni se usan para entrenar.</li><li>En cada respuesta que use la nube, el agente te dice cuántos caracteres viajaron. Para que nada vuelva a salir, escribe &laquo;solo local&raquo;.</li></ul>
 <div class="callout cal-steel">La confidencialidad de tus contratos personales está garantizada por diseño: &ldquo;peligros&rdquo; es 100% local. Las demás acciones (explica, obligaciones, costos, cancelar, preguntas) comparten un fragmento del contrato con el proveedor de IA para poder responder.</div>
 <div class="callout cal-amber"><b>Recordatorio importante:</b> este agente te ayuda a entender un contrato, pero no es un abogado. La detección de cláusulas peligrosas y el cálculo de costos son un apoyo, no un dictamen legal. Antes de firmar algo importante — un crédito grande, una hipoteca, un contrato laboral complejo — consulta a un abogado o a la PROFECO. La decisión final es tuya.</div>
 <h2 class="sec"><span class="n">8</span> Lo que respondió de verdad (evidencia medida)</h2>
