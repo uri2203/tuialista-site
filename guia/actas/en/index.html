@@ -79,14 +79,14 @@
   <h1>Meeting Minutes Agent</h1>
   <p class="sub">Turns your meeting notes into clear minutes and automatically pulls out the agreements and action items.</p>
   <div class="hero-row">
-    <span class="price">$19 USD / month</span>
+    <span class="price">$39 USD / month</span>
     <a class="cta" href="/descargar/?agent=actas"><i class="ti ti-download"></i> Download this agent</a>
   </div>
 
   <div class="quick">
     <h3>What does it solve and what do you need?</h3>
     <p>Almost every meeting decides things and hands out action items, but then nobody writes a proper summary and agreements get lost. This agent reads your notes or transcripts and builds the minutes, extracts tasks with owner and due date, and detects which action items from past meetings might be falling through the cracks.</p>
-    <ul><li><b>You need:</b> your license key (<font face='Courier'>TIA-XXXX-XXXX-XXXX-XXXX</font>) and the folder with your meeting notes. No Python, no technical knowledge.</li><li><b>First result in under 5 minutes:</b> install, activate, pick your folder, and run <font face='Courier-Bold'>minutes &lt;file&gt;</font> for your first ready-made summary.</li><li><b>Your notes never leave your computer</b> — the reading runs locally.</li></ul>
+    <ul><li><b>You need:</b> your license key (<font face='Courier'>TIA-XXXX-XXXX-XXXX-XXXX</font>) and the folder with your meeting notes. No Python, no technical knowledge.</li><li><b>First result in under 5 minutes:</b> install, activate, pick your folder, and run <font face='Courier-Bold'>minutes &lt;file&gt;</font> for your first ready-made summary.</li><li><b>Your notes never leave your computer</b> — the reading runs locally.</li><li><b>Starts in local-only mode:</b> it sends nothing to the cloud AI until you type &ldquo;use the cloud&rdquo;.</li></ul>
     <div class="callout cal-amber"><b>Notice:</b> this agent is a support tool, <b>not the official minutes</b>. Its summaries are generated with AI and may contain inaccuracies — review agreements, owners and critical dates before sharing them as formal minutes.</div>
     <div class="callout cal-amber"><b>Questions?</b> Email us at <code>soporte@tuialista.com</code> or visit <a href="/soporte/"><code>tuialista.com/soporte</code></a> — we usually reply the same business day.</div>
   </div>
@@ -123,26 +123,26 @@
 <h4>Catch up someone who missed the meeting</h4>
 <p><font face='Courier'>summary strategy-meeting.docx</font></p>
 <h2 class="sec"><span class="n">5</span> Frequently asked questions</h2>
-<details class="acc"><summary>Do my notes get uploaded to the internet?</summary><div class="acc-body">No. Everything is processed on your computer (see Privacy, section 7).</div></details>
-<details class="acc"><summary>Do I need internet to use it?</summary><div class="acc-body">Only to validate your license (works offline for up to 3 days) and to generate minutes/summaries with AI. Reading your notes happens on your machine.</div></details>
+<details class="acc"><summary>Do my notes get uploaded to the internet?</summary><div class="acc-body">No. Everything is processed on your computer (see Privacy, section 7). By default the agent starts in <b>local-only mode</b> and sends nothing to the cloud AI; if you type &ldquo;use the cloud&rdquo;, every answer that uses it tells you what traveled.</div></details>
+<details class="acc"><summary>Do I need internet to use it?</summary><div class="acc-body">Only to validate your license (works offline for up to 3 days) and to generate minutes/summaries with AI. Reading your notes happens on your machine. The cloud AI is off by default: it turns on when you type &ldquo;use the cloud&rdquo;.</div></details>
 <details class="acc"><summary>What formats does it accept?</summary><div class="acc-body">Text (.txt), Markdown (.md), Word (.docx) and PDF (.pdf), even in subfolders.</div></details>
 <details class="acc"><summary>How does it detect tasks and owners?</summary><div class="acc-body">It combines local detection with typical phrases (&ldquo;will do&rdquo;, &ldquo;commits to&rdquo;, &ldquo;pending&rdquo;, &ldquo;@name&rdquo;, &ldquo;owner:&rdquo;) with an AI refinement pass.</div></details>
 <details class="acc"><summary>How does it know the meeting date?</summary><div class="acc-body">It looks for it in the first lines of the document. If it can't find it, the minutes will say &ldquo;Not specified&rdquo;.</div></details>
 <details class="acc"><summary>What language does it reply in?</summary><div class="acc-body">Whatever language you write to it in. Local task detection is optimized for Spanish.</div></details>
 <details class="acc"><summary>Does it read a scanned PDF?</summary><div class="acc-body">Not reliably: if it's an image with no selectable text, it won't be able to read it.</div></details>
-<details class="acc"><summary>Can I change the meetings folder?</summary><div class="acc-body">Yes. Reopen the agent and click &ldquo;Choose&hellip;&rdquo; to change it (if it doesn't ask, delete <font face='Courier'>config.json</font> inside <font face='Courier'>%USERPROFILE%\.tuialista</font>).</div></details>
+<details class="acc"><summary>Can I change the meetings folder?</summary><div class="acc-body">Yes. In the agent's window, open <b>Folders</b> in the sidebar: that's where you add or remove folders, and when you save it reads your files again.</div></details>
 <details class="acc"><summary>Are the minutes 100% accurate?</summary><div class="acc-body">They're an excellent draft, but verify agreements and critical dates against your original notes before treating them as final.</div></details>
 <details class="acc"><summary>Does it save history between sessions?</summary><div class="acc-body">It keeps context while the agent is open; when you close it, that memory is lost (the files get re-indexed on restart).</div></details>
 <h2 class="sec"><span class="n">6</span> Troubleshooting</h2>
 <details class="acc"><summary>It won't read a .docx or .pdf</summary><div class="acc-body">Make sure the PDF has real text (not scanned). If the problem persists, contact support.</div></details>
 <details class="acc"><summary>It shows &ldquo;0 meetings indexed&rdquo;</summary><div class="acc-body">The folder is empty or the path is wrong. Check that you chose the right folder when activating the agent.</div></details>
 <details class="acc"><summary>It says &ldquo;Invalid license&rdquo; or asks to reconnect</summary><div class="acc-body">Check that the key you pasted is correct (no extra spaces), make sure you have internet the first time you activate, and if you've been offline for more than 3 days, reconnect once to revalidate.</div></details>
-<details class="acc"><summary>&ldquo;No AI providers configured&rdquo;</summary><div class="acc-body">Minutes, summaries and questions use AI — if the engine isn't configured, contact support. <font face='Courier'>tasks</font> can still work locally (pattern-based detection).</div></details>
+<details class="acc"><summary>It says it's in LOCAL ONLY mode</summary><div class="acc-body">That's the default: the question needed the cloud AI and the agent sent nothing. It shows you what it can do without the cloud. If you want it to use the cloud, type &ldquo;use the cloud&rdquo; and ask again. If, with the cloud on, it says it couldn't connect, check your internet and try again in a couple of minutes; if it keeps happening, contact support.</div></details>
 <p><b>None of these fixed your problem?</b> Write to us directly — we'll gladly look into it with you.</p>
 <div class="callout cal-amber"><b>Questions?</b> Email us at <code>soporte@tuialista.com</code> or visit <a href="/soporte/"><code>tuialista.com/soporte</code></a> — we usually reply the same business day.</div>
 <h2 class="sec"><span class="n">7</span> Privacy and confidentiality</h2>
-<p><b>Your meeting notes never leave your computer.</b></p>
-<ul><li>The agent reads and indexes the files <b>locally</b>, on your own machine. It doesn't upload them to any server.</li><li>Local detection of tasks, dates and attendees happens <b>on your machine</b>.</li><li>The only thing that travels over the internet is: (1) a check that your license is active — which doesn't include your notes' content —, and (2) when generating minutes, a summary or a question, a fragment of the text is sent to the AI engine to draft the reply.</li></ul>
+<p><b>By default, your files don't leave your computer.</b></p>
+<ul><li>TuIAlista starts in <b>local-only mode</b>: it sends nothing to the cloud AI.</li><li>The agent reads and indexes the files <b>locally</b>, on your own machine. It doesn't upload them to any server.</li><li>Local detection of tasks, dates and attendees happens <b>on your machine</b>.</li><li>The only thing that travels over the internet is the check that your license is active, which carries nothing from your files.</li><li>If you want answers from the cloud AI, type &ldquo;use the cloud&rdquo; in the agent's window. From then on, when an answer needs it, your question and the excerpts it requires travel encrypted; they are not stored or used for training.</li><li>In every answer that uses the cloud, the agent tells you how many characters traveled. To keep everything local again, type &ldquo;local only&rdquo;.</li></ul>
 <div class="callout cal-steel">The confidentiality of your meetings is guaranteed by design: local pattern-based task detection doesn't depend on AI. Minutes, summaries and questions do share a fragment with the AI provider so it can draft the reply.</div>
 <div class="callout cal-amber"><b>Important reminder:</b> this agent is a support tool, not the official record. It saves you the work of drafting and not losing action items, but its minutes are AI-generated and may contain inaccuracies. Review agreements, owners and critical dates against your original notes before treating them as final.</div>
 

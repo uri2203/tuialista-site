@@ -79,14 +79,14 @@
   <h1>Government Paperwork Agent</h1>
   <p class="sub">Guides you step by step through Mexican government paperwork and tells you which documents you have and which ones you're missing.</p>
   <div class="hero-row">
-    <span class="price">$19 USD / month</span>
+    <span class="price">$29 USD / month</span>
     <a class="cta" href="/descargar/?agent=tramites"><i class="ti ti-download"></i> Download this agent</a>
   </div>
 
   <div class="quick">
     <h3>What does it solve and what do you need?</h3>
     <p>A poorly prepared errand means wasted time, lines, rejections, and sometimes fines. This agent organizes your personal documents, builds a checklist of what you already have and what's missing, and gets you ready before you go to the office.</p>
-    <ul><li><b>You need:</b> your license key (<font face='Courier'>TIA-XXXX-XXXX-XXXX-XXXX</font>) and the folder with your personal documents. No Python, no technical knowledge.</li><li><b>First result in under 5 minutes:</b> install, activate, pick your folder, and run <font face='Courier-Bold'>documents</font> to see what it classified.</li><li><b>Your documents never leave your computer</b> — the classification runs locally.</li></ul>
+    <ul><li><b>You need:</b> your license key (<font face='Courier'>TIA-XXXX-XXXX-XXXX-XXXX</font>) and the folder with your personal documents. No Python, no technical knowledge.</li><li><b>First result in under 5 minutes:</b> install, activate, pick your folder, and run <font face='Courier-Bold'>documents</font> to see what it classified.</li><li><b>Your documents never leave your computer</b> — the classification runs locally.</li><li><b>Starts in local-only mode:</b> it sends nothing to the cloud AI until you type &ldquo;use the cloud&rdquo;.</li></ul>
     <div class="callout cal-amber"><b>Notice:</b> government requirements and processes change frequently. <b>Always verify on the official government website</b> before going. This is not an official government channel.</div>
     <div class="callout cal-amber"><b>Questions?</b> Email us at <code>soporte@tuialista.com</code> or visit <a href="/soporte/"><code>tuialista.com/soporte</code></a> — we usually reply the same business day.</div>
   </div>
@@ -123,7 +123,7 @@
 <h4>A quick question</h4>
 <p><i>what do I need to register for a tax ID?</i></p>
 <h2 class="sec"><span class="n">5</span> Frequently asked questions</h2>
-<details class="acc"><summary>Do my documents get uploaded to the internet?</summary><div class="acc-body">No. Everything is processed on your computer (see Privacy, section 7).</div></details>
+<details class="acc"><summary>Do my documents get uploaded to the internet?</summary><div class="acc-body">No. Everything is processed on your computer (see Privacy, section 7). By default the agent starts in <b>local-only mode</b> and sends nothing to the cloud AI; if you type &ldquo;use the cloud&rdquo;, every answer that uses it tells you what traveled.</div></details>
 <details class="acc"><summary>What formats does it accept?</summary><div class="acc-body">Text (.txt), Markdown (.md), PDF (.pdf) and Word (.docx), even in subfolders.</div></details>
 <details class="acc"><summary>Does it do the paperwork for me or book it?</summary><div class="acc-body">No. The agent <b>prepares and guides you</b>: classifies your documents, builds the checklist and gives you the step-by-step guide. You do the actual procedure at the government office or portal.</div></details>
 <details class="acc"><summary>Does it generate official documents?</summary><div class="acc-body">No. It prepares the guide and checklist of documents you need and detects which ones you already have; it doesn't generate official documents.</div></details>
@@ -131,19 +131,19 @@
 <details class="acc"><summary>Is the paperwork information always up to date?</summary><div class="acc-body">The agent ships with a reference catalog, but requirements change. That's why it always reminds you to verify on the official government website.</div></details>
 <details class="acc"><summary>What language does it reply in?</summary><div class="acc-body">Whatever language you write to it in. The catalog is focused on Mexican paperwork.</div></details>
 <details class="acc"><summary>Does it read a scanned PDF?</summary><div class="acc-body">Only if it has selectable text. A scan that's a pure image isn't read reliably.</div></details>
-<details class="acc"><summary>Can I change the folder?</summary><div class="acc-body">Yes. Reopen the agent and click &ldquo;Choose&hellip;&rdquo; to change it (if it doesn't ask, delete <font face='Courier'>config.json</font> inside <font face='Courier'>%USERPROFILE%\.tuialista</font>).</div></details>
+<details class="acc"><summary>Can I change the folder?</summary><div class="acc-body">Yes. In the agent's window, open <b>Folders</b> in the sidebar: that's where you add or remove folders, and when you save it reads your files again.</div></details>
 <details class="acc"><summary>Is this official government information?</summary><div class="acc-body">No. It's a TuIAlista support tool, not an official channel. Confirm everything on the government office's website.</div></details>
 <h2 class="sec"><span class="n">6</span> Troubleshooting</h2>
 <details class="acc"><summary>It won't read a .pdf or .docx</summary><div class="acc-body">Make sure the PDF has real text (not scanned). If the problem persists, contact support.</div></details>
 <details class="acc"><summary>A procedure doesn't show up</summary><div class="acc-body">Use <font face='Courier'>procedures</font> to see the available catalog. If the name doesn't match, try a variant (e.g. &ldquo;voter id&rdquo;, &ldquo;national id&rdquo;).</div></details>
 <details class="acc"><summary>It shows &ldquo;0 documents indexed&rdquo;</summary><div class="acc-body">The folder is empty or the path is wrong. Check that you chose the right folder when activating the agent.</div></details>
 <details class="acc"><summary>It says &ldquo;Invalid license&rdquo; or asks to reconnect</summary><div class="acc-body">Check that the key you pasted is correct (no extra spaces), make sure you have internet the first time you activate, and if you've been offline for more than 3 days, reconnect once to revalidate.</div></details>
-<details class="acc"><summary>&ldquo;No AI providers configured&rdquo;</summary><div class="acc-body"><font face='Courier'>guide</font> and free-form questions use AI — if the engine isn't configured, contact support. <font face='Courier'>documents</font>, <font face='Courier'>checklist</font>, <font face='Courier'>missing</font>, <font face='Courier'>expirations</font> and <font face='Courier'>procedures</font> still work locally, without AI.</div></details>
+<details class="acc"><summary>It says it's in LOCAL ONLY mode</summary><div class="acc-body">That's the default: the question needed the cloud AI and the agent sent nothing. It shows you what it can do without the cloud. If you want it to use the cloud, type &ldquo;use the cloud&rdquo; and ask again. If, with the cloud on, it says it couldn't connect, check your internet and try again in a couple of minutes; if it keeps happening, contact support.</div></details>
 <p><b>None of these fixed your problem?</b> Write to us directly — we'll gladly look into it with you.</p>
 <div class="callout cal-amber"><b>Questions?</b> Email us at <code>soporte@tuialista.com</code> or visit <a href="/soporte/"><code>tuialista.com/soporte</code></a> — we usually reply the same business day.</div>
 <h2 class="sec"><span class="n">7</span> Privacy and confidentiality</h2>
-<p><b>Your personal documents never leave your computer.</b></p>
-<ul><li>The agent reads and classifies the files <b>locally</b>, on your own machine. It doesn't upload them to any server or share them with any government office.</li><li>Classification, the checklist, and expiration detection all happen <b>on your machine</b>.</li><li>The only thing that travels over the internet is: (1) a check that your license is active — which doesn't include your documents —, and (2) when generating a guide or asking a question, a fragment (document type and your query) is sent to the AI engine to draft the reply.</li></ul>
+<p><b>By default, your files don't leave your computer.</b></p>
+<ul><li>TuIAlista starts in <b>local-only mode</b>: it sends nothing to the cloud AI.</li><li>The agent reads and classifies the files <b>locally</b>, on your own machine. It doesn't upload them to any server or share them with any government office.</li><li>Classification, the checklist, and expiration detection all happen <b>on your machine</b>.</li><li>The only thing that travels over the internet is the check that your license is active, which carries nothing from your files.</li><li>If you want answers from the cloud AI, type &ldquo;use the cloud&rdquo; in the agent's window. From then on, when an answer needs it, your question and the excerpts it requires travel encrypted; they are not stored or used for training.</li><li>In every answer that uses the cloud, the agent tells you how many characters traveled. To keep everything local again, type &ldquo;local only&rdquo;.</li></ul>
 <div class="callout cal-steel">The confidentiality of your ID documents is guaranteed by design: classification, the checklist and expirations are 100% local. Only &ldquo;guide&rdquo; and free-form questions share a fragment with the AI provider.</div>
 <div class="callout cal-amber"><b>Important reminder:</b> government requirements and processes change; always verify on the official website. This agent helps you get organized and prepared, but it's not an official government channel and its information can become outdated. Before visiting any government office, confirm requirements, costs and appointments on the corresponding official website.</div>
 
