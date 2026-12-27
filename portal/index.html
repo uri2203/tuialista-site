@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>TuIAlista — Mi panel</title>
+<script src="/lang.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -1587,7 +1588,7 @@ document.addEventListener("DOMContentLoaded", () => {
       var k=esc(l.license_key);
       return '<div class="lic-card"><div class="lic-head"><div class="lic-ico-wrap">'+
         '<div class="lic-ico"><i class="ti ti-robot"></i></div>'+
-        '<div class="lic-name">'+esc(l.agent_name||l.agent_id)+'</div></div>'+
+        '<div class="lic-name">'+esc((window.tuiaAgentText?tuiaAgentText(l.agent_id,"name",l.agent_name):l.agent_name)||l.agent_id)+'</div></div>'+
         '<span class="pill'+(active?" ok":"")+'"><span style="width:6px;height:6px;border-radius:50%;background:'+(active?"#1d9e75":"#94a3b8")+';display:inline-block"></span> '+esc(l.status)+'</span></div>'+
         '<table class="lic-table"><tr><td>'+T.lic+'</td><td class="v"><div class="lic-key">'+
         '<span class="mono">'+k+'</span> <button class="copy-btn" data-key="'+k+'"><i class="ti ti-copy" style="font-size:11px"></i> '+T.copy+'</button></div></td></tr>'+
@@ -1655,7 +1656,7 @@ document.addEventListener("DOMContentLoaded", () => {
       var k=esc(l.license_key);
       return '<div class="acard'+(trial?' trial':'')+'">'+
         '<div class="acard-head"><div class="acard-ico"><i class="ti ti-robot"></i></div>'+pill+'</div>'+
-        '<h3>'+esc(l.agent_name||l.agent_id)+'</h3>'+
+        '<h3>'+esc((window.tuiaAgentText?tuiaAgentText(l.agent_id,"name",l.agent_name):l.agent_name)||l.agent_id)+'</h3>'+
         '<table><tr><td>'+T.lic+'</td><td class="v"><span class="mono">'+k+'</span> '+
         '<button class="copy-btn" data-key="'+k+'"><i class="ti ti-copy" style="font-size:11px"></i> '+T.copy+'</button></td></tr>'+
         (whenLbl?'<tr><td>'+whenLbl+'</td><td class="v">'+whenVal+'</td></tr>':'')+'</table>'+
@@ -1716,7 +1717,7 @@ document.addEventListener("DOMContentLoaded", () => {
         var rows = active.map(function(l){
           total += Number(l.price_usd||0);
           if(l.current_period_end && (!next || l.current_period_end<next)) next=l.current_period_end;
-          return '<div class="row"><span>'+esc(l.agent_name||l.agent_id)+'</span><span>'+money(l.price_usd)+' USD</span></div>';
+          return '<div class="row"><span>'+esc((window.tuiaAgentText?tuiaAgentText(l.agent_id,"name",l.agent_name):l.agent_name)||l.agent_id)+'</span><span>'+money(l.price_usd)+' USD</span></div>';
         }).join("");
         var totalLbl = L("Total","Total","Total","Total","Gesamt","Totale") + (next?" · "+fmtShort(next):"");
         nc.innerHTML = rows + '<div class="row" style="padding-top:10px;border-top:1px solid var(--line);margin-top:6px">'+
@@ -1726,10 +1727,60 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     }
   }
+  // El catálogo del panel venía como maqueta fija: «Ya tienes este agente» en
+  // Documentos y Excel y «Prueba · 4 días» en Base de datos PARA TODOS los
+  // clientes, y la lista «Agregar más agentes» omitía justo esos tres. Aquí se
+  // pinta con las licencias reales del cliente (prueba en 6 idiomas, 27 dic 2026).
+  function renderStore(list){
+    var LG=(window.TUIA_LANG||document.documentElement.lang||"es").slice(0,2);
+    var D=(typeof I18N!=="undefined"&&(I18N[LG]||I18N.es))||{};
+    var MO=L("/mes","/mo","/mês","/mois","/Monat","/mese");
+    var own={};(list||[]).forEach(function(l){if(l.status==="active"||l.status==="trial")own[l.agent_id]=l;});
+    var minis=[];
+    document.querySelectorAll("#sec-catalog .store-card").forEach(function(card){
+      var nameEl=card.querySelector('[data-i18n^="agent."][data-i18n$=".name"]');
+      if(!nameEl)return;
+      var id=(nameEl.getAttribute("data-i18n").match(/^agent\.(.+)\.name$/)||[])[1];
+      if(!id)return;
+      var priceEl=card.querySelector(".store-card-price");
+      var num=priceEl&&(priceEl.textContent.match(/\$\s*([\d,.]+)/)||[])[1];
+      if(priceEl&&num&&id!=="as400")priceEl.textContent="$"+num+" USD"+MO;
+      card.querySelectorAll(".owned-badge, .pill.trial").forEach(function(x){x.remove();});
+      card.classList.remove("owned"); card.style.borderColor="";
+      var acts=card.querySelector(".acts"); if(!acts)return;
+      var lic=own[id], guia="/guia/"+id+"/"+(LG!=="es"?LG+"/":"");
+      if(lic){
+        card.classList.add("owned");
+        var badge=document.createElement("span");
+        badge.className=lic.status==="trial"?"pill trial":"owned-badge";
+        if(lic.status==="trial"){badge.style.marginBottom="10px";badge.style.alignSelf="flex-start";}
+        badge.innerHTML='<i class="ti ti-'+(lic.status==="trial"?"clock":"check")+'" style="font-size:11px"></i> '+
+          esc(lic.status==="trial"?L("Prueba","Trial","Teste","Essai","Testphase","Prova")+" · "+fmt(lic.trial_ends_at):(D["portal.store.owned"]||"✓"));
+        card.insertBefore(badge, card.querySelector("p"));
+        acts.innerHTML='<a class="btn btn-ghost btn-sm" href="https://github.com/uri2203/tuialista-site/releases/download/agents/agent-'+esc(id)+'.exe" download><i class="ti ti-download"></i> '+esc(D["portal.card.download"]||"↓")+'</a>'+
+          '<a class="btn btn-ghost btn-sm" href="'+guia+'">'+esc(D["portal.card.manual"]||"Manual")+'</a>';
+      } else if(id!=="as400"){
+        acts.innerHTML='<a class="btn btn-signal btn-sm btn-flex" href="#"><i class="ti ti-credit-card"></i> '+esc(D["portal.card.subscribe"]||"→")+'</a>';
+        var bt=acts.querySelector("a");
+        bt.addEventListener("click",function(e){e.preventDefault();
+          if(window.TuiaCheckout)TuiaCheckout.open(id,(D["agent."+id+".name"]||nameEl.textContent||"").trim(),num?Number(num):null);});
+        minis.push({id:id,icon:(card.querySelector(".store-ico i")||{}).className||"ti ti-robot",price:num});
+      }
+    });
+    var grid=document.querySelector("#sec-agents .catalog-mini-grid");
+    if(grid){
+      grid.innerHTML=minis.map(function(m){
+        return '<div class="cat-mini" data-sec-go="catalog"><i class="'+esc(m.icon)+'"></i><h4>'+esc(D["agent."+m.id+".name"]||m.id)+'</h4>'+
+          '<div class="p">$'+esc(m.price||"")+' USD'+MO+'</div><div class="add-badge"><i class="ti ti-plus" style="font-size:12px"></i> '+esc(D["portal.catalog.add"]||"+")+'</div></div>';
+      }).join("");
+      grid.querySelectorAll(".cat-mini").forEach(function(c){c.addEventListener("click",function(){
+        if(typeof showSection==="function")showSection("catalog");else if(window.showSection)window.showSection("catalog");});});
+    }
+  }
   function loadData(){
     api("/api/me/summary").then(renderSummary).catch(function(){});
     api("/api/me/licenses").then(function(d){
-      var l=d.licenses||[];renderLicenses(l);renderAgents(l);
+      var l=d.licenses||[];renderLicenses(l);renderAgents(l);renderStore(l);
       api("/api/me/billing").then(function(b){renderBilling(b,l);}).catch(function(){renderBilling(null,l);});
     }).catch(function(){});
   }

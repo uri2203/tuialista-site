@@ -16,6 +16,7 @@
     if (ref) { try { localStorage.setItem("tuialista_ref", ref); localStorage.setItem("tuialista_ref_ts", String(Date.now())); } catch (e) {} }
     if (agent) {
       var p = new URLSearchParams(); p.set("agent", agent); if (ref) p.set("ref", ref);
+      if (q.get("lang")) p.set("lang", q.get("lang"));
       location.replace("/catalogo/?" + p.toString());
     } else if (ref) {
       location.replace("/portal/?ref=" + encodeURIComponent(ref) + "#register");
@@ -24,6 +25,7 @@
 })();
 </script>
 <title>TuIAlista — Agentes de IA que trabajan dentro de tu negocio</title>
+<script src="/lang.js"></script>
 <meta name="description" content="Agentes de inteligencia artificial que corren localmente en tu equipo, con tus datos y tus sistemas. Tus datos nunca salen. Licencia mensual, sin complicaciones.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
