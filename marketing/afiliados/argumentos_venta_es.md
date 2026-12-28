@@ -19,16 +19,16 @@ La IA genérica (como ChatGPT) parece la respuesta… hasta que te das cuenta de
 
 ---
 
-## 2. El diferenciador: procesamiento 100% local
+## 2. El diferenciador: solo local de arranque
 
 Este es **el argumento que cierra ventas**. Apréndetelo:
 
-> **Con TuIAlista, los datos del cliente nunca salen de su equipo.**
+> **Con TuIAlista, los archivos del cliente no salen de su equipo. La IA en la nube, solo si él la prende.**
 
-- Cada agente **corre localmente**, en la propia computadora o servidor del cliente.
-- Nosotros **nunca recibimos ni almacenamos** el contenido de sus archivos, contratos, facturas o correos.
-- Nuestra plataforma central **solo valida la licencia** (que el pago esté al día). Nada más.
-- Es un **compromiso por escrito** y una arquitectura verificable, no una promesa de marketing.
+- El producto **arranca en modo solo local**: cada agente lee y procesa los archivos en la propia computadora o servidor del cliente, y los botones del catálogo funcionan sin nube.
+- Con la nube apagada, **no recibimos nada** del contenido de sus archivos, contratos, facturas o correos. Si el cliente escribe «usar la nube», viajan cifrados su pregunta y los fragmentos que hacen falta; no se guardan ni se usan para entrenar, y cada respuesta le dice cuántos caracteres viajaron.
+- En solo local, nuestra plataforma central **solo valida la licencia** (que el pago esté al día) y avisa si hay versión nueva.
+- Es un **compromiso por escrito**, no una promesa de marketing.
 
 **Por qué esto vende:** el cliente obtiene el poder de la IA **sin el riesgo de la fuga de datos**. Para un contador, un abogado, un hospital, un banco o cualquiera que maneje información sensible, esto no es un lujo: es la única forma en que pueden usar IA sin violar la confidencialidad de sus clientes.
 
@@ -59,7 +59,7 @@ Consulta cualquier base de datos en lenguaje natural. Solo lectura: nunca daña 
 *Le sirve a:* negocios con un sistema/ERP donde la información está pero nadie sabe sacarla sin un técnico.
 
 **Correo — $15/mes**
-Organiza, prioriza y redacta respuestas al correo, procesándolo localmente. Los emails nunca salen del equipo.
+Organiza, prioriza y redacta respuestas al correo, en el equipo del cliente. Los correos no salen del equipo sin su permiso.
 *Le sirve a:* ejecutivos y equipos saturados de correo que no confiarían su bandeja a un servicio en la nube.
 
 **Actas y Reuniones — $19/mes**
@@ -135,7 +135,7 @@ Consulta el sistema legacy y entiende su código RPG sin ser experto. El puente 
 
 ### "¿Es seguro? No quiero que mis datos anden por ahí."
 Esta objeción **es tu mejor argumento**. TuIAlista es justo lo contrario del riesgo:
-> "Precisamente por eso existe TuIAlista. Todo se procesa **en tu propio equipo**. Tus contratos, facturas y correos **nunca salen** de tu computadora. Nosotros no vemos ni guardamos tu información — nuestra plataforma solo revisa que tu licencia esté al día. Es un compromiso por escrito."
+> "Precisamente por eso existe TuIAlista. Todo se procesa **en tu propio equipo**. De arranque está en modo solo local: tus contratos, facturas y correos **no salen** de tu computadora y nuestra plataforma solo revisa que tu licencia esté al día. La IA en la nube solo se usa si tú la prendes, y cada respuesta te dice qué viajó. Es un compromiso por escrito."
 
 ### "¿Por qué no simplemente uso ChatGPT?"
 > "ChatGPT es genial para escribir un correo genérico. Pero para que te ayude con **tus** contratos o **tus** facturas, tienes que **subírselos a un servidor ajeno** — y ahí pierdes la confidencialidad de tus clientes. TuIAlista trabaja con tus datos reales **sin sacarlos de tu equipo**, y cada agente está especializado en un trabajo concreto, no es un asistente 'para todo'."

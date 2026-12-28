@@ -6,7 +6,7 @@
 
 ## 1. Qué es el Programa de Afiliados
 
-TuIAlista vende agentes de inteligencia artificial que corren **100% localmente** en el equipo del cliente. No vendemos de forma directa: nuestro modelo de crecimiento se apoya en **afiliados** — personas y empresas que recomiendan TuIAlista y cobran por cada cliente que traen.
+TuIAlista vende agentes de inteligencia artificial que corren **en el equipo del cliente** y arrancan en modo solo local. No vendemos de forma directa: nuestro modelo de crecimiento se apoya en **afiliados** — personas y empresas que recomiendan TuIAlista y cobran por cada cliente que traen.
 
 Lo que te hace diferente de un anuncio:
 
@@ -131,7 +131,7 @@ Resumen de estados que verás en tu panel:
 - **Un cliente, un afiliado.** El cliente pertenece al afiliado que lo trajo.
 - **No hay límite de ganancias ni de referidos.** Puedes referir 1 o 1,000 clientes.
 - **Puedes referir empresas grandes.** El agente Premium AS/400 (desde $299/mes) está pensado justo para eso, y tu comisión escala con el precio.
-- **Vende con la verdad.** Nuestro diferenciador es real: los datos del cliente nunca salen de su equipo. No prometas cosas que el producto no hace; no hace falta.
+- **Vende con la verdad.** Nuestro diferenciador es real: los archivos del cliente no salen de su equipo sin su permiso; la IA en la nube solo se usa si él la prende. No prometas cosas que el producto no hace; no hace falta.
 
 ---
 

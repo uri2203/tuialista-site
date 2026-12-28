@@ -6,7 +6,7 @@
 
 ## 1. What the Affiliate Program is
 
-TuIAlista sells AI agents that run **100% locally** on the customer's own computer. We don't sell directly: our growth model relies on **affiliates** — people and companies who recommend TuIAlista and get paid for every customer they bring in.
+TuIAlista sells AI agents that run **on the customer's own computer** and start in local-only mode. We don't sell directly: our growth model relies on **affiliates** — people and companies who recommend TuIAlista and get paid for every customer they bring in.
 
 What makes this different from running an ad:
 
@@ -131,7 +131,7 @@ Summary of the statuses you'll see in your dashboard:
 - **One customer, one affiliate.** The customer belongs to the affiliate who brought them in.
 - **No cap on earnings or referrals.** You can refer 1 or 1,000 customers.
 - **You can refer large companies.** The Premium AS/400 agent (from $299/month) is designed exactly for that, and your commission scales with the price.
-- **Sell with the truth.** Our differentiator is real: the customer's data never leaves their computer. Don't promise things the product doesn't do; you don't need to.
+- **Sell with the truth.** Our differentiator is real: the customer's files don't leave their computer without their permission; cloud AI is used only if they turn it on. Don't promise things the product doesn't do; you don't need to.
 
 ---
 

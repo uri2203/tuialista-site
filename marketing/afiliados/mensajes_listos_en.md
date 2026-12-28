@@ -13,7 +13,7 @@
 
 **A) General**
 ```
-Hi [name] 👋 Sharing something I thought you'd find useful: TuIAlista, AI agents that work with your documents, Excel, and invoices... but WITHOUT uploading anything to the internet. It all runs on your own computer, your data never leaves. From $9 a month and with a 7-day free trial. Here: YOUR_LINK
+Hi [name] 👋 Sharing something I thought you'd find useful: TuIAlista, AI agents that work with your documents, Excel, and invoices... without uploading your files to the internet: it all runs on your own computer, and cloud AI is used only if you turn it on. From $9 a month and with a 7-day free trial. Here: YOUR_LINK
 ```
 
 **B) For an accountant/firm**
@@ -39,7 +39,7 @@ Hey [name], AI that runs on YOUR computer without sending your data to the inter
 ```
 Want to use AI at your company but hesitant to upload confidential information to the cloud?
 
-I came across TuIAlista and it made sense to me: specialized AI agents that run 100% LOCALLY, on the customer's own computer. Contracts, invoices, and emails NEVER leave the company. The platform only validates the license.
+I came across TuIAlista and it made sense to me: specialized AI agents that run on the customer's own computer and start in local-only mode. Contracts, invoices, and emails don't leave the company without their permission.
 
 There are 16 agents, each for a concrete pain point:
 • Contracts & renewals (flags clauses and expirations)
@@ -59,7 +59,7 @@ For those of you who run a business 👇
 
 Imagine being able to ask your files: "which contracts expire this month?", "did I pay this invoice twice?", "give me total sales by product"... and getting an instant answer.
 
-That's what TuIAlista does. And the best part: EVERYTHING stays on your computer, your data never goes to the internet. From $9 a month and with a 7-day free trial.
+That's what TuIAlista does. And the best part: your files stay on your computer, and cloud AI is used only if you turn it on. From $9 a month and with a 7-day free trial.
 
 Here's the link 👉 YOUR_LINK
 ```
@@ -77,7 +77,7 @@ More info: YOUR_LINK
 ```
 Lawyers and firms: how many hours go into reviewing contracts clause by clause?
 
-TuIAlista's Contracts agent extracts the key terms, alerts you to renewals, and flags risky clauses. And since it runs on your own computer, your clients' information never leaves your office.
+TuIAlista's Contracts agent extracts the key terms, alerts you to renewals, and flags risky clauses. And since it runs on your own computer, your clients' information doesn't leave your office without your permission.
 
 7-day trial: YOUR_LINK
 ```
@@ -96,7 +96,7 @@ I'm reaching out because I think this fits [your company/your work].
 
 It's called TuIAlista: specialized AI agents that help you with concrete tasks —reading contracts, analyzing Excel, reviewing invoices, querying your database— by talking to them in plain language.
 
-What makes it different from other AI tools is that everything is processed LOCALLY, on your own computer. Your documents, invoices, and emails never leave your company; the platform only validates the license. It's a written commitment.
+What makes it different from other AI tools is that it starts in local-only mode, on your own computer: your documents, invoices, and emails don't leave your company, and cloud AI is used only if you turn it on. It's a written commitment.
 
 Each agent costs from $9 a month, you pay only for the one you use, and you get 7 free days to try it with your own files.
 
@@ -143,7 +143,7 @@ Hi [name], did you get a chance to look at the TuIAlista I shared? No pressure, 
 
 **C) Follow-up adding a piece of value**
 ```
-Hi [name], I thought of you because this solves exactly what you mentioned about [problem they raised]. The [agent] agent does precisely that, and since it runs locally, your data never leaves your computer. Shall we try it? YOUR_LINK
+Hi [name], I thought of you because this solves exactly what you mentioned about [problem they raised]. The [agent] agent does precisely that, and since it runs locally, your files don't leave your computer without your permission. Shall we try it? YOUR_LINK
 ```
 
 **D) Final touch (friendly close)**

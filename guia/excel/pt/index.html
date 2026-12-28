@@ -4,6 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Guia &middot; Agente de Excel e Dados — TuIAlista</title>
+<link rel="canonical" href="https://tuialista.com/guia/excel/pt/">
+<link rel="alternate" hreflang="es" href="https://tuialista.com/guia/excel/">
+<link rel="alternate" hreflang="en" href="https://tuialista.com/guia/excel/en/">
+<link rel="alternate" hreflang="pt" href="https://tuialista.com/guia/excel/pt/">
+<link rel="alternate" hreflang="fr" href="https://tuialista.com/guia/excel/fr/">
+<link rel="alternate" hreflang="de" href="https://tuialista.com/guia/excel/de/">
+<link rel="alternate" hreflang="it" href="https://tuialista.com/guia/excel/it/">
+<link rel="alternate" hreflang="x-default" href="https://tuialista.com/guia/excel/">
 <meta name="description" content="Como usar o Agente de Excel e Dados da TuIAlista: instala&ccedil;&atilde;o, comandos, exemplos e perguntas frequentes.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -86,7 +94,7 @@
   <div class="quick">
     <h3>O que resolve e o que você precisa?</h3>
     <p>Não é um chat que só comenta seus dados: é um analista que <b>executa</b> a operação de verdade (em um sandbox local seguro, isolado do seu sistema) e entrega o resultado — tabela na tela e o arquivo Excel ou gráfico prontos para abrir.</p>
-    <ul><li><b>Você precisa:</b> sua chave de licença (<font face='Courier'>TIA-XXXX-XXXX-XXXX-XXXX</font>) e a pasta com suas planilhas Excel (.xlsx) ou CSV. Nada de Python nem fórmulas.</li><li><b>Primeiro resultado em menos de 5 minutos:</b> instala, ativa, escolhe sua pasta e pede <i>&ldquo;total de vendas por mês e faça o gráfico&rdquo;</i>.</li><li><b>Seus dados nunca saem do seu computador</b> — para a IA só vai a estrutura (colunas), nunca os dados, e as receitas mais comuns nem usam IA.</li><li><b>Começa no modo só local:</b> não envia nada para a IA na nuvem até você escrever &laquo;usar a nuvem&raquo;.</li></ul>
+    <ul><li><b>Você precisa:</b> sua chave de licença (<font face='Courier'>TIA-XXXX-XXXX-XXXX-XXXX</font>) e a pasta com suas planilhas Excel (.xlsx) ou CSV. Nada de Python nem fórmulas.</li><li><b>Primeiro resultado em menos de 5 minutos:</b> instala, ativa, escolhe sua pasta e pede <i>&ldquo;total de vendas por mês e faça o gráfico&rdquo;</i>.</li><li><b>Seus dados não saem do seu computador sem a sua permissão</b> — as receitas mais comuns nem usam IA; com a IA na nuvem ligada, para a IA só vão os nomes das colunas e uma amostra de 3 linhas por planilha, nunca a planilha inteira.</li><li><b>Começa no modo só local:</b> não envia nada para a IA na nuvem até você escrever &laquo;usar a nuvem&raquo;.</li></ul>
     <div class="callout cal-amber"><b>Aviso:</b> é uma ferramenta de apoio à análise. Trabalha sobre seus dados reais (não uma amostra) para as receitas e operações automáticas; em tarefas novas com IA, <b>verifique os números críticos</b> antes de decidir com base neles.</div>
     <div class="callout cal-amber"><b>D&uacute;vidas?</b> Escreva para <code>soporte@tuialista.com</code> ou acesse <a href="/soporte/"><code>tuialista.com/soporte</code></a> — normalmente respondemos no mesmo dia &uacute;til.</div>
   </div>
@@ -144,8 +152,8 @@
 <div class="callout cal-amber"><b>D&uacute;vidas?</b> Escreva para <code>soporte@tuialista.com</code> ou acesse <a href="/soporte/"><code>tuialista.com/soporte</code></a> — normalmente respondemos no mesmo dia &uacute;til.</div>
 <h2 class="sec"><span class="n">7</span> Privacidade e confidencialidade</h2>
 <p><b>De início, seus arquivos não saem do seu computador.</b></p>
-<ul><li>A TuIAlista começa no <b>modo só local</b>: não envia nada para a IA na nuvem.</li><li>As <b>receitas automáticas</b> (conciliar, consolidar, contas a receber, estoque, trazer dados de outra tabela, tabelas dinâmicas, fluxo de caixa...) rodam <b>100% local, sem IA</b>.</li><li>Para tarefas novas com IA (modo especialista), para a IA só é enviada a <b>estrutura</b> (nomes de colunas), nunca seus dados.</li><li>A única coisa que viaja pela internet é a verificação de que sua licença está ativa, que não leva nada dos seus arquivos.</li><li>Se quiser respostas com a IA na nuvem, escreva &laquo;usar a nuvem&raquo; na janela do agente. A partir daí, quando uma resposta precisar, viajam criptografados sua pergunta e os trechos necessários; não são guardados nem usados para treinar.</li><li>Em cada resposta que usar a nuvem, o agente diz quantos caracteres viajaram. Para que nada volte a sair, escreva &laquo;só local&raquo;.</li></ul>
-<div class="callout cal-steel">O sandbox onde o código gerado é executado roda <b>localmente</b> — nunca em um servidor externo. Seus números, valores e dados de clientes não saem do seu computador em nenhum momento do processo.</div>
+<ul><li>A TuIAlista começa no <b>modo só local</b>: não envia nada para a IA na nuvem.</li><li>As <b>receitas automáticas</b> (conciliar, consolidar, contas a receber, estoque, trazer dados de outra tabela, tabelas dinâmicas, fluxo de caixa...) rodam <b>100% local, sem IA</b>.</li><li>Para tarefas novas com IA (modo especialista, só com a nuvem ligada), para a IA vão a <b>estrutura</b> (nomes e tipos de colunas) e uma <b>amostra de 3 linhas</b> por planilha, nunca a planilha inteira. O cálculo com todos os seus números é feito no seu computador.</li><li>A única coisa que viaja pela internet é a verificação de que sua licença está ativa, que não leva nada dos seus arquivos.</li><li>Se quiser respostas com a IA na nuvem, escreva &laquo;usar a nuvem&raquo; na janela do agente. A partir daí, quando uma resposta precisar, viajam criptografados sua pergunta e os trechos necessários; não são guardados nem usados para treinar.</li><li>Em cada resposta que usar a nuvem, o agente diz quantos caracteres viajaram. Para que nada volte a sair, escreva &laquo;só local&raquo;.</li></ul>
+<div class="callout cal-steel">O sandbox onde o código gerado é executado roda <b>localmente</b> — nunca em um servidor externo. A operação sobre todos os seus números roda no seu computador; a planilha inteira nunca é enviada.</div>
 <div class="callout cal-amber"><b>Lembrete importante:</b> este agente é uma ferramenta de apoio à análise, não um substituto do seu julgamento. As receitas testadas são confiáveis; em tarefas novas resolvidas com IA, verifique os números críticos no seu arquivo original antes de tomar decisões importantes com eles.</div>
 
 </main>
