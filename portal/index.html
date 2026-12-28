@@ -1509,8 +1509,8 @@ document.addEventListener("DOMContentLoaded", () => {
   var lang=(typeof detectLang==="function")?detectLang():"es", EN=lang==="en";
   function L(es,en,pt,fr,de,it){return {es:es,en:en,pt:pt,fr:fr,de:de,it:it}[lang]||es;}
   var T={
-    title:L("Entra a tu cuenta","Sign in to your account","Entre na sua conta","Connectez-vous à votre compte","Melde dich in deinem Konto an","Accedi al tuo account"),
-    sub:L("Accede con tu correo y contraseña.","Sign in with your email and password.","Acesse com seu e-mail e senha.","Connectez-vous avec votre e-mail et votre mot de passe.","Melde dich mit E-Mail und Passwort an.","Accedi con la tua e-mail e password."),
+    title:L("Entra a tu cuenta","Sign in to your account","Entre na sua conta","Connectez-vous à votre compte","Melden Sie sich in Ihrem Konto an","Accedi al tuo account"),
+    sub:L("Accede con tu correo y contraseña.","Sign in with your email and password.","Acesse com seu e-mail e senha.","Connectez-vous avec votre e-mail et votre mot de passe.","Melden Sie sich mit E-Mail und Passwort an.","Accedi con la tua e-mail e password."),
     email:L("Correo","Email","E-mail","E-mail","E-Mail","E-mail"), pw:L("Contraseña","Password","Senha","Mot de passe","Passwort","Password"),
     enter:L("Entrar","Sign in","Entrar","Se connecter","Anmelden","Accedi"), wait:L("Entrando…","Signing in…","Entrando…","Connexion…","Anmeldung…","Accesso…"),
     bad:L("Correo o contraseña incorrectos.","Wrong email or password.","E-mail ou senha incorretos.","E-mail ou mot de passe incorrect.","E-Mail oder Passwort falsch.","E-mail o password errati."),
@@ -1520,45 +1520,45 @@ document.addEventListener("DOMContentLoaded", () => {
     renews:L("Renueva","Renews","Renova","Renouvellement","Verlängerung","Rinnovo"), trial:L("Prueba termina","Trial ends","Teste termina","Fin de l'essai","Testphase endet","Prova termina"), dl:L("Descargar agente","Download agent","Baixar agente","Télécharger l'agent","Agent herunterladen","Scarica l'agente"),
     noAcct:L("¿No tienes cuenta?","No account?","Não tem conta?","Pas de compte ?","Kein Konto?","Non hai un account?"), createAcct:L("Crear cuenta","Create account","Criar conta","Créer un compte","Konto erstellen","Crea un account"),
     hasAcct:L("¿Ya tienes cuenta?","Already have an account?","Já tem conta?","Vous avez déjà un compte ?","Schon ein Konto?","Hai già un account?"),
-    regTitle:L("Crea tu cuenta","Create your account","Crie sua conta","Créez votre compte","Erstelle dein Konto","Crea il tuo account"),
-    regSub:L("Regístrate para acceder a tus agentes.","Sign up to access your agents.","Cadastre-se para acessar seus agentes.","Inscrivez-vous pour accéder à vos agents.","Registriere dich, um auf deine Agenten zuzugreifen.","Registrati per accedere ai tuoi agenti."),
+    regTitle:L("Crea tu cuenta","Create your account","Crie sua conta","Créez votre compte","Erstellen Sie Ihr Konto","Crea il tuo account"),
+    regSub:L("Regístrate para acceder a tus agentes.","Sign up to access your agents.","Cadastre-se para acessar seus agentes.","Inscrivez-vous pour accéder à vos agents.","Registrieren Sie sich, um auf Ihre Agenten zuzugreifen.","Registrati per accedere ai tuoi agenti."),
     bd:L("Fecha de nacimiento","Date of birth","Data de nascimento","Date de naissance","Geburtsdatum","Data di nascita"),
     legal:L('Acepto los <a href="/legal/terminos" target="_blank">Términos</a>, el <a href="/legal/privacidad" target="_blank">Aviso de Privacidad</a> y el <a href="/legal/deslinde-ia" target="_blank">Deslinde de IA</a>.','I accept the <a href="/legal/terminos" target="_blank">Terms</a>, the <a href="/legal/privacidad" target="_blank">Privacy Notice</a> and the <a href="/legal/deslinde-ia" target="_blank">AI Disclaimer</a>.','Aceito os <a href="/legal/terminos" target="_blank">Termos</a>, o <a href="/legal/privacidad" target="_blank">Aviso de Privacidade</a> e o <a href="/legal/deslinde-ia" target="_blank">Aviso sobre IA</a>.','J\'accepte les <a href="/legal/terminos" target="_blank">Conditions</a>, l\'<a href="/legal/privacidad" target="_blank">Avis de confidentialité</a> et l\'<a href="/legal/deslinde-ia" target="_blank">Avertissement IA</a>.','Ich akzeptiere die <a href="/legal/terminos" target="_blank">AGB</a>, die <a href="/legal/privacidad" target="_blank">Datenschutzerklärung</a> und den <a href="/legal/deslinde-ia" target="_blank">KI-Haftungsausschluss</a>.','Accetto i <a href="/legal/terminos" target="_blank">Termini</a>, l\'<a href="/legal/privacidad" target="_blank">Informativa sulla privacy</a> e il <a href="/legal/deslinde-ia" target="_blank">Disclaimer IA</a>.'),
     create:L("Crear cuenta","Create account","Criar conta","Créer un compte","Konto erstellen","Crea un account"), creating:L("Creando…","Creating…","Criando…","Création…","Wird erstellt…","Creazione…"),
-    verTitle:L("Verifica tu correo","Verify your email","Verifique seu e-mail","Vérifiez votre e-mail","Bestätige deine E-Mail","Verifica la tua e-mail"),
+    verTitle:L("Verifica tu correo","Verify your email","Verifique seu e-mail","Vérifiez votre e-mail","Bestätigen Sie Ihre E-Mail","Verifica la tua e-mail"),
     verSub:L("Te enviamos un código de 6 dígitos a","We sent a 6-digit code to","Enviamos um código de 6 dígitos para","Nous avons envoyé un code à 6 chiffres à","Wir haben einen 6-stelligen Code gesendet an","Abbiamo inviato un codice di 6 cifre a"),
     code:L("Código","Code","Código","Code","Code","Codice"), verify:L("Verificar","Verify","Verificar","Vérifier","Bestätigen","Verifica"), verifying:L("Verificando…","Verifying…","Verificando…","Vérification…","Wird bestätigt…","Verifica…"),
     resend:L("Reenviar código","Resend code","Reenviar código","Renvoyer le code","Code erneut senden","Invia di nuovo il codice"), back:L("Volver","Back","Voltar","Retour","Zurück","Indietro"), resent:L("Código reenviado.","Code sent again.","Código reenviado.","Code renvoyé.","Code erneut gesendet.","Codice inviato di nuovo."),
     forgot:L("¿Olvidaste tu contraseña?","Forgot your password?","Esqueceu sua senha?","Mot de passe oublié ?","Passwort vergessen?","Password dimenticata?"),
     fgtTitle:L("Restablecer contraseña","Reset password","Redefinir senha","Réinitialiser le mot de passe","Passwort zurücksetzen","Reimposta password"),
-    fgtSub:L("Escribe tu correo y te enviaremos un código.","Enter your email and we'll send you a code.","Digite seu e-mail e enviaremos um código.","Saisissez votre e-mail et nous vous enverrons un code.","Gib deine E-Mail ein und wir senden dir einen Code.","Inserisci la tua e-mail e ti invieremo un codice."),
+    fgtSub:L("Escribe tu correo y te enviaremos un código.","Enter your email and we'll send you a code.","Digite seu e-mail e enviaremos um código.","Saisissez votre e-mail et nous vous enverrons un code.","Geben Sie Ihre E-Mail ein, und wir senden Ihnen einen Code.","Inserisci la tua e-mail e ti invieremo un codice."),
     sendCode:L("Enviar código","Send code","Enviar código","Envoyer le code","Code senden","Invia codice"), sending:L("Enviando…","Sending…","Enviando…","Envoi…","Wird gesendet…","Invio…"),
     rstTitle:L("Nueva contraseña","New password","Nova senha","Nouveau mot de passe","Neues Passwort","Nuova password"),
-    rstSub:L("Escribe el código que enviamos a","Enter the code we sent to","Digite o código que enviamos para","Saisissez le code envoyé à","Gib den Code ein, gesendet an","Inserisci il codice inviato a"),
+    rstSub:L("Escribe el código que enviamos a","Enter the code we sent to","Digite o código que enviamos para","Saisissez le code envoyé à","Geben Sie den Code ein, gesendet an","Inserisci il codice inviato a"),
     savePw:L("Cambiar contraseña","Change password","Alterar senha","Changer le mot de passe","Passwort ändern","Cambia password"), saving:L("Guardando…","Saving…","Salvando…","Enregistrement…","Wird gespeichert…","Salvataggio…"),
-    pwChanged:L("Contraseña cambiada. Inicia sesión.","Password changed. Sign in.","Senha alterada. Faça login.","Mot de passe modifié. Connectez-vous.","Passwort geändert. Melde dich an.","Password cambiata. Accedi."),
+    pwChanged:L("Contraseña cambiada. Inicia sesión.","Password changed. Sign in.","Senha alterada. Faça login.","Mot de passe modifié. Connectez-vous.","Passwort geändert. Bitte melden Sie sich an.","Password cambiata. Accedi."),
     changeMachine:L("Cambié de equipo","I got a new device","Troquei de aparelho","J'ai changé d'appareil","Ich habe ein neues Gerät","Ho cambiato dispositivo"),
-    changeMachineConfirm:L("Esto libera tu licencia de la computadora anterior para poder activarla en la nueva. ¿Continuar?","This frees your license from the previous computer so you can activate it on the new one. Continue?","Isto libera sua licença do computador anterior para ativá-la no novo. Continuar?","Ceci libère votre licence de l'ancien ordinateur pour l'activer sur le nouveau. Continuer ?","Dies gibt deine Lizenz vom alten Computer frei, damit du sie auf dem neuen aktivieren kannst. Fortfahren?","Questo libera la tua licenza dal computer precedente per attivarla su quello nuovo. Continuare?"),
-    changeMachineOk:L("Listo. Ya puedes activar la licencia en tu equipo nuevo.","Done. You can now activate the license on your new device.","Pronto. Já pode ativar a licença no seu novo aparelho.","Terminé. Vous pouvez maintenant activer la licence sur votre nouvel appareil.","Fertig. Du kannst die Lizenz jetzt auf deinem neuen Gerät aktivieren.","Fatto. Ora puoi attivare la licenza sul tuo nuovo dispositivo."),
-    changeMachineLimited:L("Alcanzaste el máximo de cambios de equipo por ahora. Escríbenos a soporte si necesitas otro.","You've reached the device-change limit for now. Contact support if you need another.","Você atingiu o limite de trocas de aparelho por enquanto. Fale com o suporte se precisar de outra.","Vous avez atteint la limite de changements d'appareil pour l'instant. Contactez le support si besoin.","Du hast das Limit für Gerätewechsel vorerst erreicht. Kontaktiere den Support, falls du einen weiteren brauchst.","Hai raggiunto il limite di cambi dispositivo per ora. Contatta l'assistenza se te ne serve un altro."),
+    changeMachineConfirm:L("Esto libera tu licencia de la computadora anterior para poder activarla en la nueva. ¿Continuar?","This frees your license from the previous computer so you can activate it on the new one. Continue?","Isto libera sua licença do computador anterior para ativá-la no novo. Continuar?","Ceci libère votre licence de l'ancien ordinateur pour l'activer sur le nouveau. Continuer ?","Dies gibt Ihre Lizenz vom alten Computer frei, damit Sie sie auf dem neuen aktivieren können. Fortfahren?","Questo libera la tua licenza dal computer precedente per attivarla su quello nuovo. Continuare?"),
+    changeMachineOk:L("Listo. Ya puedes activar la licencia en tu equipo nuevo.","Done. You can now activate the license on your new device.","Pronto. Já pode ativar a licença no seu novo aparelho.","Terminé. Vous pouvez maintenant activer la licence sur votre nouvel appareil.","Fertig. Sie können die Lizenz jetzt auf Ihrem neuen Gerät aktivieren.","Fatto. Ora puoi attivare la licenza sul tuo nuovo dispositivo."),
+    changeMachineLimited:L("Alcanzaste el máximo de cambios de equipo por ahora. Escríbenos a soporte si necesitas otro.","You've reached the device-change limit for now. Contact support if you need another.","Você atingiu o limite de trocas de aparelho por enquanto. Fale com o suporte se precisar de outra.","Vous avez atteint la limite de changements d'appareil pour l'instant. Contactez le support si besoin.","Sie haben das Limit für Gerätewechsel vorerst erreicht. Wenden Sie sich an den Support, falls Sie einen weiteren brauchen.","Hai raggiunto il limite di cambi dispositivo per ora. Contatta l'assistenza se te ne serve un altro."),
     changeMachineErr:L("No se pudo liberar el equipo. Inténtalo de nuevo.","Couldn't free the device. Try again.","Não foi possível liberar o aparelho. Tente novamente.","Impossible de libérer l'appareil. Réessayez.","Gerät konnte nicht freigegeben werden. Versuche es erneut.","Impossibile liberare il dispositivo. Riprova.")
   };
   function errmsg(c){
     var M={
-      menor_de_edad:L("Debes ser mayor de edad.","You must be of legal age.","Você deve ser maior de idade.","Vous devez être majeur.","Du musst volljährig sein.","Devi essere maggiorenne."),
-      email_ya_registrado:L("Ese correo ya está registrado. Inicia sesión.","That email is already registered. Sign in.","Esse e-mail já está registrado. Faça login.","Cet e-mail est déjà enregistré. Connectez-vous.","Diese E-Mail ist bereits registriert. Melde dich an.","Questa e-mail è già registrata. Accedi."),
+      menor_de_edad:L("Debes ser mayor de edad.","You must be of legal age.","Você deve ser maior de idade.","Vous devez être majeur.","Sie müssen volljährig sein.","Devi essere maggiorenne."),
+      email_ya_registrado:L("Ese correo ya está registrado. Inicia sesión.","That email is already registered. Sign in.","Esse e-mail já está registrado. Faça login.","Cet e-mail est déjà enregistré. Connectez-vous.","Diese E-Mail ist bereits registriert. Bitte melden Sie sich an.","Questa e-mail è già registrata. Accedi."),
       password_corto:L("La contraseña debe tener al menos 8 caracteres.","Password must be at least 8 characters.","A senha deve ter pelo menos 8 caracteres.","Le mot de passe doit contenir au moins 8 caractères.","Das Passwort muss mindestens 8 Zeichen haben.","La password deve contenere almeno 8 caratteri."),
       email_invalido:L("Correo no válido.","Invalid email.","E-mail inválido.","E-mail non valide.","Ungültige E-Mail.","E-mail non valida."),
       fecha_invalida:L("Fecha de nacimiento no válida.","Invalid date of birth.","Data de nascimento inválida.","Date de naissance non valide.","Ungültiges Geburtsdatum.","Data di nascita non valida."),
-      legal_not_accepted:L("Debes aceptar los términos.","You must accept the terms.","Você deve aceitar os termos.","Vous devez accepter les conditions.","Du musst die Bedingungen akzeptieren.","Devi accettare i termini."),
+      legal_not_accepted:L("Debes aceptar los términos.","You must accept the terms.","Você deve aceitar os termos.","Vous devez accepter les conditions.","Sie müssen die Bedingungen akzeptieren.","Devi accettare i termini."),
       rate_limited:L("Demasiados intentos. Intenta más tarde.","Too many attempts. Try later.","Muitas tentativas. Tente mais tarde.","Trop de tentatives. Réessayez plus tard.","Zu viele Versuche. Versuche es später.","Troppi tentativi. Riprova più tardi."),
       codigo_incorrecto:L("Código incorrecto.","Incorrect code.","Código incorreto.","Code incorrect.","Falscher Code.","Codice errato."),
       codigo_expirado:L("El código expiró. Reenvía uno nuevo.","The code expired. Request a new one.","O código expirou. Solicite um novo.","Le code a expiré. Demandez-en un nouveau.","Der Code ist abgelaufen. Fordere einen neuen an.","Il codice è scaduto. Richiedine uno nuovo."),
       demasiados_intentos:L("Demasiados intentos. Reenvía un código nuevo.","Too many attempts. Request a new code.","Muitas tentativas. Solicite um novo código.","Trop de tentatives. Demandez un nouveau code.","Zu viele Versuche. Fordere einen neuen Code an.","Troppi tentativi. Richiedi un nuovo codice."),
       sin_codigo:L("Solicita un código nuevo.","Request a new code.","Solicite um novo código.","Demandez un nouveau code.","Fordere einen neuen Code an.","Richiedi un nuovo codice."),
       cuenta_no_encontrada:L("Cuenta no encontrada.","Account not found.","Conta não encontrada.","Compte introuvable.","Konto nicht gefunden.","Account non trovato."),
-      espera:L("Espera un momento antes de reenviar.","Wait a moment before resending.","Aguarde um momento antes de reenviar.","Attendez un instant avant de renvoyer.","Warte einen Moment, bevor du erneut sendest.","Attendi un momento prima di inviare di nuovo."),
-      ya_verificado:L("Ya verificado. Inicia sesión.","Already verified. Sign in.","Já verificado. Faça login.","Déjà vérifié. Connectez-vous.","Bereits bestätigt. Melde dich an.","Già verificato. Accedi.")
+      espera:L("Espera un momento antes de reenviar.","Wait a moment before resending.","Aguarde um momento antes de reenviar.","Attendez un instant avant de renvoyer.","Bitte warten Sie einen Moment, bevor Sie erneut senden.","Attendi un momento prima di inviare di nuovo."),
+      ya_verificado:L("Ya verificado. Inicia sesión.","Already verified. Sign in.","Já verificado. Faça login.","Déjà vérifié. Connectez-vous.","Bereits bestätigt. Bitte melden Sie sich an.","Già verificato. Accedi.")
     };
     return M[c]||L("Algo salió mal.","Something went wrong.","Algo deu errado.","Une erreur s'est produite.","Etwas ist schiefgelaufen.","Qualcosa è andato storto.");
   }
@@ -1638,7 +1638,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if(!wrap)return;
     if(!list||!list.length){
       wrap.innerHTML='<div style="grid-column:1/-1;color:var(--muted);font-size:14px;padding:8px 0">'+
-        L("Aún no tienes agentes. ","You don't have any agents yet. ","Você ainda não tem agentes. ","Vous n'avez pas encore d'agents. ","Du hast noch keine Agenten. ","Non hai ancora agenti. ")+
+        L("Aún no tienes agentes. ","You don't have any agents yet. ","Você ainda não tem agentes. ","Vous n'avez pas encore d'agents. ","Sie haben noch keine Agenten. ","Non hai ancora agenti. ")+
         '<a class="sec-go-cat" style="color:var(--signal-dim);cursor:pointer">'+
         L("Ver el catálogo →","Browse the catalog →","Ver o catálogo →","Voir le catalogue →","Katalog ansehen →","Vedi il catalogo →")+'</a></div>';
       var lk=wrap.querySelector(".sec-go-cat");
@@ -1873,8 +1873,8 @@ document.addEventListener("DOMContentLoaded", () => {
       .then(function(res){
         if(res.s===200&&res.j.url){window.location.href=res.j.url;return;}
         if(res.s===401){logout();return;}
-        var m=res.s===409?L("Aún no tienes suscripciones activas en Stripe.","You don't have active subscriptions in Stripe yet.","Você ainda não tem assinaturas ativas no Stripe.","Vous n'avez pas encore d'abonnements actifs sur Stripe.","Du hast noch keine aktiven Abos bei Stripe.","Non hai ancora abbonamenti attivi su Stripe.")
-             :res.s===503?L("La gestión de facturación aún no está habilitada. Contacta a soporte.","Billing management isn't enabled yet. Contact support.","A gestão de faturamento ainda não está habilitada. Contate o suporte.","La gestion de facturation n'est pas encore activée. Contactez le support.","Die Rechnungsverwaltung ist noch nicht aktiviert. Kontaktiere den Support.","La gestione della fatturazione non è ancora abilitata. Contatta l'assistenza.")
+        var m=res.s===409?L("Aún no tienes suscripciones activas en Stripe.","You don't have active subscriptions in Stripe yet.","Você ainda não tem assinaturas ativas no Stripe.","Vous n'avez pas encore d'abonnements actifs sur Stripe.","Sie haben noch keine aktiven Abos bei Stripe.","Non hai ancora abbonamenti attivi su Stripe.")
+             :res.s===503?L("La gestión de facturación aún no está habilitada. Contacta a soporte.","Billing management isn't enabled yet. Contact support.","A gestão de faturamento ainda não está habilitada. Contate o suporte.","La gestion de facturation n'est pas encore activée. Contactez le support.","Die Rechnungsverwaltung ist noch nicht aktiviert. Bitte wenden Sie sich an den Support.","La gestione della fatturazione non è ancora abilitata. Contatta l'assistenza.")
              :L("No se pudo abrir la facturación. Inténtalo de nuevo.","Couldn't open billing. Try again.","Não foi possível abrir o faturamento. Tente novamente.","Impossible d'ouvrir la facturation. Réessayez.","Abrechnung konnte nicht geöffnet werden. Versuche es erneut.","Impossibile aprire la fatturazione. Riprova.");
         notify(m); btn.disabled=false; btn.innerHTML=orig;
       })
@@ -1909,17 +1909,17 @@ document.addEventListener("DOMContentLoaded", () => {
         a.href=url; a.download="tuialista-mis-datos.json"; document.body.appendChild(a); a.click();
         a.remove(); URL.revokeObjectURL(url);
       })
-      .catch(function(){ if(typeof showToast==="function")showToast(L("No se pudieron exportar tus datos.","Couldn't export your data.","Não foi possível exportar seus dados.","Impossible d'exporter vos données.","Deine Daten konnten nicht exportiert werden.","Impossibile esportare i tuoi dati.")); })
+      .catch(function(){ if(typeof showToast==="function")showToast(L("No se pudieron exportar tus datos.","Couldn't export your data.","Não foi possível exportar seus dados.","Impossible d'exporter vos données.","Ihre Daten konnten nicht exportiert werden.","Impossibile esportare i tuoi dati.")); })
       .finally(function(){ btn.disabled=false; });
   }
   function doDelete(){
-    var msg=L("Esto cancela tus suscripciones y borra tus datos personales. No se puede deshacer. ¿Continuar?","This cancels your subscriptions and deletes your personal data. This cannot be undone. Continue?","Isto cancela suas assinaturas e apaga seus dados pessoais. Não pode ser desfeito. Continuar?","Ceci annule vos abonnements et supprime vos données personnelles. Action irréversible. Continuer ?","Dies kündigt deine Abos und löscht deine persönlichen Daten. Nicht rückgängig machbar. Fortfahren?","Questo annulla i tuoi abbonamenti ed elimina i tuoi dati personali. Non è reversibile. Continuare?");
+    var msg=L("Esto cancela tus suscripciones y borra tus datos personales. No se puede deshacer. ¿Continuar?","This cancels your subscriptions and deletes your personal data. This cannot be undone. Continue?","Isto cancela suas assinaturas e apaga seus dados pessoais. Não pode ser desfeito. Continuar?","Ceci annule vos abonnements et supprime vos données personnelles. Action irréversible. Continuer ?","Dies kündigt Ihre Abos und löscht Ihre persönlichen Daten. Nicht rückgängig machbar. Fortfahren?","Questo annulla i tuoi abbonamenti ed elimina i tuoi dati personali. Non è reversibile. Continuare?");
     if(!window.confirm(msg))return;
     var btn=$("btn-delete-account"); if(!btn)return; btn.disabled=true;
     fetch(API+"/api/me/delete",{method:"POST",headers:{"Content-Type":"application/json",Authorization:"Bearer "+tok()},body:JSON.stringify({confirm:true})})
       .then(function(r){return r.json().then(function(j){return {s:r.status,j:j};});})
       .then(function(res){
-        if(res.s===200){ window.alert(L("Tu cuenta ha sido eliminada.","Your account has been deleted.","Sua conta foi excluída.","Votre compte a été supprimé.","Dein Konto wurde gelöscht.","Il tuo account è stato eliminato.")); setTok(null); window.location.href="/"; }
+        if(res.s===200){ window.alert(L("Tu cuenta ha sido eliminada.","Your account has been deleted.","Sua conta foi excluída.","Votre compte a été supprimé.","Ihr Konto wurde gelöscht.","Il tuo account è stato eliminato.")); setTok(null); window.location.href="/"; }
         else if(res.s===401){ logout(); }
         else { if(typeof showToast==="function")showToast(L("No se pudo eliminar tu cuenta.","Couldn't delete your account.","Não foi possível excluir sua conta.","Impossible de supprimer votre compte.","Konto konnte nicht gelöscht werden.","Impossibile eliminare il tuo account.")); btn.disabled=false; }
       })
@@ -1929,7 +1929,7 @@ document.addEventListener("DOMContentLoaded", () => {
     // Textos de "Gestionar suscripción" (Facturación)
     if($("mng-title")){
       $("mng-title").textContent=L("Gestionar suscripción","Manage subscription","Gerenciar assinatura","Gérer l'abonnement","Abo verwalten","Gestisci abbonamento");
-      $("mng-sub").textContent=L("Cancela, cambia tu tarjeta o descarga tus facturas en el portal seguro de Stripe.","Cancel, update your card or download invoices in Stripe's secure portal.","Cancele, atualize seu cartão ou baixe suas faturas no portal seguro da Stripe.","Annulez, changez de carte ou téléchargez vos factures dans le portail sécurisé de Stripe.","Kündige, aktualisiere deine Karte oder lade Rechnungen im sicheren Stripe-Portal herunter.","Annulla, aggiorna la carta o scarica le fatture nel portale sicuro di Stripe.");
+      $("mng-sub").textContent=L("Cancela, cambia tu tarjeta o descarga tus facturas en el portal seguro de Stripe.","Cancel, update your card or download invoices in Stripe's secure portal.","Cancele, atualize seu cartão ou baixe suas faturas no portal seguro da Stripe.","Annulez, changez de carte ou téléchargez vos factures dans le portail sécurisé de Stripe.","Kündigen Sie, aktualisieren Sie Ihre Karte oder laden Sie Rechnungen im sicheren Stripe-Portal herunter.","Annulla, aggiorna la carta o scarica le fatture nel portale sicuro di Stripe.");
       $("mng-btn").textContent=L("Gestionar","Manage","Gerenciar","Gérer","Verwalten","Gestisci");
       $("btn-manage-billing").addEventListener("click",openBilling);
       if($("btn-update-card"))$("btn-update-card").addEventListener("click",openBilling);
@@ -1943,7 +1943,7 @@ document.addEventListener("DOMContentLoaded", () => {
         "Deleting your account cancels your subscriptions and erases your personal data. Billing records are kept anonymized as required by law.",
         "Excluir sua conta cancela suas assinaturas e apaga seus dados pessoais. Os registros de faturamento são mantidos anonimizados por obrigação legal.",
         "La suppression de votre compte annule vos abonnements et efface vos données personnelles. Les enregistrements de facturation sont conservés anonymisés conformément à la loi.",
-        "Das Löschen deines Kontos kündigt deine Abos und löscht deine persönlichen Daten. Rechnungsdaten werden aus gesetzlichen Gründen anonymisiert aufbewahrt.",
+        "Das Löschen Ihres Kontos kündigt Ihre Abos und löscht Ihre persönlichen Daten. Rechnungsdaten werden aus gesetzlichen Gründen anonymisiert aufbewahrt.",
         "L'eliminazione del tuo account annulla i tuoi abbonamenti ed elimina i tuoi dati personali. I dati di fatturazione vengono conservati in forma anonima come richiesto dalla legge.");
       $("btn-export-data").addEventListener("click",doExport);
       $("btn-delete-account").addEventListener("click",doDelete);
@@ -1989,7 +1989,7 @@ document.addEventListener("DOMContentLoaded", () => {
     (function enhanceA11y(){
       var ov=$("portal-auth"); if(!ov)return;
       ov.setAttribute("role","dialog"); ov.setAttribute("aria-modal","true");
-      ov.setAttribute("aria-label", L("Acceso a tu cuenta","Sign in to your account","Acesso à sua conta","Accès à votre compte","Zugang zu deinem Konto","Accesso al tuo account"));
+      ov.setAttribute("aria-label", L("Acceso a tu cuenta","Sign in to your account","Acesso à sua conta","Accès à votre compte","Zugang zu Ihrem Konto","Accesso al tuo account"));
       ov.querySelectorAll(".auth-err").forEach(function(e){e.setAttribute("role","alert");});
       ov.querySelectorAll("form label").forEach(function(l){
         var n=l.nextElementSibling;
