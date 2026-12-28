@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Compromiso de Procesamiento Local — TuIAlista</title>
+<title>Compromiso de Procesamiento Local de TuIAlista — TuIAlista</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -38,9 +38,9 @@ footer{background:var(--steel-900);color:#aeb8bd;text-align:center;padding:24px;
 footer a{color:#cdd5d9;text-decoration:none}
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","name":"Compromiso de Procesamiento Local — TuIAlista","url":"https://tuialista.com/legal/compromiso-local/","isPartOf":{"@type":"WebSite","name":"Tuialista","url":"https://tuialista.com"}}
+{"@context":"https://schema.org","@type":"WebPage","name":"Compromiso de Procesamiento Local de TuIAlista — TuIAlista","url":"https://tuialista.com/legal/compromiso-local/","isPartOf":{"@type":"WebSite","name":"Tuialista","url":"https://tuialista.com"}}
 </script>
-<meta property="og:title" content="Compromiso de Procesamiento Local — TuIAlista">
+<meta property="og:title" content="Compromiso de Procesamiento Local de TuIAlista — TuIAlista">
 <meta property="og:url" content="https://tuialista.com/legal/compromiso-local/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://tuialista.com/assets/img/icon-512.png">
@@ -53,236 +53,641 @@ footer a{color:#cdd5d9;text-decoration:none}
 <header><div class="nav"><a class="logo" href="/"><img src="/assets/img/logo.png" alt="TuIAlista" height="52" style="display:block"></a>
 <div class="nav-right"><select id="lang-sel" aria-label="Idioma / Language"><option value="es">Español</option><option value="en">English</option><option value="pt">Português</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option></select><a class="back" href="/portal/" id="back-link">← Volver al portal</a></div></div></header>
 <main>
-<article class="doc" id="doc-es" data-lang="es"><h1>Compromiso de Procesamiento Local y Privacidad</h1>
-<blockquote><p>La versión vigente de este documento se publica en <a href="https://www.tuialista.com">www.tuialista.com</a>.</p></blockquote>
-<p><strong>Versión:</strong> 1.1 · <strong>Última actualización:</strong> 10 de agosto de 2026 · <strong>Vigente a partir de:</strong> 10 de agosto de 2026</p>
-<p>En TuIAlista construimos nuestros agentes sobre un principio simple: <strong>el trabajo ocurre en tu equipo y tus datos se quedan contigo.</strong> Este documento explica, de forma verificable, cómo está diseñada nuestra arquitectura para que así sea.</p>
+<article class="doc" id="doc-es" data-lang="es">
+<h1 id="es-compromiso-de-procesamiento-local-de-tuialista">Compromiso de
+Procesamiento Local de TuIAlista</h1>
+<p>Versión 3.0 · Actualizado: 25 de diciembre de 2026 · Vigente desde su
+publicación</p>
+<p>Documentos relacionados: <a href="/legal/privacidad/">Aviso de
+privacidad</a> (Anexos A y B) · <a href="/legal/encargo-datos/">Encargo
+de tratamiento de datos</a> · <a href="/legal/deslinde-ia/">Deslinde de
+IA</a> · <a href="/legal/terminos/">Términos</a></p>
+<p>Los agentes de TuIAlista trabajan en tu equipo: leen tus archivos
+donde están, sin copiarlos ni subirlos a ninguna nube. Este documento
+explica qué se queda en tu equipo, qué sale si enciendes la inteligencia
+artificial en la nube y cómo puedes comprobarlo.</p>
 <hr />
-<h2>1. Nuestro compromiso</h2>
-<p>Los agentes de TuIAlista procesan tu información <strong>localmente, en tu propio equipo</strong>. El contenido de tus archivos, documentos y datos <strong>no se envía, no lo recibimos y no lo almacenamos</strong> en nuestros servidores.</p>
-<p>Nuestro papel se limita a validar que tu licencia esté activa. Todo el análisis —leer un contrato, revisar una factura, consultar una base de datos, organizar un correo— sucede en la máquina donde instalaste el agente.</p>
-<p>Este es el mayor diferenciador de TuIAlista: no somos un servicio en la nube al que le entregas tus datos. Somos software que corre donde tú decides.</p>
+<h2 id="es-1-lo-que-se-queda-en-tu-equipo">1. Lo que se queda en tu
+equipo</h2>
+<ul>
+<li>Tus archivos y carpetas completos.</li>
+<li>La lectura de documentos, XML, Excel, correos y bases de datos.</li>
+<li>La extracción de datos, los cálculos, las recetas y los reportes que
+generan los agentes.</li>
+<li>En Base de Datos y AS/400, las filas de tus tablas: las consultas
+corren en tu equipo.</li>
+<li>Tus licencias, tu configuración y la memoria de cada agente,
+guardadas en tu carpeta de usuario.</li>
+</ul>
+<h2 id="es-2-lo-que-sale-y-cuándo">2. Lo que sale, y cuándo</h2>
+<ul>
+<li><strong>Validación de licencia</strong>, al abrir el agente y cada
+hora de uso: tu clave de licencia, un identificador técnico de tu equipo
+y tu dirección IP. No incluye contenido. Se borra a los 90 días.</li>
+<li><strong>Aviso de actualización</strong>, al abrir el agente: solo
+qué agente es.</li>
+<li><strong>Funciones de IA</strong>, solo si encendiste la nube con
+«usar la nube» y solo cuando las usas: cifrados, tu pregunta, un
+extracto del contenido relacionado y parte de la conversación reciente.
+Van al servidor de TuIAlista (Render, Estados Unidos), que los reenvía a
+un proveedor de IA del Anexo B del Aviso de privacidad y te devuelve la
+respuesta <strong>sin guardarlos</strong>. Cada respuesta que usó la
+nube te dice cuántos caracteres viajaron. Qué funciones usan IA y qué
+envía cada una está en el Anexo A del Aviso de privacidad.</li>
+<li><strong>Reportes de errores del servidor</strong> (no de tu equipo):
+si el servidor falla al atender una petición, registra el error técnico
+en Sentry <strong>sin tu IP y con el contenido de tu pregunta
+tachado</strong>.</li>
+</ul>
+<h2 id="es-3-el-modo-solo-local">3. El modo solo local</h2>
+<p>Todos los agentes <strong>arrancan en modo solo local</strong>: no
+envían nada a la IA en la nube. La enciendes escribiendo «usar la nube»
+y la apagas escribiendo «solo local». La elección se guarda en tu
+equipo.</p>
+<h2 id="es-4-el-modo-seguro">4. El modo seguro</h2>
+<p>Con la nube encendida, los agentes de Excel, Facturas y CxP,
+Cumplimiento Fiscal, Garantías, Inventario y Nóminas vienen en modo
+seguro: sus preguntas libres no usan IA. Las excepciones hoy son el
+comando resumen de Cumplimiento Fiscal, el comando reclamar de Garantías
+y las correcciones en Excel, que sí envían un extracto. Si escribes
+"modo experto", el modo seguro se apaga en esos seis agentes. Con la
+nube encendida, los otros diez agentes usan IA en sus preguntas
+libres.</p>
+<h2 id="es-5-lo-que-hacen-los-proveedores-de-ia-con-el-extracto">5. Lo
+que hacen los proveedores de IA con el extracto</h2>
+<p>Solo usamos los proveedores del Anexo B del <a
+href="/legal/privacidad/">Aviso de privacidad</a>, en condiciones que no
+les permiten usar tus datos para entrenar sus modelos: Groq con
+retención cero de datos y Google Gemini en su servicio de pago.
+<mark>[[CONFIRMAR: retención cero activada en Groq y llave de pago de Gemini
+en Render]]</mark> Si agregamos o cambiamos un proveedor, te avisamos con 15
+días de anticipación.</p>
+<h2 id="es-6-cómo-puedes-comprobarlo">6. Cómo puedes comprobarlo</h2>
+<ul>
+<li>Revisa las conexiones de red del agente con un cortafuegos o un
+analizador de tráfico (por ejemplo, el Monitor de recursos de Windows o
+Wireshark). Verás conexiones solo al servidor de TuIAlista.</li>
+<li>Quédate en modo solo local y desconecta internet: los agentes siguen
+funcionando hasta 3 días, porque no dependen de nuestro servidor para
+trabajar.</li>
+<li>Con internet, compara: en modo solo local no hay tráfico con
+contenido; con la nube encendida, las funciones de IA sí lo generan, y
+solo al usarlas.</li>
+</ul>
+<h2 id="es-7-qué-significa-para-tu-cumplimiento">7. Qué significa para
+tu cumplimiento</h2>
+<p>Tú sigues siendo el responsable de los datos de tus clientes,
+empleados y proveedores que están en tus archivos. Si usas funciones de
+IA en la nube con esos datos, TuIAlista y su proveedor de IA los tratan
+<strong>por tu cuenta</strong>, solo para darte la respuesta, conforme
+al <a href="/legal/encargo-datos/">Encargo de tratamiento de datos</a>.
+Antes de hacerlo, revisa que tengas la base legal para ello; si
+prefieres que no salgan, quédate en modo solo local.</p>
+<h2 id="es-8-lo-que-este-compromiso-no-dice">8. Lo que este compromiso
+no dice</h2>
+<p>No decimos que tus datos nunca salgan de tu equipo en ningún caso:
+salen si tú enciendes la nube y usas una función de IA, y siempre te lo
+decimos en la respuesta. Este documento describe cómo funciona el
+software en su versión actual <mark>[[POR COMPLETAR: número de versión de los
+agentes al publicar]]</mark>. No sustituye al Aviso de privacidad ni a una
+revisión legal propia.</p>
+</article>
+<article class="doc" id="doc-en" data-lang="en" hidden>
+<h1 id="en-tuialista-local-processing-commitment">TuIAlista Local
+Processing Commitment</h1>
+<p>Version 3.0 · Updated: December 25, 2026 · Effective upon
+publication</p>
+<p>Related documents: <a href="/legal/privacidad/">Privacy Notice</a>
+(Annexes A and B) · <a href="/legal/encargo-datos/">Data Processing
+Agreement</a> · <a href="/legal/deslinde-ia/">AI Disclaimer</a> · <a
+href="/legal/terminos/">Terms</a></p>
+<p>TuIAlista's agents work on your computer: they read your files where
+they are, without copying them or uploading them to any cloud. This
+document explains what stays on your computer, what leaves it if you
+turn on cloud artificial intelligence, and how you can verify it.</p>
 <hr />
-<h2>2. Cómo funciona técnicamente</h2>
-<ul><li><strong>Los agentes se ejecutan localmente.</strong> Se instalan y corren en tu equipo. Leen los archivos que tú les indicas, en las carpetas que tú defines, sin copiarlos ni subirlos a ningún lado.</li><li><strong>El procesamiento es local.</strong> La extracción de datos, la detección de patrones y la organización de tu información ocurren dentro de tu máquina.</li><li><strong>La plataforma solo valida la licencia.</strong> El único intercambio con nuestros servidores es una comprobación periódica de que tu suscripción está activa. Esa comprobación viaja firmada criptográficamente y <strong>no incluye el contenido de lo que procesas.</strong></li><li><strong>Funciona sin conexión.</strong> Como el trabajo es local, los agentes pueden operar incluso sin internet durante un periodo de tolerancia; la conexión solo se necesita para revalidar la licencia.</li><li><strong>Las funciones de redacción con IA son la excepción acotada.</strong> Algunas funciones opcionales (por ejemplo, generar un resumen) envían un fragmento del texto a un motor de IA para redactar la respuesta. Esto se indica en cada función, y las tareas de detección y organización no lo requieren.</li></ul>
+<h2 id="en-1-what-stays-on-your-computer">1. What stays on your
+computer</h2>
+<ul>
+<li>Your complete files and folders.</li>
+<li>The reading of documents, XML, Excel, emails and databases.</li>
+<li>The data extraction, calculations, recipes and reports generated by
+the agents.</li>
+<li>In Database and AS/400, the rows of your tables: queries run on your
+computer.</li>
+<li>Your licenses, your settings and each agent's memory, stored in your
+user folder.</li>
+</ul>
+<h2 id="en-2-what-leaves-and-when">2. What leaves, and when</h2>
+<ul>
+<li><strong>License validation</strong>, when you open the agent and
+every hour of use: your license key, a technical identifier of your
+computer and your IP address. It includes no content. It is deleted
+after 90 days.</li>
+<li><strong>Update notice</strong>, when you open the agent: only which
+agent it is.</li>
+<li><strong>AI features</strong>, only if you turned on the cloud with
+«usar la nube» ("use the cloud") and only when you use them: encrypted,
+your question, an excerpt of the related content and part of the recent
+conversation. They go to the TuIAlista server (Render, United States),
+which forwards them to an AI provider listed in Annex B of the Privacy
+Notice and returns the answer to you <strong>without storing
+them</strong>. Every answer that used the cloud tells you how many
+characters were sent. Which features use AI and what each one sends is
+set out in Annex A of the Privacy Notice.</li>
+<li><strong>Server error reports</strong> (not from your computer): if
+the server fails while handling a request, it logs the technical error
+in Sentry <strong>without your IP and with the content of your question
+redacted</strong>.</li>
+</ul>
+<h2 id="en-3-local-only-mode">3. Local-only mode</h2>
+<p>All agents <strong>start in local-only mode</strong>: they send
+nothing to the cloud AI. You turn it on by typing «usar la nube» ("use
+the cloud") and turn it off by typing «solo local» ("local only"). Your
+choice is saved on your computer.</p>
+<h2 id="en-4-safe-mode">4. Safe mode</h2>
+<p>With the cloud turned on, the Excel, Invoices and Accounts Payable,
+Tax Compliance, Warranties, Inventory and Payroll agents come in safe
+mode: their free-form questions do not use AI. The current exceptions
+are the summary command in Tax Compliance, the claim command in
+Warranties and corrections in Excel, which do send an excerpt. If you
+type "modo experto" ("expert mode"), safe mode is turned off in those
+six agents. With the cloud turned on, the other ten agents use AI for
+their free-form questions.</p>
+<h2 id="en-5-what-ai-providers-do-with-the-excerpt">5. What AI providers
+do with the excerpt</h2>
+<p>We only use the providers listed in Annex B of the <a
+href="/legal/privacidad/">Privacy Notice</a>, under terms that do not
+allow them to use your data to train their models: Groq with zero data
+retention and Google Gemini on its paid service. <mark>[[CONFIRMAR: retención
+cero activada en Groq y llave de pago de Gemini en Render]]</mark> If we add or
+change a provider, we will notify you 15 days in advance.</p>
+<h2 id="en-6-how-you-can-verify-it">6. How you can verify it</h2>
+<ul>
+<li>Check the agent's network connections with a firewall or a traffic
+analyzer (for example, Windows Resource Monitor or Wireshark). You will
+see connections only to the TuIAlista server.</li>
+<li>Stay in local-only mode and disconnect from the internet: the agents
+keep working for up to 3 days, because they do not depend on our server
+to work.</li>
+<li>With internet, compare: in local-only mode there is no traffic
+carrying content; with the cloud turned on, AI features do generate it,
+and only when you use them.</li>
+</ul>
+<h2 id="en-7-what-this-means-for-your-compliance">7. What this means for
+your compliance</h2>
+<p>You remain the controller of the data of your customers, employees
+and suppliers contained in your files. If you use cloud AI features with
+that data, TuIAlista and its AI provider process it <strong>on your
+behalf</strong>, solely to give you the answer, in accordance with the
+<a href="/legal/encargo-datos/">Data Processing Agreement</a>. Before
+doing so, check that you have a legal basis for it; if you prefer that
+the data not leave your computer, stay in local-only mode.</p>
+<h2 id="en-8-what-this-commitment-does-not-say">8. What this commitment
+does not say</h2>
+<p>We do not say that your data never leaves your computer under any
+circumstances: it leaves if you turn on the cloud and use an AI feature,
+and we always tell you so in the answer. This document describes how the
+software works in its current version <mark>[[POR COMPLETAR: número de versión
+de los agentes al publicar]]</mark>. It does not replace the Privacy Notice or
+your own legal review.</p>
+</article>
+<article class="doc" id="doc-pt" data-lang="pt" hidden>
+<h1 id="pt-compromisso-de-processamento-local-da-tuialista">Compromisso
+de Processamento Local da TuIAlista</h1>
+<p>Versão 3.0 · Atualizado em: 25 de dezembro de 2026 · Em vigor desde a
+sua publicação</p>
+<p>Documentos relacionados: <a href="/legal/privacidad/">Aviso de
+privacidade</a> (Anexos A e B) · <a href="/legal/encargo-datos/">Acordo
+de tratamento de dados</a> · <a href="/legal/deslinde-ia/">Isenção de
+responsabilidade sobre IA</a> · <a
+href="/legal/terminos/">Termos</a></p>
+<p>Os agentes da TuIAlista trabalham no seu computador: leem os seus
+arquivos onde eles estão, sem copiá-los nem enviá-los para nenhuma
+nuvem. Este documento explica o que fica no seu computador, o que sai se
+você ativar a inteligência artificial na nuvem e como você pode
+comprovar isso.</p>
 <hr />
-<h2>3. Qué recibe la plataforma y qué no</h2>
-<p><strong>Lo que SÍ recibe la plataforma (lo mínimo para validar tu licencia):</strong></p>
-<ul><li>Tu <strong>clave de licencia</strong>.</li><li>El <strong>estado de tu suscripción</strong> (activa, en prueba, vencida).</li><li>Un <strong>identificador técnico del equipo</strong> (una huella derivada del hardware) para vincular la licencia a tu dispositivo y prevenir uso no autorizado.</li></ul>
-<p><strong>Lo que NO recibe NUNCA:</strong></p>
-<ul><li>El contenido de tus <strong>archivos, documentos, contratos, facturas, correos o bases de datos</strong>.</li><li>Los <strong>datos que procesas</strong> con el agente ni los resultados de ese procesamiento.</li><li>Cualquier información personal o confidencial contenida en el material que analizas.</li></ul>
-<p>En otras palabras: recibimos lo justo para saber que tienes derecho a usar el software, y nada de lo que el software lee o produce.</p>
+<h2 id="pt-1-o-que-fica-no-seu-computador">1. O que fica no seu
+computador</h2>
+<ul>
+<li>Os seus arquivos e pastas completos.</li>
+<li>A leitura de documentos, XML, Excel, e-mails e bancos de dados.</li>
+<li>A extração de dados, os cálculos, as receitas e os relatórios
+gerados pelos agentes.</li>
+<li>Em Banco de Dados e AS/400, as linhas das suas tabelas: as consultas
+são executadas no seu computador.</li>
+<li>As suas licenças, a sua configuração e a memória de cada agente,
+guardadas na sua pasta de usuário.</li>
+</ul>
+<h2 id="pt-2-o-que-sai-e-quando">2. O que sai, e quando</h2>
+<ul>
+<li><strong>Validação da licença</strong>, ao abrir o agente e a cada
+hora de uso: a sua chave de licença, um identificador técnico do seu
+computador e o seu endereço IP. Não inclui conteúdo. É apagada após 90
+dias.</li>
+<li><strong>Aviso de atualização</strong>, ao abrir o agente: apenas
+qual é o agente.</li>
+<li><strong>Funções de IA</strong>, somente se você ativou a nuvem com
+«usar la nube» e somente quando você as usa: criptografados, a sua
+pergunta, um trecho do conteúdo relacionado e parte da conversa recente.
+Vão para o servidor da TuIAlista (Render, Estados Unidos), que os
+reencaminha a um fornecedor de IA do Anexo B do Aviso de privacidade e
+lhe devolve a resposta <strong>sem guardá-los</strong>. Cada resposta
+que usou a nuvem informa quantos caracteres foram transmitidos. Quais
+funções usam IA e o que cada uma envia está no Anexo A do Aviso de
+privacidade.</li>
+<li><strong>Relatórios de erros do servidor</strong> (não do seu
+computador): se o servidor falhar ao atender uma solicitação, registra o
+erro técnico no Sentry <strong>sem o seu IP e com o conteúdo da sua
+pergunta ocultado</strong>.</li>
+</ul>
+<h2 id="pt-3-o-modo-somente-local">3. O modo somente local</h2>
+<p>Todos os agentes <strong>iniciam no modo somente local</strong>: não
+enviam nada à IA na nuvem. Você a ativa escrevendo «usar la nube» e a
+desativa escrevendo «solo local». A escolha fica guardada no seu
+computador.</p>
+<h2 id="pt-4-o-modo-seguro">4. O modo seguro</h2>
+<p>Com a nuvem ativada, os agentes de Excel, Faturas e Contas a Pagar,
+Conformidade Fiscal, Garantias, Estoque e Folha de Pagamento vêm no modo
+seguro: as perguntas livres feitas a eles não usam IA. As exceções hoje
+são o comando resumo de Conformidade Fiscal, o comando reclamar de
+Garantias e as correções no Excel, que enviam, sim, um trecho. Se você
+escrever "modo experto", o modo seguro é desativado nesses seis agentes.
+Com a nuvem ativada, os outros dez agentes usam IA nas perguntas
+livres.</p>
+<h2 id="pt-5-o-que-os-fornecedores-de-ia-fazem-com-o-trecho">5. O que os
+fornecedores de IA fazem com o trecho</h2>
+<p>Usamos apenas os fornecedores do Anexo B do <a
+href="/legal/privacidad/">Aviso de privacidade</a>, em condições que não
+lhes permitem usar os seus dados para treinar os seus modelos: Groq com
+retenção zero de dados e Google Gemini no seu serviço pago. <mark>[[CONFIRMAR:
+retención cero activada en Groq y llave de pago de Gemini en Render]]</mark> Se
+adicionarmos ou trocarmos um fornecedor, avisaremos você com 15 dias de
+antecedência.</p>
+<h2 id="pt-6-como-você-pode-comprovar">6. Como você pode comprovar</h2>
+<ul>
+<li>Verifique as conexões de rede do agente com um firewall ou um
+analisador de tráfego (por exemplo, o Monitor de Recursos do Windows ou
+o Wireshark). Você verá conexões apenas com o servidor da
+TuIAlista.</li>
+<li>Fique no modo somente local e desconecte a internet: os agentes
+continuam funcionando por até 3 dias, porque não dependem do nosso
+servidor para trabalhar.</li>
+<li>Com internet, compare: no modo somente local não há tráfego com
+conteúdo; com a nuvem ativada, as funções de IA geram esse tráfego, e
+somente quando usadas.</li>
+</ul>
+<h2 id="pt-7-o-que-isso-significa-para-a-sua-conformidade">7. O que isso
+significa para a sua conformidade</h2>
+<p>Você continua sendo o controlador (responsável pelo tratamento) dos
+dados dos seus clientes, funcionários e fornecedores que estão nos seus
+arquivos. Se você usar funções de IA na nuvem com esses dados, a
+TuIAlista e o seu fornecedor de IA os tratam <strong>em seu
+nome</strong>, apenas para lhe dar a resposta, conforme o <a
+href="/legal/encargo-datos/">Acordo de tratamento de dados</a>. Antes de
+fazê-lo, verifique se você tem base legal para isso; se preferir que
+eles não saiam, fique no modo somente local.</p>
+<h2 id="pt-8-o-que-este-compromisso-não-diz">8. O que este compromisso
+não diz</h2>
+<p>Não dizemos que os seus dados nunca saem do seu computador em nenhuma
+hipótese: eles saem se você ativar a nuvem e usar uma função de IA, e
+sempre lhe informamos isso na resposta. Este documento descreve como o
+software funciona na sua versão atual <mark>[[POR COMPLETAR: número de versión
+de los agentes al publicar]]</mark>. Não substitui o Aviso de privacidade nem
+uma revisão jurídica própria.</p>
+</article>
+<article class="doc" id="doc-fr" data-lang="fr" hidden>
+<h1 id="fr-engagement-de-traitement-local-de-tuialista">Engagement de
+traitement local de TuIAlista</h1>
+<p>Version 3.0 · Mise à jour : 25 décembre 2026 · En vigueur dès sa
+publication</p>
+<p>Documents associés : <a href="/legal/privacidad/">Politique de
+confidentialité</a> (Annexes A et B) · <a
+href="/legal/encargo-datos/">Accord de sous-traitance des données</a> ·
+<a href="/legal/deslinde-ia/">Avertissement relatif à l'IA</a> · <a
+href="/legal/terminos/">Conditions générales</a></p>
+<p>Les agents de TuIAlista fonctionnent sur votre ordinateur : ils
+lisent vos fichiers là où ils se trouvent, sans les copier ni les
+téléverser dans aucun cloud. Ce document explique ce qui reste sur votre
+ordinateur, ce qui en sort si vous activez l'intelligence artificielle
+dans le cloud et comment vous pouvez le vérifier.</p>
 <hr />
-<h2>4. Cómo puedes verificarlo tú mismo</h2>
-<p>No te pedimos que confíes a ciegas. Como el agente corre en tu equipo, puedes comprobarlo:</p>
-<ul><li><strong>Monitorea las conexiones de red del agente</strong> con las herramientas de tu sistema operativo o un analizador de tráfico (por ejemplo, un cortafuegos, <code>Resource Monitor</code> en Windows, <code>Little Snitch</code> en macOS, o <code>Wireshark</code>). Verás que las conexiones se limitan a la validación de licencia y, cuando corresponda, al motor de IA de las funciones opcionales.</li><li><strong>Observa que tus archivos no se transmiten.</strong> El contenido de tus documentos no aparece en el tráfico saliente durante el análisis local.</li><li><strong>Desconéctate de internet.</strong> Las funciones locales (detección, extracción, organización) siguen funcionando dentro del periodo de tolerancia, lo que confirma que el procesamiento no depende de nuestros servidores.</li></ul>
-<p>Tu equipo de TI puede realizar estas verificaciones en el marco de su propia evaluación de seguridad.</p>
+<h2 id="fr-1-ce-qui-reste-sur-votre-ordinateur">1. Ce qui reste sur
+votre ordinateur</h2>
+<ul>
+<li>L'intégralité de vos fichiers et dossiers.</li>
+<li>La lecture des documents, fichiers XML, Excel, courriels et bases de
+données.</li>
+<li>L'extraction de données, les calculs, les procédures et les rapports
+générés par les agents.</li>
+<li>Dans les agents Base de données et AS/400, les lignes de vos tables
+: les requêtes s'exécutent sur votre ordinateur.</li>
+<li>Vos licences, votre configuration et la mémoire de chaque agent,
+enregistrées dans votre dossier utilisateur.</li>
+</ul>
+<h2 id="fr-2-ce-qui-sort-et-quand">2. Ce qui sort, et quand</h2>
+<ul>
+<li><strong>Validation de la licence</strong>, à l'ouverture de l'agent
+et à chaque heure d'utilisation : votre clé de licence, un identifiant
+technique de votre ordinateur et votre adresse IP. Aucun contenu n'est
+inclus. Ces données sont supprimées au bout de 90 jours.</li>
+<li><strong>Avis de mise à jour</strong>, à l'ouverture de l'agent :
+uniquement l'identité de l'agent.</li>
+<li><strong>Fonctions d'IA</strong>, uniquement si vous avez activé le
+cloud avec « usar la nube » (utiliser le cloud) et seulement lorsque
+vous les utilisez : chiffrés, votre question, un extrait du contenu
+concerné et une partie de la conversation récente. Ils sont envoyés au
+serveur de TuIAlista (Render, États-Unis), qui les transmet à un
+fournisseur d'IA de l'Annexe B de la Politique de confidentialité et
+vous renvoie la réponse <strong>sans les conserver</strong>. Chaque
+réponse ayant utilisé le cloud vous indique combien de caractères ont
+transité. Les fonctions qui utilisent l'IA et ce que chacune envoie
+figurent à l'Annexe A de la Politique de confidentialité.</li>
+<li><strong>Rapports d'erreurs du serveur</strong> (et non de votre
+ordinateur) : si le serveur échoue à traiter une requête, il enregistre
+l'erreur technique dans Sentry <strong>sans votre adresse IP et avec le
+contenu de votre question masqué</strong>.</li>
+</ul>
+<h2 id="fr-3-le-mode-local-uniquement">3. Le mode local uniquement</h2>
+<p>Tous les agents <strong>démarrent en mode local uniquement</strong> :
+ils n'envoient rien à l'IA dans le cloud. Vous l'activez en écrivant «
+usar la nube » et la désactivez en écrivant « solo local » (local
+uniquement). Ce choix est enregistré sur votre ordinateur.</p>
+<h2 id="fr-4-le-mode-sécurisé">4. Le mode sécurisé</h2>
+<p>Lorsque le cloud est activé, les agents Excel, Factures et comptes
+fournisseurs, Conformité fiscale, Garanties, Inventaire et Paie
+fonctionnent en mode sécurisé : leurs questions libres n'utilisent pas
+l'IA. Les exceptions actuelles sont la commande « resumen » (résumé) de
+Conformité fiscale, la commande « reclamar » (réclamer) de Garanties et
+les corrections dans Excel, qui envoient bien un extrait. Si vous
+écrivez « modo experto » (mode expert), le mode sécurisé se désactive
+pour ces six agents. Lorsque le cloud est activé, les dix autres agents
+utilisent l'IA pour leurs questions libres.</p>
+<h2 id="fr-5-ce-que-les-fournisseurs-dia-font-de-lextrait">5. Ce que les
+fournisseurs d'IA font de l'extrait</h2>
+<p>Nous n'utilisons que les fournisseurs de l'Annexe B de la <a
+href="/legal/privacidad/">Politique de confidentialité</a>, dans des
+conditions qui ne leur permettent pas d'utiliser vos données pour
+entraîner leurs modèles : Groq avec une conservation des données nulle
+et Google Gemini dans sa version payante. <mark>[[CONFIRMAR: retención cero
+activada en Groq y llave de pago de Gemini en Render]]</mark> Si nous ajoutons
+ou changeons de fournisseur, nous vous en informons 15 jours à
+l'avance.</p>
+<h2 id="fr-6-comment-le-vérifier">6. Comment le vérifier</h2>
+<ul>
+<li>Examinez les connexions réseau de l'agent à l'aide d'un pare-feu ou
+d'un analyseur de trafic (par exemple, le Moniteur de ressources de
+Windows ou Wireshark). Vous ne verrez de connexions qu'avec le serveur
+de TuIAlista.</li>
+<li>Restez en mode local uniquement et déconnectez Internet : les agents
+continuent de fonctionner jusqu'à 3 jours, car ils ne dépendent pas de
+notre serveur pour travailler.</li>
+<li>Avec Internet, comparez : en mode local uniquement, il n'y a aucun
+trafic contenant du contenu ; lorsque le cloud est activé, les fonctions
+d'IA en génèrent, et uniquement lorsque vous les utilisez.</li>
+</ul>
+<h2 id="fr-7-ce-que-cela-signifie-pour-votre-conformité">7. Ce que cela
+signifie pour votre conformité</h2>
+<p>Vous restez le responsable du traitement des données de vos clients,
+salariés et fournisseurs figurant dans vos fichiers. Si vous utilisez
+les fonctions d'IA dans le cloud avec ces données, TuIAlista et son
+fournisseur d'IA les traitent <strong>pour votre compte</strong>,
+uniquement pour vous fournir la réponse, conformément à l'<a
+href="/legal/encargo-datos/">Accord de sous-traitance des données</a>.
+Avant de le faire, vérifiez que vous disposez d'une base légale ; si
+vous préférez qu'elles ne sortent pas, restez en mode local
+uniquement.</p>
+<h2 id="fr-8-ce-que-cet-engagement-naffirme-pas">8. Ce que cet
+engagement n'affirme pas</h2>
+<p>Nous n'affirmons pas que vos données ne quittent jamais votre
+ordinateur en aucun cas : elles en sortent si vous activez le cloud et
+utilisez une fonction d'IA, et nous vous l'indiquons toujours dans la
+réponse. Ce document décrit le fonctionnement du logiciel dans sa
+version actuelle <mark>[[POR COMPLETAR: número de versión de los agentes al
+publicar]]</mark>. Il ne remplace ni la Politique de confidentialité ni votre
+propre examen juridique.</p>
+</article>
+<article class="doc" id="doc-de" data-lang="de" hidden>
+<h1
+id="de-verpflichtung-von-tuialista-zur-lokalen-verarbeitung">Verpflichtung
+von TuIAlista zur lokalen Verarbeitung</h1>
+<p>Version 3.0 · Aktualisiert: 25. Dezember 2026 · Gültig ab
+Veröffentlichung</p>
+<p>Zugehörige Dokumente: <a
+href="/legal/privacidad/">Datenschutzerklärung</a> (Anhänge A und B) ·
+<a href="/legal/encargo-datos/">Auftragsverarbeitungsvertrag</a> · <a
+href="/legal/deslinde-ia/">KI-Haftungsausschluss</a> · <a
+href="/legal/terminos/">Nutzungsbedingungen</a></p>
+<p>Die Agenten von TuIAlista arbeiten auf Ihrem Gerät: Sie lesen Ihre
+Dateien dort, wo sie liegen, ohne sie zu kopieren oder in eine Cloud
+hochzuladen. Dieses Dokument erklärt, was auf Ihrem Gerät bleibt, was es
+verlässt, wenn Sie die künstliche Intelligenz in der Cloud einschalten,
+und wie Sie dies überprüfen können.</p>
 <hr />
-<h2>5. Ventaja para tu cumplimiento</h2>
-<p>Que los datos no salgan de tu control facilita tu cumplimiento normativo, porque reduce la superficie de exposición y evita transferencias a terceros. Este diseño te ayuda a alinearte con marcos como:</p>
-<ul><li><strong>GDPR</strong> (Reglamento General de Protección de Datos, Unión Europea).</li><li><strong>LFPDPPP</strong> (Ley Federal de Protección de Datos Personales en Posesión de los Particulares, México).</li><li><strong>LGPD</strong> (Lei Geral de Proteção de Dados, Brasil).</li><li>Y otras normativas locales de protección de datos.</li></ul>
-<p>Al mantener el procesamiento en tu equipo, <strong>tú sigues siendo el responsable y custodio de tus datos</strong>, sin intermediarios que los reciban o almacenen. Esto simplifica tus evaluaciones de impacto, tus registros de tratamiento y tus obligaciones frente a terceros.</p>
-<p>Este documento describe una arquitectura, no constituye asesoría legal ni una certificación de cumplimiento. La responsabilidad de cumplir con la normativa aplicable a tu organización sigue siendo tuya.</p>
-<p><strong>Acuerdo de Encargado (DPA) y seguridad.</strong> Para clientes empresariales que actúen como responsables del tratamiento, TuIAlista puede poner a disposición, <strong>a solicitud</strong>, un <strong>Acuerdo de Tratamiento de Datos (DPA)</strong> que regule la telemetría mínima de validación. TuIAlista aplica <strong>medidas técnicas y organizativas razonables</strong> (incluida la firma criptográfica Ed25519 de los veredictos de licencia); ningún sistema es infalible y no se garantiza una seguridad absoluta.</p>
+<h2 id="de-1-was-auf-ihrem-gerät-bleibt">1. Was auf Ihrem Gerät
+bleibt</h2>
+<ul>
+<li>Ihre vollständigen Dateien und Ordner.</li>
+<li>Das Lesen von Dokumenten, XML, Excel, E-Mails und Datenbanken.</li>
+<li>Die Datenextraktion, die Berechnungen, die Rezepte und die Berichte,
+die die Agenten erzeugen.</li>
+<li>Bei Datenbank und AS/400 die Zeilen Ihrer Tabellen: Die Abfragen
+laufen auf Ihrem Gerät.</li>
+<li>Ihre Lizenzen, Ihre Konfiguration und das Gedächtnis jedes Agenten,
+gespeichert in Ihrem Benutzerordner.</li>
+</ul>
+<h2 id="de-2-was-es-verlässt-und-wann">2. Was es verlässt, und wann</h2>
+<ul>
+<li><strong>Lizenzprüfung</strong>, beim Öffnen des Agenten und zu jeder
+Nutzungsstunde: Ihr Lizenzschlüssel, eine technische Kennung Ihres
+Geräts und Ihre IP-Adresse. Sie enthält keine Inhalte. Sie wird nach 90
+Tagen gelöscht.</li>
+<li><strong>Aktualisierungshinweis</strong>, beim Öffnen des Agenten:
+nur, um welchen Agenten es sich handelt.</li>
+<li><strong>KI-Funktionen</strong>, nur wenn Sie die Cloud mit «usar la
+nube» („Cloud verwenden“) eingeschaltet haben, und nur wenn Sie sie
+nutzen: verschlüsselt Ihre Frage, ein Auszug der zugehörigen Inhalte und
+ein Teil der jüngsten Unterhaltung. Sie gehen an den Server von
+TuIAlista (Render, Vereinigte Staaten), der sie an einen KI-Anbieter aus
+Anhang B der Datenschutzerklärung weiterleitet und Ihnen die Antwort
+zurückgibt, <strong>ohne sie zu speichern</strong>. Jede Antwort, die
+die Cloud verwendet hat, teilt Ihnen mit, wie viele Zeichen übertragen
+wurden. Welche Funktionen KI verwenden und was jede davon sendet, steht
+in Anhang A der Datenschutzerklärung.</li>
+<li><strong>Fehlerberichte des Servers</strong> (nicht Ihres Geräts):
+Wenn der Server bei der Bearbeitung einer Anfrage fehlschlägt,
+protokolliert er den technischen Fehler in Sentry <strong>ohne Ihre
+IP-Adresse und mit unkenntlich gemachtem Inhalt Ihrer
+Frage</strong>.</li>
+</ul>
+<h2 id="de-3-der-reine-lokalmodus">3. Der reine Lokalmodus</h2>
+<p>Alle Agenten <strong>starten im reinen Lokalmodus</strong>: Sie
+senden nichts an die Cloud-KI. Sie schalten sie ein, indem Sie «usar la
+nube» („Cloud verwenden“) eingeben, und schalten sie aus, indem Sie
+«solo local» („nur lokal“) eingeben. Die Auswahl wird auf Ihrem Gerät
+gespeichert.</p>
+<h2 id="de-4-der-sichere-modus">4. Der sichere Modus</h2>
+<p>Bei eingeschalteter Cloud laufen die Agenten Excel, Rechnungen und
+Verbindlichkeiten, Steuer-Compliance, Garantien, Inventar und
+Lohnabrechnung im sicheren Modus: Ihre freien Fragen verwenden keine KI.
+Ausnahmen sind derzeit der Befehl „Zusammenfassung“ in
+Steuer-Compliance, der Befehl „Reklamieren“ in Garantien und die
+Korrekturen in Excel, die durchaus einen Auszug senden. Wenn Sie «modo
+experto» („Expertenmodus“) eingeben, wird der sichere Modus in diesen
+sechs Agenten ausgeschaltet. Bei eingeschalteter Cloud verwenden die
+übrigen zehn Agenten KI für ihre freien Fragen.</p>
+<h2 id="de-5-was-die-ki-anbieter-mit-dem-auszug-tun">5. Was die
+KI-Anbieter mit dem Auszug tun</h2>
+<p>Wir setzen nur die Anbieter aus Anhang B der <a
+href="/legal/privacidad/">Datenschutzerklärung</a> ein, zu Bedingungen,
+die ihnen nicht erlauben, Ihre Daten zum Training ihrer Modelle zu
+verwenden: Groq mit Zero Data Retention (keine Datenspeicherung) und
+Google Gemini in seinem kostenpflichtigen Dienst. <mark>[[CONFIRMAR: retención
+cero activada en Groq y llave de pago de Gemini en Render]]</mark> Wenn wir
+einen Anbieter hinzufügen oder wechseln, informieren wir Sie 15 Tage im
+Voraus.</p>
+<h2 id="de-6-wie-sie-es-überprüfen-können">6. Wie Sie es überprüfen
+können</h2>
+<ul>
+<li>Prüfen Sie die Netzwerkverbindungen des Agenten mit einer Firewall
+oder einem Traffic-Analysetool (zum Beispiel dem
+Windows-Ressourcenmonitor oder Wireshark). Sie sehen nur Verbindungen
+zum Server von TuIAlista.</li>
+<li>Bleiben Sie im reinen Lokalmodus und trennen Sie die
+Internetverbindung: Die Agenten funktionieren bis zu 3 Tage weiter, da
+sie für ihre Arbeit nicht von unserem Server abhängen.</li>
+<li>Vergleichen Sie mit Internetverbindung: Im reinen Lokalmodus gibt es
+keinen Datenverkehr mit Inhalten; bei eingeschalteter Cloud erzeugen die
+KI-Funktionen solchen Datenverkehr, und zwar nur bei ihrer Nutzung.</li>
+</ul>
+<h2 id="de-7-was-dies-für-ihre-compliance-bedeutet">7. Was dies für Ihre
+Compliance bedeutet</h2>
+<p>Sie bleiben der Verantwortliche für die Daten Ihrer Kunden,
+Mitarbeitenden und Lieferanten, die sich in Ihren Dateien befinden. Wenn
+Sie Cloud-KI-Funktionen mit diesen Daten nutzen, verarbeiten TuIAlista
+und sein KI-Anbieter sie <strong>in Ihrem Auftrag</strong>,
+ausschließlich um Ihnen die Antwort zu geben, gemäß dem <a
+href="/legal/encargo-datos/">Auftragsverarbeitungsvertrag</a>. Prüfen
+Sie vorher, ob Sie dafür eine Rechtsgrundlage haben; wenn Sie möchten,
+dass die Daten Ihr Gerät nicht verlassen, bleiben Sie im reinen
+Lokalmodus.</p>
+<h2 id="de-8-was-diese-verpflichtung-nicht-besagt">8. Was diese
+Verpflichtung nicht besagt</h2>
+<p>Wir behaupten nicht, dass Ihre Daten Ihr Gerät in keinem Fall jemals
+verlassen: Sie verlassen es, wenn Sie die Cloud einschalten und eine
+KI-Funktion nutzen, und wir teilen Ihnen das immer in der Antwort mit.
+Dieses Dokument beschreibt die Funktionsweise der Software in ihrer
+aktuellen Version <mark>[[POR COMPLETAR: número de versión de los agentes al
+publicar]]</mark>. Es ersetzt weder die Datenschutzerklärung noch eine eigene
+rechtliche Prüfung.</p>
+</article>
+<article class="doc" id="doc-it" data-lang="it" hidden>
+<h1 id="it-impegno-di-elaborazione-locale-di-tuialista">Impegno di
+elaborazione locale di TuIAlista</h1>
+<p>Versione 3.0 · Aggiornato: 25 dicembre 2026 · In vigore dalla
+pubblicazione</p>
+<p>Documenti correlati: <a href="/legal/privacidad/">Informativa sulla
+privacy</a> (Allegati A e B) · <a href="/legal/encargo-datos/">Accordo
+sul trattamento dei dati</a> · <a href="/legal/deslinde-ia/">Esclusione
+di responsabilità sull'IA</a> · <a
+href="/legal/terminos/">Termini</a></p>
+<p>Gli agenti di TuIAlista lavorano sul tuo computer: leggono i tuoi
+file dove si trovano, senza copiarli né caricarli su alcun cloud. Questo
+documento spiega che cosa resta sul tuo computer, che cosa esce se
+attivi l'intelligenza artificiale nel cloud e come puoi verificarlo.</p>
 <hr />
-<h2>6. Nota legal</h2>
-<p>Este Compromiso es operado y publicado por <strong>Edgar Apolonio Aguilera</strong>, <strong>persona física con actividad empresarial</strong> que opera bajo el nombre comercial <strong>"TuIAlista"</strong>, con RFC <strong>AOAE781008V98</strong> y domicilio fiscal en <strong>Calle Malitzin, Manzana 10, Lote 23, Colonia Tepeaca, C.P. 01550, Alcaldía Álvaro Obregón</strong>, Ciudad de México, México.</p>
-<blockquote><p><strong>Nota sobre la estructura del negocio.</strong> TuIAlista opera actualmente como negocio de persona física con actividad empresarial. Se prevé la futura constitución de la persona moral <strong>ORDINAL-BiA</strong>, a la que se transferirá la titularidad y la marca; los documentos se actualizarán en ese momento.</p></blockquote>
-<p>Este Compromiso de Procesamiento Local y Privacidad describe el diseño técnico de nuestros agentes y <strong>se complementa con nuestros Términos y Condiciones y nuestra Política de Privacidad</strong>, que rigen la relación contractual completa. En caso de discrepancia, prevalecen esos documentos.</p>
-<p>Este compromiso es una declaración de arquitectura verificable, no una garantía absoluta frente a todo escenario posible. Te recomendamos <strong>validar su aplicación según la normativa vigente en tu país y sector</strong>, e involucrar a tu equipo legal y de seguridad antes de tomar decisiones de cumplimiento basadas en este documento.</p>
-<p>Si tienes preguntas sobre este compromiso, escríbenos a <strong>privacidad@tuialista.com</strong>.</p>
-<hr />
-<p><em>Fin del documento.</em></p></article>
-<article class="doc" id="doc-en" data-lang="en" hidden><h1>Local Processing and Privacy Commitment</h1>
-<blockquote><p>The current version of this document is published at <a href="https://www.tuialista.com">www.tuialista.com</a>.</p></blockquote>
-<p><strong>Version:</strong> 1.1 · <strong>Last updated:</strong> 10 August 2026 · <strong>Effective:</strong> 10 August 2026</p>
-<p>At TuIAlista we build our agents on a simple principle: <strong>the work happens on your machine, and your data stays with you.</strong> This document explains, in a verifiable way, how our architecture is designed to make that true.</p>
-<hr />
-<h2>1. Our commitment</h2>
-<p>TuIAlista agents process your information <strong>locally, on your own machine</strong>. The content of your files, documents, and data <strong>is not sent, is not received by us, and is not stored</strong> on our servers.</p>
-<p>Our role is limited to validating that your license is active. All analysis —reading a contract, reviewing an invoice, querying a database, organizing an inbox— happens on the machine where you installed the agent.</p>
-<p>This is TuIAlista's biggest differentiator: we are not a cloud service you hand your data to. We are software that runs where you decide.</p>
-<hr />
-<h2>2. How it works technically</h2>
-<ul><li><strong>Agents run locally.</strong> They are installed and run on your machine. They read the files you point them to, in the folders you define, without copying or uploading them anywhere.</li><li><strong>Processing is local.</strong> Data extraction, pattern detection, and the organization of your information happen inside your machine.</li><li><strong>The platform only validates the license.</strong> The only exchange with our servers is a periodic check that your subscription is active. That check travels cryptographically signed and <strong>does not include the content of what you process.</strong></li><li><strong>It works offline.</strong> Because the work is local, agents can operate even without internet during a grace period; a connection is only needed to re-validate the license.</li><li><strong>AI drafting features are the limited exception.</strong> Some optional features (for example, generating a summary) send a fragment of the text to an AI engine to draft the response. This is indicated on each feature, and the detection and organization tasks do not require it.</li></ul>
-<hr />
-<h2>3. What the platform receives and what it does not</h2>
-<p><strong>What the platform DOES receive (the minimum to validate your license):</strong></p>
-<ul><li>Your <strong>license key</strong>.</li><li>Your <strong>subscription status</strong> (active, in trial, expired).</li><li>A <strong>technical device identifier</strong> (a fingerprint derived from the hardware) to bind the license to your device and prevent unauthorized use.</li></ul>
-<p><strong>What it NEVER receives:</strong></p>
-<ul><li>The content of your <strong>files, documents, contracts, invoices, emails, or databases</strong>.</li><li>The <strong>data you process</strong> with the agent, or the results of that processing.</li><li>Any personal or confidential information contained in the material you analyze.</li></ul>
-<p>In other words: we receive just enough to know you are entitled to use the software, and nothing of what the software reads or produces.</p>
-<hr />
-<h2>4. How you can verify it yourself</h2>
-<p>We don't ask you to trust us blindly. Because the agent runs on your machine, you can check for yourself:</p>
-<ul><li><strong>Monitor the agent's network connections</strong> with your operating system's tools or a traffic analyzer (for example, a firewall, <code>Resource Monitor</code> on Windows, <code>Little Snitch</code> on macOS, or <code>Wireshark</code>). You will see that connections are limited to license validation and, where applicable, the AI engine of the optional features.</li><li><strong>Observe that your files are not transmitted.</strong> The content of your documents does not appear in outbound traffic during local analysis.</li><li><strong>Disconnect from the internet.</strong> The local features (detection, extraction, organization) keep working within the grace period, confirming that processing does not depend on our servers.</li></ul>
-<p>Your IT team can perform these checks as part of their own security assessment.</p>
-<hr />
-<h2>5. Advantage for your compliance</h2>
-<p>Keeping data out of external hands supports your regulatory compliance, because it reduces the exposure surface and avoids transfers to third parties. This design helps you align with frameworks such as:</p>
-<ul><li><strong>GDPR</strong> (General Data Protection Regulation, European Union).</li><li><strong>LFPDPPP</strong> (Federal Law on the Protection of Personal Data Held by Private Parties, Mexico).</li><li><strong>LGPD</strong> (Lei Geral de Proteção de Dados, Brazil).</li><li>And other local data protection regulations.</li></ul>
-<p>By keeping processing on your machine, <strong>you remain the controller and custodian of your data</strong>, with no intermediary receiving or storing it. This simplifies your impact assessments, your records of processing, and your obligations toward third parties.</p>
-<p>This document describes an architecture; it does not constitute legal advice or a compliance certification. The responsibility to comply with the regulations applicable to your organization remains yours.</p>
-<p><strong>Data Processing Agreement (DPA) and security.</strong> For business customers acting as data controllers, TuIAlista can make available, <strong>on request</strong>, a <strong>Data Processing Agreement (DPA)</strong> governing the minimal validation telemetry. TuIAlista applies <strong>reasonable technical and organizational measures</strong> (including the Ed25519 cryptographic signature of license verdicts); no system is infallible and absolute security is not guaranteed.</p>
-<hr />
-<h2>6. Legal note</h2>
-<p>This Local Processing and Privacy Commitment describes the technical design of our agents and <strong>is complemented by our Terms and Conditions and our Privacy Policy</strong>, which govern the full contractual relationship. In the event of any discrepancy, those documents prevail.</p>
-<p>This commitment is a verifiable statement of architecture, not an absolute guarantee against every possible scenario. We recommend that you <strong>validate its application according to the regulations in force in your country and sector</strong>, and involve your legal and security teams before making compliance decisions based on this document.</p>
-<p>If you have questions about this commitment, write to us at <strong>privacidad@tuialista.com</strong>.</p>
-<hr />
-<p><em>End of document.</em></p></article>
-<article class="doc" id="doc-pt" data-lang="pt" hidden><h1>Compromisso de Processamento Local e Privacidade</h1>
-<blockquote><p>A versão vigente deste documento é publicada em <a href="https://www.tuialista.com">www.tuialista.com</a>.</p></blockquote>
-<p><strong>Versão:</strong> 1.1 · <strong>Última atualização:</strong> 10 de agosto de 2026 · <strong>Em vigor a partir de:</strong> 10 de agosto de 2026</p>
-<p>Na TuIAlista construímos os nossos agentes sobre um princípio simples: <strong>o trabalho acontece no seu equipamento e os seus dados ficam com você.</strong> Este documento explica, de forma verificável, como a nossa arquitetura foi projetada para que assim seja.</p>
-<hr />
-<h2>1. O nosso compromisso</h2>
-<p>Os agentes da TuIAlista processam as suas informações <strong>localmente, no seu próprio equipamento</strong>. O conteúdo dos seus arquivos, documentos e dados <strong>não é enviado, não é recebido por nós e não é armazenado</strong> nos nossos servidores.</p>
-<p>O nosso papel limita-se a validar que a sua licença está ativa. Toda a análise —ler um contrato, revisar uma fatura, consultar um banco de dados, organizar um e-mail— acontece na máquina onde você instalou o agente.</p>
-<p>Este é o maior diferencial da TuIAlista: não somos um serviço na nuvem ao qual você entrega os seus dados. Somos software que roda onde você decide.</p>
-<hr />
-<h2>2. Como funciona tecnicamente</h2>
-<ul><li><strong>Os agentes são executados localmente.</strong> São instalados e rodam no seu equipamento. Leem os arquivos que você indica, nas pastas que você define, sem copiá-los nem enviá-los para lugar nenhum.</li><li><strong>O processamento é local.</strong> A extração de dados, a detecção de padrões e a organização das suas informações acontecem dentro da sua máquina.</li><li><strong>A plataforma apenas valida a licença.</strong> A única troca com os nossos servidores é uma verificação periódica de que a sua assinatura está ativa. Essa verificação trafega assinada criptograficamente e <strong>não inclui o conteúdo daquilo que você processa.</strong></li><li><strong>Funciona sem conexão.</strong> Como o trabalho é local, os agentes podem operar mesmo sem internet durante um período de tolerância; a conexão só é necessária para revalidar a licença.</li><li><strong>As funções de redação com IA são a exceção delimitada.</strong> Algumas funções opcionais (por exemplo, gerar um resumo) enviam um trecho do texto a um motor de IA para redigir a resposta. Isso é indicado em cada função, e as tarefas de detecção e organização não o exigem.</li></ul>
-<hr />
-<h2>3. O que a plataforma recebe e o que não recebe</h2>
-<p><strong>O que a plataforma RECEBE (o mínimo para validar a sua licença):</strong></p>
-<ul><li>A sua <strong>chave de licença</strong>.</li><li>O <strong>estado da sua assinatura</strong> (ativa, em teste, vencida).</li><li>Um <strong>identificador técnico do equipamento</strong> (uma impressão derivada do hardware) para vincular a licença ao seu dispositivo e prevenir uso não autorizado.</li></ul>
-<p><strong>O que NUNCA recebe:</strong></p>
-<ul><li>O conteúdo dos seus <strong>arquivos, documentos, contratos, faturas, e-mails ou bancos de dados</strong>.</li><li>Os <strong>dados que você processa</strong> com o agente nem os resultados desse processamento.</li><li>Qualquer informação pessoal ou confidencial contida no material que você analisa.</li></ul>
-<p>Em outras palavras: recebemos apenas o suficiente para saber que você tem direito de usar o software, e nada do que o software lê ou produz.</p>
-<hr />
-<h2>4. Como você mesmo pode verificar</h2>
-<p>Não pedimos que você confie às cegas. Como o agente roda no seu equipamento, você pode comprovar:</p>
-<ul><li><strong>Monitore as conexões de rede do agente</strong> com as ferramentas do seu sistema operacional ou um analisador de tráfego (por exemplo, um firewall, o <code>Resource Monitor</code> no Windows, o <code>Little Snitch</code> no macOS ou o <code>Wireshark</code>). Você verá que as conexões se limitam à validação de licença e, quando aplicável, ao motor de IA das funções opcionais.</li><li><strong>Observe que os seus arquivos não são transmitidos.</strong> O conteúdo dos seus documentos não aparece no tráfego de saída durante a análise local.</li><li><strong>Desconecte-se da internet.</strong> As funções locais (detecção, extração, organização) continuam funcionando dentro do período de tolerância, o que confirma que o processamento não depende dos nossos servidores.</li></ul>
-<p>A sua equipe de TI pode realizar essas verificações no âmbito da sua própria avaliação de segurança.</p>
-<hr />
-<h2>5. Vantagem para a sua conformidade</h2>
-<p>Manter os dados fora do alcance de terceiros favorece a sua conformidade regulatória, pois reduz a superfície de exposição e evita transferências a terceiros. Este design ajuda você a se alinhar com marcos como:</p>
-<ul><li><strong>GDPR</strong> (Regulamento Geral sobre a Proteção de Dados, União Europeia).</li><li><strong>LFPDPPP</strong> (Lei Federal de Proteção de Dados Pessoais em Posse de Particulares, México).</li><li><strong>LGPD</strong> (Lei Geral de Proteção de Dados, Brasil).</li><li>E outras normas locais de proteção de dados.</li></ul>
-<p>Ao manter o processamento no seu equipamento, <strong>você continua sendo o responsável e o custodiante dos seus dados</strong>, sem intermediários que os recebam ou armazenem. Isso simplifica as suas avaliações de impacto, os seus registros de tratamento e as suas obrigações perante terceiros.</p>
-<p>Este documento descreve uma arquitetura; não constitui aconselhamento jurídico nem uma certificação de conformidade. A responsabilidade de cumprir a normativa aplicável à sua organização continua sendo sua.</p>
-<p><strong>Acordo de Operador (DPA) e segurança.</strong> Para clientes empresariais que atuem como controladores, a TuIAlista pode disponibilizar, <strong>mediante solicitação</strong>, um <strong>Acordo de Tratamento de Dados (DPA)</strong> que regule a telemetria mínima de validação. A TuIAlista aplica <strong>medidas técnicas e organizativas razoáveis</strong> (incluindo a assinatura criptográfica Ed25519 dos veredictos de licença); nenhum sistema é infalível e não se garante segurança absoluta.</p>
-<hr />
-<h2>6. Nota legal</h2>
-<p>Este Compromisso de Processamento Local e Privacidade descreve o desenho técnico dos nossos agentes e <strong>é complementado pelos nossos Termos e Condições e pela nossa Política de Privacidade</strong>, que regem a relação contratual completa. Em caso de divergência, prevalecem esses documentos.</p>
-<p>Este compromisso é uma declaração de arquitetura verificável, não uma garantia absoluta contra todo cenário possível. Recomendamos que você <strong>valide a sua aplicação de acordo com a normativa vigente no seu país e setor</strong> e envolva as suas equipes jurídica e de segurança antes de tomar decisões de conformidade com base neste documento.</p>
-<p>Se tiver dúvidas sobre este compromisso, escreva para <strong>privacidad@tuialista.com</strong>.</p>
-<hr />
-<p><em>Fim do documento.</em></p></article>
-<article class="doc" id="doc-fr" data-lang="fr" hidden><h1>Engagement de traitement local et de confidentialité</h1>
-<blockquote><p>La version en vigueur de ce document est publiée sur <a href="https://www.tuialista.com">www.tuialista.com</a>.</p></blockquote>
-<p><strong>Version :</strong> 1.1 · <strong>Dernière mise à jour :</strong> 10 août 2026 · <strong>En vigueur à partir du :</strong> 10 août 2026</p>
-<p>Chez TuIAlista, nous construisons nos agents sur un principe simple : <strong>le travail se fait sur votre machine, et vos données restent chez vous.</strong> Ce document explique, de manière vérifiable, comment notre architecture est conçue pour qu'il en soit ainsi.</p>
-<hr />
-<h2>1. Notre engagement</h2>
-<p>Les agents TuIAlista traitent vos informations <strong>localement, sur votre propre machine</strong>. Le contenu de vos fichiers, documents et données <strong>n'est pas envoyé, n'est pas reçu par nous et n'est pas stocké</strong> sur nos serveurs.</p>
-<p>Notre rôle se limite à valider que votre licence est active. Toute l'analyse —lire un contrat, examiner une facture, interroger une base de données, organiser une messagerie— se déroule sur la machine où vous avez installé l'agent.</p>
-<p>C'est le plus grand facteur de différenciation de TuIAlista : nous ne sommes pas un service cloud auquel vous confiez vos données. Nous sommes un logiciel qui s'exécute là où vous le décidez.</p>
-<hr />
-<h2>2. Comment cela fonctionne techniquement</h2>
-<ul><li><strong>Les agents s'exécutent localement.</strong> Ils sont installés et fonctionnent sur votre machine. Ils lisent les fichiers que vous leur indiquez, dans les dossiers que vous définissez, sans les copier ni les téléverser où que ce soit.</li><li><strong>Le traitement est local.</strong> L'extraction des données, la détection des motifs et l'organisation de vos informations se font au sein de votre machine.</li><li><strong>La plateforme ne fait que valider la licence.</strong> Le seul échange avec nos serveurs est une vérification périodique du caractère actif de votre abonnement. Cette vérification circule signée cryptographiquement et <strong>n'inclut pas le contenu de ce que vous traitez.</strong></li><li><strong>Cela fonctionne hors ligne.</strong> Comme le travail est local, les agents peuvent fonctionner même sans internet pendant une période de tolérance ; une connexion n'est nécessaire que pour revalider la licence.</li><li><strong>Les fonctions de rédaction par IA sont l'exception encadrée.</strong> Certaines fonctions optionnelles (par exemple, générer un résumé) envoient un fragment du texte à un moteur d'IA pour rédiger la réponse. Cela est indiqué sur chaque fonction, et les tâches de détection et d'organisation ne le requièrent pas.</li></ul>
-<hr />
-<h2>3. Ce que la plateforme reçoit et ce qu'elle ne reçoit pas</h2>
-<p><strong>Ce que la plateforme REÇOIT (le minimum pour valider votre licence) :</strong></p>
-<ul><li>Votre <strong>clé de licence</strong>.</li><li>L'<strong>état de votre abonnement</strong> (actif, en essai, expiré).</li><li>Un <strong>identifiant technique de l'appareil</strong> (une empreinte dérivée du matériel) pour lier la licence à votre appareil et empêcher toute utilisation non autorisée.</li></ul>
-<p><strong>Ce qu'elle ne reçoit JAMAIS :</strong></p>
-<ul><li>Le contenu de vos <strong>fichiers, documents, contrats, factures, e-mails ou bases de données</strong>.</li><li>Les <strong>données que vous traitez</strong> avec l'agent, ni les résultats de ce traitement.</li><li>Toute information personnelle ou confidentielle contenue dans le matériel que vous analysez.</li></ul>
-<p>Autrement dit : nous recevons juste ce qu'il faut pour savoir que vous avez le droit d'utiliser le logiciel, et rien de ce que le logiciel lit ou produit.</p>
-<hr />
-<h2>4. Comment le vérifier vous-même</h2>
-<p>Nous ne vous demandons pas une confiance aveugle. Comme l'agent s'exécute sur votre machine, vous pouvez le vérifier :</p>
-<ul><li><strong>Surveillez les connexions réseau de l'agent</strong> avec les outils de votre système d'exploitation ou un analyseur de trafic (par exemple, un pare-feu, le <code>Moniteur de ressources</code> sous Windows, <code>Little Snitch</code> sous macOS ou <code>Wireshark</code>). Vous constaterez que les connexions se limitent à la validation de licence et, le cas échéant, au moteur d'IA des fonctions optionnelles.</li><li><strong>Constatez que vos fichiers ne sont pas transmis.</strong> Le contenu de vos documents n'apparaît pas dans le trafic sortant pendant l'analyse locale.</li><li><strong>Déconnectez-vous d'internet.</strong> Les fonctions locales (détection, extraction, organisation) continuent de fonctionner pendant la période de tolérance, ce qui confirme que le traitement ne dépend pas de nos serveurs.</li></ul>
-<p>Votre équipe informatique peut effectuer ces vérifications dans le cadre de sa propre évaluation de sécurité.</p>
-<hr />
-<h2>5. Un atout pour votre conformité</h2>
-<p>Le fait que les données ne quittent pas votre contrôle favorise votre conformité réglementaire, car cela réduit la surface d'exposition et évite les transferts à des tiers. Cette conception vous aide à vous aligner sur des cadres tels que :</p>
-<ul><li><strong>RGPD</strong> (Règlement général sur la protection des données, Union européenne).</li><li><strong>LFPDPPP</strong> (Loi fédérale sur la protection des données personnelles détenues par les particuliers, Mexique).</li><li><strong>LGPD</strong> (Lei Geral de Proteção de Dados, Brésil).</li><li>Et d'autres réglementations locales de protection des données.</li></ul>
-<p>En maintenant le traitement sur votre machine, <strong>vous restez le responsable et le dépositaire de vos données</strong>, sans intermédiaire pour les recevoir ou les stocker. Cela simplifie vos analyses d'impact, vos registres de traitement et vos obligations envers les tiers.</p>
-<p>Ce document décrit une architecture ; il ne constitue ni un conseil juridique ni une certification de conformité. La responsabilité de respecter la réglementation applicable à votre organisation vous incombe toujours.</p>
-<p><strong>Accord de sous-traitance (DPA) et sécurité.</strong> Pour les clients professionnels agissant en tant que responsables du traitement, TuIAlista peut mettre à disposition, <strong>sur demande</strong>, un <strong>Accord de traitement des données (DPA)</strong> régissant la télémétrie minimale de validation. TuIAlista applique des <strong>mesures techniques et organisationnelles raisonnables</strong> (y compris la signature cryptographique Ed25519 des verdicts de licence) ; aucun système n'est infaillible et une sécurité absolue n'est pas garantie.</p>
-<hr />
-<h2>6. Mention légale</h2>
-<p>Le présent Engagement de traitement local et de confidentialité décrit la conception technique de nos agents et <strong>est complété par nos Conditions générales et notre Politique de confidentialité</strong>, qui régissent l'ensemble de la relation contractuelle. En cas de divergence, ces documents prévalent.</p>
-<p>Cet engagement est une déclaration d'architecture vérifiable, non une garantie absolue contre tout scénario possible. Nous vous recommandons de <strong>valider son application selon la réglementation en vigueur dans votre pays et votre secteur</strong>, et d'impliquer vos équipes juridique et de sécurité avant de prendre des décisions de conformité fondées sur ce document.</p>
-<p>Pour toute question sur cet engagement, écrivez-nous à <strong>privacidad@tuialista.com</strong>.</p>
-<hr />
-<p><em>Fin du document.</em></p></article>
-<article class="doc" id="doc-de" data-lang="de" hidden><h1>Zusage zur lokalen Verarbeitung und zum Datenschutz</h1>
-<blockquote><p>Die aktuelle Fassung dieses Dokuments wird unter <a href="https://www.tuialista.com">www.tuialista.com</a> veröffentlicht.</p></blockquote>
-<p><strong>Version:</strong> 1.1 · <strong>Zuletzt aktualisiert:</strong> 10. August 2026 · <strong>Gültig ab:</strong> 10. August 2026</p>
-<p>Bei TuIAlista bauen wir unsere Agenten auf einem einfachen Grundsatz auf: <strong>Die Arbeit geschieht auf Ihrem Gerät, und Ihre Daten bleiben bei Ihnen.</strong> Dieses Dokument erklärt auf nachprüfbare Weise, wie unsere Architektur darauf ausgelegt ist, dies zu gewährleisten.</p>
-<hr />
-<h2>1. Unsere Zusage</h2>
-<p>Die Agenten von TuIAlista verarbeiten Ihre Informationen <strong>lokal, auf Ihrem eigenen Gerät</strong>. Der Inhalt Ihrer Dateien, Dokumente und Daten <strong>wird nicht gesendet, nicht von uns empfangen und nicht gespeichert</strong> auf unseren Servern.</p>
-<p>Unsere Rolle beschränkt sich darauf, zu prüfen, ob Ihre Lizenz aktiv ist. Die gesamte Analyse —einen Vertrag lesen, eine Rechnung prüfen, eine Datenbank abfragen, ein Postfach organisieren— erfolgt auf dem Gerät, auf dem Sie den Agenten installiert haben.</p>
-<p>Das ist das größte Unterscheidungsmerkmal von TuIAlista: Wir sind kein Cloud-Dienst, dem Sie Ihre Daten anvertrauen. Wir sind Software, die dort läuft, wo Sie es bestimmen.</p>
-<hr />
-<h2>2. Wie es technisch funktioniert</h2>
-<ul><li><strong>Die Agenten laufen lokal.</strong> Sie werden auf Ihrem Gerät installiert und ausgeführt. Sie lesen die Dateien, die Sie ihnen angeben, in den Ordnern, die Sie festlegen, ohne sie zu kopieren oder irgendwohin hochzuladen.</li><li><strong>Die Verarbeitung ist lokal.</strong> Die Datenextraktion, die Mustererkennung und die Organisation Ihrer Informationen finden innerhalb Ihres Geräts statt.</li><li><strong>Die Plattform validiert nur die Lizenz.</strong> Der einzige Austausch mit unseren Servern ist eine regelmäßige Prüfung, ob Ihr Abonnement aktiv ist. Diese Prüfung wird kryptografisch signiert übertragen und <strong>enthält nicht den Inhalt dessen, was Sie verarbeiten.</strong></li><li><strong>Es funktioniert offline.</strong> Da die Arbeit lokal erfolgt, können die Agenten während eines Toleranzzeitraums auch ohne Internet arbeiten; eine Verbindung wird nur benötigt, um die Lizenz erneut zu validieren.</li><li><strong>Die KI-Textfunktionen sind die begrenzte Ausnahme.</strong> Einige optionale Funktionen (zum Beispiel das Erstellen einer Zusammenfassung) senden einen Textausschnitt an eine KI-Engine, um die Antwort zu formulieren. Dies wird bei jeder Funktion angezeigt, und die Aufgaben zur Erkennung und Organisation erfordern es nicht.</li></ul>
-<hr />
-<h2>3. Was die Plattform empfängt und was nicht</h2>
-<p><strong>Was die Plattform EMPFÄNGT (das Minimum zur Validierung Ihrer Lizenz):</strong></p>
-<ul><li>Ihren <strong>Lizenzschlüssel</strong>.</li><li>Den <strong>Status Ihres Abonnements</strong> (aktiv, in Testphase, abgelaufen).</li><li>Eine <strong>technische Gerätekennung</strong> (ein aus der Hardware abgeleiteter Fingerabdruck), um die Lizenz an Ihr Gerät zu binden und unbefugte Nutzung zu verhindern.</li></ul>
-<p><strong>Was sie NIEMALS empfängt:</strong></p>
-<ul><li>Den Inhalt Ihrer <strong>Dateien, Dokumente, Verträge, Rechnungen, E-Mails oder Datenbanken</strong>.</li><li>Die <strong>Daten, die Sie verarbeiten</strong> mit dem Agenten, noch die Ergebnisse dieser Verarbeitung.</li><li>Jegliche persönlichen oder vertraulichen Informationen, die in dem von Ihnen analysierten Material enthalten sind.</li></ul>
-<p>Mit anderen Worten: Wir empfangen gerade genug, um zu wissen, dass Sie zur Nutzung der Software berechtigt sind, und nichts von dem, was die Software liest oder erzeugt.</p>
-<hr />
-<h2>4. Wie Sie es selbst überprüfen können</h2>
-<p>Wir verlangen kein blindes Vertrauen. Da der Agent auf Ihrem Gerät läuft, können Sie es selbst überprüfen:</p>
-<ul><li><strong>Überwachen Sie die Netzwerkverbindungen des Agenten</strong> mit den Werkzeugen Ihres Betriebssystems oder einem Datenverkehrsanalysator (zum Beispiel eine Firewall, der <code>Ressourcenmonitor</code> unter Windows, <code>Little Snitch</code> unter macOS oder <code>Wireshark</code>). Sie werden feststellen, dass sich die Verbindungen auf die Lizenzvalidierung und, sofern zutreffend, auf die KI-Engine der optionalen Funktionen beschränken.</li><li><strong>Beobachten Sie, dass Ihre Dateien nicht übertragen werden.</strong> Der Inhalt Ihrer Dokumente erscheint während der lokalen Analyse nicht im ausgehenden Datenverkehr.</li><li><strong>Trennen Sie die Internetverbindung.</strong> Die lokalen Funktionen (Erkennung, Extraktion, Organisation) funktionieren innerhalb des Toleranzzeitraums weiter, was bestätigt, dass die Verarbeitung nicht von unseren Servern abhängt.</li></ul>
-<p>Ihr IT-Team kann diese Überprüfungen im Rahmen seiner eigenen Sicherheitsbewertung durchführen.</p>
-<hr />
-<h2>5. Vorteil für Ihre Compliance</h2>
-<p>Dass die Daten Ihren Einflussbereich nicht verlassen, unterstützt Ihre regulatorische Compliance, da es die Angriffsfläche verringert und Übermittlungen an Dritte vermeidet. Dieses Design hilft Ihnen, sich an Rahmenwerken auszurichten wie:</p>
-<ul><li><strong>DSGVO</strong> (Datenschutz-Grundverordnung, Europäische Union).</li><li><strong>LFPDPPP</strong> (Bundesgesetz zum Schutz personenbezogener Daten im Besitz Privater, Mexiko).</li><li><strong>LGPD</strong> (Lei Geral de Proteção de Dados, Brasilien).</li><li>Und weiteren lokalen Datenschutzvorschriften.</li></ul>
-<p>Indem die Verarbeitung auf Ihrem Gerät bleibt, <strong>bleiben Sie der Verantwortliche und Verwahrer Ihrer Daten</strong>, ohne einen Vermittler, der sie empfängt oder speichert. Das vereinfacht Ihre Datenschutz-Folgenabschätzungen, Ihre Verarbeitungsverzeichnisse und Ihre Pflichten gegenüber Dritten.</p>
-<p>Dieses Dokument beschreibt eine Architektur; es stellt weder eine Rechtsberatung noch eine Compliance-Zertifizierung dar. Die Verantwortung, die für Ihre Organisation geltenden Vorschriften einzuhalten, verbleibt bei Ihnen.</p>
-<p><strong>Auftragsverarbeitungsvertrag (AVV/DPA) und Sicherheit.</strong> Für Geschäftskunden, die als Verantwortliche handeln, kann TuIAlista <strong>auf Anfrage</strong> einen <strong>Auftragsverarbeitungsvertrag (DPA)</strong> bereitstellen, der die minimale Validierungstelemetrie regelt. TuIAlista wendet <strong>angemessene technische und organisatorische Maßnahmen</strong> an (einschließlich der kryptografischen Ed25519-Signatur der Lizenzurteile); kein System ist unfehlbar, und absolute Sicherheit wird nicht garantiert.</p>
-<hr />
-<h2>6. Rechtlicher Hinweis</h2>
-<p>Diese Zusage zur lokalen Verarbeitung und zum Datenschutz beschreibt die technische Gestaltung unserer Agenten und <strong>wird durch unsere Allgemeinen Geschäftsbedingungen und unsere Datenschutzrichtlinie ergänzt</strong>, die das gesamte Vertragsverhältnis regeln. Im Falle von Widersprüchen haben diese Dokumente Vorrang.</p>
-<p>Diese Zusage ist eine nachprüfbare Architekturerklärung, keine absolute Garantie gegen jedes denkbare Szenario. Wir empfehlen Ihnen, <strong>ihre Anwendung anhand der in Ihrem Land und Ihrer Branche geltenden Vorschriften zu prüfen</strong> und Ihre Rechts- und Sicherheitsteams einzubeziehen, bevor Sie auf Grundlage dieses Dokuments Compliance-Entscheidungen treffen.</p>
-<p>Bei Fragen zu dieser Zusage schreiben Sie uns an <strong>privacidad@tuialista.com</strong>.</p>
-<hr />
-<p><em>Ende des Dokuments.</em></p></article>
-<article class="doc" id="doc-it" data-lang="it" hidden><h1>Impegno di Elaborazione Locale e Privacy</h1>
-<blockquote><p>La versione vigente di questo documento è pubblicata su <a href="https://www.tuialista.com">www.tuialista.com</a>.</p></blockquote>
-<p><strong>Versione:</strong> 1.1 · <strong>Ultimo aggiornamento:</strong> 10 agosto 2026 · <strong>In vigore dal:</strong> 10 agosto 2026</p>
-<p>In TuIAlista costruiamo i nostri agenti su un principio semplice: <strong>il lavoro avviene sul tuo dispositivo e i tuoi dati restano con te.</strong> Questo documento spiega, in modo verificabile, come la nostra architettura è progettata affinché sia così.</p>
-<hr />
-<h2>1. Il nostro impegno</h2>
-<p>Gli agenti di TuIAlista elaborano le tue informazioni <strong>localmente, sul tuo dispositivo</strong>. Il contenuto dei tuoi file, documenti e dati <strong>non viene inviato, non viene ricevuto da noi e non viene archiviato</strong> sui nostri server.</p>
-<p>Il nostro ruolo si limita a validare che la tua licenza sia attiva. Tutta l'analisi —leggere un contratto, esaminare una fattura, interrogare un database, organizzare una casella di posta— avviene sulla macchina in cui hai installato l'agente.</p>
-<p>Questo è il maggiore fattore distintivo di TuIAlista: non siamo un servizio nel cloud a cui affidi i tuoi dati. Siamo software che gira dove decidi tu.</p>
-<hr />
-<h2>2. Come funziona tecnicamente</h2>
-<ul><li><strong>Gli agenti vengono eseguiti localmente.</strong> Vengono installati ed eseguiti sul tuo dispositivo. Leggono i file che indichi, nelle cartelle che definisci, senza copiarli né caricarli da nessuna parte.</li><li><strong>L'elaborazione è locale.</strong> L'estrazione dei dati, il rilevamento dei pattern e l'organizzazione delle tue informazioni avvengono all'interno della tua macchina.</li><li><strong>La piattaforma valida solo la licenza.</strong> L'unico scambio con i nostri server è una verifica periodica che il tuo abbonamento sia attivo. Tale verifica viaggia firmata crittograficamente e <strong>non include il contenuto di ciò che elabori.</strong></li><li><strong>Funziona offline.</strong> Poiché il lavoro è locale, gli agenti possono operare anche senza internet durante un periodo di tolleranza; la connessione serve solo a rivalidare la licenza.</li><li><strong>Le funzioni di redazione con IA sono l'eccezione delimitata.</strong> Alcune funzioni opzionali (ad esempio, generare un riassunto) inviano un frammento del testo a un motore di IA per redigere la risposta. Questo è indicato in ciascuna funzione, e le attività di rilevamento e organizzazione non lo richiedono.</li></ul>
-<hr />
-<h2>3. Cosa riceve la piattaforma e cosa no</h2>
-<p><strong>Cosa RICEVE la piattaforma (il minimo per validare la tua licenza):</strong></p>
-<ul><li>La tua <strong>chiave di licenza</strong>.</li><li>Lo <strong>stato del tuo abbonamento</strong> (attivo, in prova, scaduto).</li><li>Un <strong>identificatore tecnico del dispositivo</strong> (un'impronta derivata dall'hardware) per collegare la licenza al tuo dispositivo e prevenire un uso non autorizzato.</li></ul>
-<p><strong>Cosa non riceve MAI:</strong></p>
-<ul><li>Il contenuto dei tuoi <strong>file, documenti, contratti, fatture, e-mail o database</strong>.</li><li>I <strong>dati che elabori</strong> con l'agente né i risultati di tale elaborazione.</li><li>Qualsiasi informazione personale o riservata contenuta nel materiale che analizzi.</li></ul>
-<p>In altre parole: riceviamo solo quanto basta per sapere che hai il diritto di usare il software, e nulla di ciò che il software legge o produce.</p>
-<hr />
-<h2>4. Come puoi verificarlo tu stesso</h2>
-<p>Non ti chiediamo di fidarti alla cieca. Poiché l'agente gira sul tuo dispositivo, puoi verificarlo:</p>
-<ul><li><strong>Monitora le connessioni di rete dell'agente</strong> con gli strumenti del tuo sistema operativo o un analizzatore di traffico (ad esempio, un firewall, <code>Monitoraggio risorse</code> su Windows, <code>Little Snitch</code> su macOS o <code>Wireshark</code>). Vedrai che le connessioni si limitano alla validazione della licenza e, ove applicabile, al motore di IA delle funzioni opzionali.</li><li><strong>Osserva che i tuoi file non vengono trasmessi.</strong> Il contenuto dei tuoi documenti non compare nel traffico in uscita durante l'analisi locale.</li><li><strong>Disconnettiti da internet.</strong> Le funzioni locali (rilevamento, estrazione, organizzazione) continuano a funzionare entro il periodo di tolleranza, il che conferma che l'elaborazione non dipende dai nostri server.</li></ul>
-<p>Il tuo team IT può eseguire queste verifiche nell'ambito della propria valutazione di sicurezza.</p>
-<hr />
-<h2>5. Vantaggio per la tua conformità</h2>
-<p>Il fatto che i dati non escano dal tuo controllo favorisce la tua conformità normativa, perché riduce la superficie di esposizione ed evita trasferimenti a terzi. Questa progettazione ti aiuta ad allinearti a quadri normativi come:</p>
-<ul><li><strong>GDPR</strong> (Regolamento generale sulla protezione dei dati, Unione europea).</li><li><strong>LFPDPPP</strong> (Legge federale sulla protezione dei dati personali in possesso dei privati, Messico).</li><li><strong>LGPD</strong> (Lei Geral de Proteção de Dados, Brasile).</li><li>E altre normative locali di protezione dei dati.</li></ul>
-<p>Mantenendo l'elaborazione sul tuo dispositivo, <strong>rimani il titolare e il custode dei tuoi dati</strong>, senza intermediari che li ricevano o li archivino. Questo semplifica le tue valutazioni d'impatto, i tuoi registri dei trattamenti e i tuoi obblighi verso terzi.</p>
-<p>Questo documento descrive un'architettura; non costituisce consulenza legale né una certificazione di conformità. La responsabilità di rispettare la normativa applicabile alla tua organizzazione rimane tua.</p>
-<p><strong>Accordo sul trattamento (DPA) e sicurezza.</strong> Per i clienti aziendali che agiscono come titolari, TuIAlista può mettere a disposizione, <strong>su richiesta</strong>, un <strong>Accordo sul Trattamento dei Dati (DPA)</strong> che disciplini la telemetria minima di validazione. TuIAlista applica <strong>misure tecniche e organizzative ragionevoli</strong> (inclusa la firma crittografica Ed25519 dei verdetti di licenza); nessun sistema è infallibile e non si garantisce una sicurezza assoluta.</p>
-<hr />
-<h2>6. Nota legale</h2>
-<p>Il presente Impegno di Elaborazione Locale e Privacy descrive il design tecnico dei nostri agenti ed <strong>è integrato dai nostri Termini e Condizioni e dalla nostra Informativa sulla Privacy</strong>, che regolano l'intero rapporto contrattuale. In caso di discrepanza, prevalgono tali documenti.</p>
-<p>Questo impegno è una dichiarazione di architettura verificabile, non una garanzia assoluta contro ogni scenario possibile. Ti raccomandiamo di <strong>validarne l'applicazione in base alla normativa vigente nel tuo paese e settore</strong> e di coinvolgere i tuoi team legale e di sicurezza prima di prendere decisioni di conformità basate su questo documento.</p>
-<p>Se hai domande su questo impegno, scrivici a <strong>privacidad@tuialista.com</strong>.</p>
-<hr />
-<p><em>Fine del documento.</em></p></article>
+<h2 id="it-1-che-cosa-resta-sul-tuo-computer">1. Che cosa resta sul tuo
+computer</h2>
+<ul>
+<li>I tuoi file e le tue cartelle per intero.</li>
+<li>La lettura di documenti, XML, Excel, email e database.</li>
+<li>L'estrazione di dati, i calcoli, le ricette e i report generati
+dagli agenti.</li>
+<li>Negli agenti Base de Datos (Database) e AS/400, le righe delle tue
+tabelle: le query vengono eseguite sul tuo computer.</li>
+<li>Le tue licenze, la tua configurazione e la memoria di ciascun
+agente, salvate nella tua cartella utente.</li>
+</ul>
+<h2 id="it-2-che-cosa-esce-e-quando">2. Che cosa esce, e quando</h2>
+<ul>
+<li><strong>Convalida della licenza</strong>, all'apertura dell'agente e
+per ogni ora di utilizzo: la tua chiave di licenza, un identificativo
+tecnico del tuo computer e il tuo indirizzo IP. Non include contenuti.
+Viene cancellata dopo 90 giorni.</li>
+<li><strong>Avviso di aggiornamento</strong>, all'apertura dell'agente:
+solo di quale agente si tratta.</li>
+<li><strong>Funzioni di IA</strong>, solo se hai attivato il cloud con
+il comando «usar la nube» (o il comando equivalente nella lingua
+dell'agente) e solo quando le usi: in forma cifrata, la tua domanda, un
+estratto del contenuto pertinente e parte della conversazione recente.
+Vengono inviati al server di TuIAlista (Render, Stati Uniti), che li
+inoltra a un fornitore di IA indicato nell'Allegato B dell'Informativa
+sulla privacy e ti restituisce la risposta <strong>senza
+conservarli</strong>. Ogni risposta che ha usato il cloud ti indica
+quanti caratteri sono stati trasmessi. Quali funzioni usano l'IA e che
+cosa invia ciascuna è indicato nell'Allegato A dell'Informativa sulla
+privacy.</li>
+<li><strong>Segnalazioni di errore del server</strong> (non del tuo
+computer): se il server non riesce a gestire una richiesta, registra
+l'errore tecnico in Sentry <strong>senza il tuo IP e con il contenuto
+della tua domanda oscurato</strong>.</li>
+</ul>
+<h2 id="it-3-la-modalità-solo-locale">3. La modalità solo locale</h2>
+<p>Tutti gli agenti <strong>si avviano in modalità solo locale</strong>:
+non inviano nulla all'IA nel cloud. La attivi scrivendo «usar la nube» e
+la disattivi scrivendo «solo local» (o i comandi equivalenti nella
+lingua dell'agente). La scelta viene salvata sul tuo computer.</p>
+<h2 id="it-4-la-modalità-sicura">4. La modalità sicura</h2>
+<p>Con il cloud attivo, gli agenti Excel, Facturas y CxP (Fatture e
+debiti verso fornitori), Cumplimiento Fiscal (Adempimenti fiscali),
+Garantías (Garanzie), Inventario e Nóminas (Buste paga) funzionano in
+modalità sicura: le loro domande libere non usano l'IA. Le eccezioni
+attuali sono il comando di riepilogo di Cumplimiento Fiscal, il comando
+di reclamo di Garantías e le correzioni in Excel, che invece inviano un
+estratto. Se scrivi "modo experto" (modalità esperto), la modalità
+sicura si disattiva in questi sei agenti. Con il cloud attivo, gli altri
+dieci agenti usano l'IA nelle loro domande libere.</p>
+<h2 id="it-5-che-cosa-fanno-i-fornitori-di-ia-con-lestratto">5. Che cosa
+fanno i fornitori di IA con l'estratto</h2>
+<p>Usiamo solo i fornitori indicati nell'Allegato B dell'<a
+href="/legal/privacidad/">Informativa sulla privacy</a>, a condizioni
+che non consentono loro di usare i tuoi dati per addestrare i propri
+modelli: Groq con conservazione zero dei dati e Google Gemini nel suo
+servizio a pagamento. <mark>[[CONFIRMAR: retención cero activada en Groq y
+llave de pago de Gemini en Render]]</mark> Se aggiungiamo o cambiamo un
+fornitore, ti avvisiamo con 15 giorni di anticipo.</p>
+<h2 id="it-6-come-puoi-verificarlo">6. Come puoi verificarlo</h2>
+<ul>
+<li>Controlla le connessioni di rete dell'agente con un firewall o un
+analizzatore di traffico (ad esempio, il Monitoraggio risorse di Windows
+o Wireshark). Vedrai connessioni solo verso il server di TuIAlista.</li>
+<li>Resta in modalità solo locale e scollega internet: gli agenti
+continuano a funzionare fino a 3 giorni, perché non dipendono dal nostro
+server per lavorare.</li>
+<li>Con internet, confronta: in modalità solo locale non c'è traffico
+con contenuti; con il cloud attivo, le funzioni di IA lo generano, e
+solo quando le usi.</li>
+</ul>
+<h2 id="it-7-che-cosa-significa-per-la-tua-conformità">7. Che cosa
+significa per la tua conformità</h2>
+<p>Resti il titolare del trattamento dei dati dei tuoi clienti,
+dipendenti e fornitori contenuti nei tuoi file. Se usi funzioni di IA
+nel cloud con tali dati, TuIAlista e il suo fornitore di IA li trattano
+<strong>per tuo conto</strong>, solo per fornirti la risposta, in
+conformità all'<a href="/legal/encargo-datos/">Accordo sul trattamento
+dei dati</a>. Prima di farlo, verifica di avere la base giuridica
+necessaria; se preferisci che non escano, resta in modalità solo
+locale.</p>
+<h2 id="it-8-che-cosa-questo-impegno-non-afferma">8. Che cosa questo
+impegno non afferma</h2>
+<p>Non affermiamo che i tuoi dati non escano mai dal tuo computer in
+nessun caso: escono se attivi il cloud e usi una funzione di IA, e te lo
+indichiamo sempre nella risposta. Questo documento descrive il
+funzionamento del software nella sua versione attuale <mark>[[POR COMPLETAR:
+número de versión de los agentes al publicar]]</mark>. Non sostituisce
+l'Informativa sulla privacy né una tua revisione legale.</p>
+</article>
 </main>
 <footer>&copy; <span id="y"></span> TuIAlista &middot; <a href="/soporte">Soporte</a> &middot; <a href="/">Inicio</a></footer>
 <script>
