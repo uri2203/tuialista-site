@@ -54,5 +54,26 @@ for (const f of PAGINAS) {
   caso("soporte/index.html: alemán con «Sie»", malos.length === 0, malos.slice(0, 3).join(" | "));
 }
 
+// 4) Ningún enlace del sitio apunta a un archivo que no se publica (el «Leer
+//    nuestro compromiso» de la portada y de soporte daba 404 en los 6 idiomas).
+{
+  const rotos = [];
+  const recorre = dir => {
+    for (const n of fs.readdirSync(path.join(RAIZ, dir), { withFileTypes: true })) {
+      const rel = path.join(dir, n.name);
+      if (n.isDirectory()) { if (!/^(\.git|node_modules|tests)$/.test(n.name)) recorre(rel); continue; }
+      if (!/\.(html|js)$/.test(n.name)) continue;
+      const src = lee(rel);
+      for (const m of src.matchAll(/(?:href|src)\s*=\s*["']((?:\.\.\/|\/)?[\w\/.-]+\.(?:md|pdf|xlsx|zip))["']/g)) {
+        const destino = m[1].startsWith("/") ? path.join(RAIZ, m[1]) : path.join(RAIZ, dir, m[1]);
+        if (!fs.existsSync(destino)) rotos.push(`${rel} → ${m[1]}`);
+      }
+      for (const m of src.matchAll(/["']([\w\/.-]*compromiso_["']?\s*\+)/g)) rotos.push(`${rel} → ${m[1]}`);
+    }
+  };
+  recorre("");
+  caso("enlaces a archivos que existen en el sitio", rotos.length === 0, rotos.slice(0, 5).join(" | "));
+}
+
 console.log(fallas ? `\n${fallas} falla(s)` : "\nTodo bien");
 process.exit(fallas ? 1 : 0);

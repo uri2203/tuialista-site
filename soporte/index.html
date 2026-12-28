@@ -229,7 +229,7 @@
         <h3 data-i18n="sup.legal_h">Nuestro compromiso</h3>
         <p data-i18n="sup.legal_desc">Lee nuestro compromiso de ejecución local y privacidad.</p>
       </div>
-      <a id="commit-link" class="btn btn-signal" href="../legal/compromiso-local/compromiso_es.md"><i class="ti ti-file-text"></i> <span data-i18n="sup.legal_link">Ver compromiso local</span></a>
+      <a id="commit-link" class="btn btn-signal" href="/legal/compromiso-local/"><i class="ti ti-file-text"></i> <span data-i18n="sup.legal_link">Ver compromiso local</span></a>
     </div>
   </div>
 </section>
@@ -379,7 +379,7 @@ function applyLang(l){
     if(d[k] !== undefined) el.setAttribute("placeholder", d[k]);
   });
   const cl = document.getElementById("commit-link");
-  if(cl) cl.setAttribute("href","../legal/compromiso-local/compromiso_" + l + ".md");
+  if(cl) cl.setAttribute("href","/legal/compromiso-local/");
   localStorage.setItem("tuialista_lang", l);
   const sw = document.getElementById("lang-switcher");
   if(sw) sw.value = l;
