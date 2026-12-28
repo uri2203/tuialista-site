@@ -9,7 +9,7 @@ Two blocks: first, **your questions as an affiliate**, then the questions **your
 ### About the money
 
 **How much do I earn per customer?**
-**30% of the agent's price, every month** your customer keeps paying. Example: if you refer the Contracts agent ($99/mo), you earn **$29.70 every month** while they stay active.
+**30% of the agent's price, every month** your customer keeps paying. Example: if you refer the Contracts agent ($129/mo), you earn **$38.70 every month** while they stay active.
 
 **Is the commission one-time or recurring?**
 It **repeats every month**. It's not a welcome bonus: as long as your customer pays, you get paid. A 12-month customer pays you 12 times.
@@ -44,7 +44,7 @@ You stop earning from them as of that cancellation, but you **keep everything yo
 Your commission is calculated on **what the customer pays**. Always use the same link: it works for all agents.
 
 **Can I refer large companies?**
-**Yes, and it's your best business.** The Premium **AS/400 agent (from $299/mo)** is designed for large companies, and your commission scales with the price (**from $89.70/month** from a single customer).
+**Yes, and it's your best business.** The Premium **AS/400 agent (from $349/mo)** is designed for large companies, and your commission scales with the price (**from $104.70/month** from a single customer).
 
 **Can I refer my own company or myself?**
 Check with us first; self-referral rules may vary. The program is designed for you to bring in new customers.
@@ -79,7 +79,7 @@ By default, no. TuIAlista starts in **local-only mode**: everything is processed
 For ChatGPT to help with *your* contracts or invoices, you have to **upload them to someone else's server** and lose confidentiality. TuIAlista works with your real data **without taking it off your computer**, and each agent is specialized for a concrete job.
 
 **How much does it cost?**
-Agents start **from $9 a month**. You pay **only for the ones you use** and cancel anytime. Each one pays for itself with the first mistake or the first hour of work it saves you.
+Agents start **from $19 a month**. You pay **only for the ones you use** and cancel anytime. Each one pays for itself with the first mistake or the first hour of work it saves you.
 
 **Do I have to pay for the whole catalog?**
 No. You choose the agents you need and pay only for those.

@@ -35,40 +35,40 @@ You earn **30% of the agent's price, every month the customer stays active**. It
 
 ### Base example
 
-You refer a firm that subscribes to the **Contracts & Renewals** agent at **$99 USD/month**:
+You refer a firm that subscribes to the **Contracts & Renewals** agent at **$129 USD/month**:
 
-- You earn **$99 × 30% = $29.70 USD** the first month.
-- Month 2, still active → you earn **another $23.70**.
-- Month 12, still active → **$23.70** again.
-- **Over one year, that single customer earns you $284.40 USD.**
+- You earn **$129 × 30% = $38.70 USD** the first month.
+- Month 2, still active → you earn **another $38.70**.
+- Month 12, still active → **$38.70** again.
+- **Over one year, that single customer earns you $464.40 USD.**
 
 ### Monthly commission per agent (30% of the real price)
 
 | Agent | Price/mo | Your commission/mo | Over 12 months |
 |---|---|---|---|
-| Documents | $9 | **$2.70** | $32.40 |
-| Excel & Data | $9 | **$2.70** | $32.40 |
-| Database | $15 | **$4.50** | $54.00 |
-| Claims & Warranties | $19 | **$5.70** | $68.40 |
-| Government Procedures | $19 | **$5.70** | $68.40 |
-| Personal Contracts | $19 | **$5.70** | $68.40 |
-| Minutes & Meetings | $19 | **$5.70** | $68.40 |
-| Email | $15 | **$4.50** | $54.00 |
-| Tax Compliance | $29 | **$8.70** | $104.40 |
-| Inventory | $29 | **$8.70** | $104.40 |
-| Internal Knowledge | $39 | **$11.70** | $140.40 |
-| Technical Documentation | $49 | **$14.70** | $176.40 |
-| Invoices & Accounts Payable | $49 | **$14.70** | $176.40 |
-| Payroll & HR | $59 | **$17.70** | $212.40 |
-| Contracts & Renewals | $99 | **$29.70** | $356.40 |
-| AS/400 · IBM i (Premium) | from $299 | **from $89.70** | from $1,076.40 |
+| Documents | $19 | **$5.70** | $68.40 |
+| Excel & Data | $59 | **$17.70** | $212.40 |
+| Database | $59 | **$17.70** | $212.40 |
+| Claims & Warranties | $29 | **$8.70** | $104.40 |
+| Government Procedures | $29 | **$8.70** | $104.40 |
+| Personal Contracts | $29 | **$8.70** | $104.40 |
+| Minutes & Meetings | $39 | **$11.70** | $140.40 |
+| Email | $39 | **$11.70** | $140.40 |
+| Tax Compliance | $119 | **$35.70** | $428.40 |
+| Inventory | $79 | **$23.70** | $284.40 |
+| Internal Knowledge | $79 | **$23.70** | $284.40 |
+| Technical Documentation | $89 | **$26.70** | $320.40 |
+| Invoices & Accounts Payable | $99 | **$29.70** | $356.40 |
+| Payroll & HR | $99 | **$29.70** | $356.40 |
+| Contracts & Renewals | $129 | **$38.70** | $464.40 |
+| AS/400 · IBM i (Premium) | from $349 | **from $104.70** | from $1,256.40 |
 
 ### Why the recurring model changes everything
 
 The magic isn't a single sale. It's the **accumulation**. Every customer you refer stacks on top of the previous ones:
 
-- Refer **10 customers** of the Invoices agent ($49) → **$147/month** recurring.
-- Refer **1 company** on the AS/400 agent ($299) → **$89.70/month** from a single customer.
+- Refer **10 customers** of the Invoices agent ($99) → **$297/month** recurring.
+- Refer **1 company** on the AS/400 agent ($299) → **$104.70/month** from a single customer.
 - A **mixed portfolio of 25 customers** at an average $10 commission → **$250/month** that arrives whether or not you close a new sale that month.
 
 > Next month's income is already working today. Every active customer is a commission that repeats on its own.
@@ -130,7 +130,7 @@ Summary of the statuses you'll see in your dashboard:
 - **Attribution happens on the first payment.** The customer is tied to your code when they make their first subscription entering through your link.
 - **One customer, one affiliate.** The customer belongs to the affiliate who brought them in.
 - **No cap on earnings or referrals.** You can refer 1 or 1,000 customers.
-- **You can refer large companies.** The Premium AS/400 agent (from $299/month) is designed exactly for that, and your commission scales with the price.
+- **You can refer large companies.** The Premium AS/400 agent (from $349/month) is designed exactly for that, and your commission scales with the price.
 - **Sell with the truth.** Our differentiator is real: the customer's files don't leave their computer without their permission; cloud AI is used only if they turn it on. Don't promise things the product doesn't do; you don't need to.
 
 ---
