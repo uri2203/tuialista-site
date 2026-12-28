@@ -19,16 +19,16 @@ Generic AI (like ChatGPT) looks like the answer… until you realize that **for 
 
 ---
 
-## 2. The differentiator: 100% local processing
+## 2. The differentiator: local-only by default
 
 This is **the argument that closes deals**. Learn it:
 
-> **With TuIAlista, the customer's data never leaves their computer.**
+> **With TuIAlista, the customer's files don't leave their computer. Cloud AI only if they turn it on.**
 
-- Each agent **runs locally**, on the customer's own computer or server.
-- We **never receive or store** the content of their files, contracts, invoices, or emails.
-- Our central platform **only validates the license** (that payment is current). Nothing else.
-- It's a **written commitment** and a verifiable architecture, not a marketing promise.
+- The product **starts in local-only mode**: each agent reads and processes files on the customer's own computer or server, and the catalog buttons work without the cloud.
+- With the cloud off, we **receive nothing** from their files, contracts, invoices, or emails. If the customer types "use the cloud", their question and the pieces it needs travel encrypted; they are not stored or used for training, and every answer tells them how many characters traveled.
+- In local-only mode, our central platform **only validates the license** (that payment is current) and says whether there's a new version.
+- It's a **written commitment**, not a marketing promise.
 
 **Why this sells:** the customer gets the power of AI **without the risk of a data leak**. For an accountant, a lawyer, a hospital, a bank, or anyone handling sensitive information, this isn't a luxury: it's the only way they can use AI without violating their clients' confidentiality.
 
@@ -59,7 +59,7 @@ Query any database in natural language. Read-only: it never damages your data.
 *For:* businesses with a system/ERP where the info exists but nobody can pull it without a technician.
 
 **Email — $15/mo**
-Organizes, prioritizes, and drafts replies to your email, processing it locally. Emails never leave the computer.
+Organizes, prioritizes, and drafts replies to your email on the customer's computer. Emails don't leave the computer without their permission.
 *For:* executives and teams drowning in email who wouldn't trust their inbox to a cloud service.
 
 **Minutes & Meetings — $19/mo**
@@ -135,7 +135,7 @@ Query the legacy system and understand its RPG code without being an expert. The
 
 ### "Is it safe? I don't want my data floating around."
 This objection **is your best argument**. TuIAlista is the exact opposite of the risk:
-> "That's precisely why TuIAlista exists. Everything is processed **on your own computer**. Your contracts, invoices, and emails **never leave** your machine. We don't see or store your information — our platform only checks that your license is current. It's a written commitment."
+> "That's precisely why TuIAlista exists. Everything is processed **on your own computer**. By default it's in local-only mode: your contracts, invoices, and emails **don't leave** your machine and our platform only checks that your license is current. Cloud AI is used only if you turn it on, and every answer tells you what traveled. It's a written commitment."
 
 ### "Why don't I just use ChatGPT?"
 > "ChatGPT is great for writing a generic email. But for it to help with **your** contracts or **your** invoices, you have to **upload them to someone else's server** — and you lose your clients' confidentiality. TuIAlista works with your real data **without taking it off your computer**, and each agent is specialized for a concrete job, not a do-everything assistant."

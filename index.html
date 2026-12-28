@@ -24,9 +24,11 @@
   } catch (e) { /* si algo falla, se queda en la landing */ }
 })();
 </script>
-<title>TuIAlista — Agentes de IA que trabajan dentro de tu negocio</title>
+<title data-i18n="meta.title">TuIAlista — Tu negocio en orden, sin aprender IA</title>
+<link rel="canonical" href="https://tuialista.com/">
+<link rel="alternate" hreflang="x-default" href="https://tuialista.com/">
+<meta name="description" data-i18n-content="meta.desc" content="Haz el papeleo de tu negocio en tu propia computadora: quién te debe, qué tienes que pagar, si tus facturas cuadran y qué dice un contrato. Tus archivos no salen de tu computadora; la IA en la nube, solo si tú la prendes.">
 <script src="/lang.js"></script>
-<meta name="description" content="Agentes de inteligencia artificial que corren localmente en tu equipo, con tus datos y tus sistemas. Tus datos nunca salen. Licencia mensual, sin complicaciones.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -101,6 +103,21 @@
   .hero-trust span{display:flex;align-items:center;gap:7px}
   .hero-trust .ti{color:var(--ok);font-size:17px}
   @media(max-width:880px){.hero-grid{grid-template-columns:1fr;gap:40px}}
+  .hero-privacy{display:flex;align-items:flex-start;gap:9px;font-size:14.5px;color:var(--ink);background:rgba(29,158,117,.08);border:1px solid rgba(29,158,117,.25);border-radius:9px;padding:10px 14px;margin:-12px 0 28px;max-width:52ch}
+  .hero-privacy .ti{color:var(--ok);font-size:18px;margin-top:1px}
+
+  /* ---------- POR TAREA ---------- */
+  .task-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+  .task{display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:24px;text-decoration:none;color:var(--ink);transition:.2s}
+  .task:hover{border-color:var(--signal);transform:translateY(-3px)}
+  .task-tag{align-self:flex-start;font-family:'JetBrains Mono';font-size:10.5px;font-weight:500;letter-spacing:.05em;padding:4px 9px;border-radius:5px;background:rgba(29,158,117,.13);color:#0f6e56;margin-bottom:14px}
+  .task-tag.free{background:var(--signal);color:#1a1206}
+  .task h3{font-size:19px;font-weight:600;margin-bottom:10px;display:flex;gap:10px;align-items:center}
+  .task h3 .ti{color:var(--signal-dim);font-size:22px}
+  .task-btn{font-family:'JetBrains Mono';font-size:12px;line-height:1.45;color:var(--steel-700);background:var(--paper-2);border:1px dashed var(--steel-600);border-radius:8px;padding:8px 10px;margin-bottom:12px}
+  .task-btn b{font-weight:500;color:var(--muted)}
+  .task p{font-size:14.5px;color:var(--muted);margin-bottom:16px;flex:1}
+  .task-cta{font-family:'Space Grotesk';font-weight:500;font-size:14.5px;color:var(--signal-dim);display:flex;align-items:center;gap:6px}
 
   /* ---------- SIGNATURE: terminal local conectada al núcleo ---------- */
   .stage{background:var(--steel-900);border-radius:16px;padding:24px;position:relative;box-shadow:0 30px 60px -20px rgba(15,25,34,.4)}
@@ -200,7 +217,7 @@
   "@type": "Organization",
   "name": "Tuialista",
   "url": "https://tuialista.com",
-  "description": "Agentes de inteligencia artificial que corren localmente en tu equipo, con tus datos y tus sistemas. Tus datos nunca salen. Licencia mensual, sin complicaciones.",
+  "description": "Haz el papeleo de tu negocio en tu propia computadora: quién te debe, qué tienes que pagar, si tus facturas cuadran y qué dice un contrato. Tus archivos no salen de tu computadora; la IA en la nube, solo si tú la prendes.",
   "sameAs": [],
   "contactPoint": {
     "@type": "ContactPoint",
@@ -216,16 +233,16 @@
   }
 }
 </script>
-<meta property="og:title" content="TuIAlista — Agentes de IA que trabajan dentro de tu negocio">
-<meta property="og:description" content="Agentes de inteligencia artificial que corren localmente en tu equipo, con tus datos y tus sistemas. Tus datos nunca salen. Licencia mensual, sin complicaciones.">
+<meta property="og:title" content="TuIAlista — Tu negocio en orden, sin aprender IA">
+<meta property="og:description" content="Haz el papeleo de tu negocio en tu propia computadora: quién te debe, qué tienes que pagar, si tus facturas cuadran y qué dice un contrato. Tus archivos no salen de tu computadora; la IA en la nube, solo si tú la prendes.">
 <meta property="og:url" content="https://tuialista.com/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://tuialista.com/assets/img/icon-512.png">
 <meta property="og:site_name" content="Tuialista">
 <meta property="og:locale" content="es_MX">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="TuIAlista — Agentes de IA que trabajan dentro de tu negocio">
-<meta name="twitter:description" content="Agentes de inteligencia artificial que corren localmente en tu equipo, con tus datos y tus sistemas. Tus datos nunca salen. Licencia mensual, sin complicaciones.">
+<meta name="twitter:title" content="TuIAlista — Tu negocio en orden, sin aprender IA">
+<meta name="twitter:description" content="Haz el papeleo de tu negocio en tu propia computadora: quién te debe, qué tienes que pagar, si tus facturas cuadran y qué dice un contrato. Tus archivos no salen de tu computadora; la IA en la nube, solo si tú la prendes.">
 <script defer data-domain="tuialista.com" src="https://plausible.io/js/script.js"></script>
 </head>
 <body>
@@ -260,15 +277,16 @@
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <div class="eyebrow"><span class="dot"></span><span data-i18n="hero.eyebrow">IA LOCAL · TUS DATOS NUNCA SALEN</span></div>
-      <h1 class="hero-title" data-i18n-html="hero.title">Agentes de IA que trabajan <em>dentro</em> de tu negocio.</h1>
-      <p class="hero-lead" data-i18n="hero.lead">No es otro chatbot en la nube. Son agentes que corren en tu propio equipo, operan tus sistemas y archivos, y mantienen tus datos donde deben estar: contigo.</p>
+      <div class="eyebrow"><span class="dot"></span><span data-i18n="hero.eyebrow">EN TU PROPIA COMPUTADORA · SIN FÓRMULAS NI COMANDOS</span></div>
+      <h1 class="hero-title" data-i18n-html="hero.title">Tu negocio, en orden, <em>sin aprender IA</em>.</h1>
+      <p class="hero-lead" data-i18n="hero.lead">Pulsas un botón y TuIAlista hace el papeleo con tus propios archivos: quién te debe, qué tienes que pagar, si tus facturas cuadran, qué dice un contrato. Te entrega la respuesta y, si hay tabla, el Excel listo.</p>
+      <p class="hero-privacy"><i class="ti ti-lock"></i> <span data-i18n="hero.privacy">Tus archivos no salen de tu computadora. La IA en la nube, solo si tú la prendes.</span></p>
       <div class="hero-cta">
-        <a class="btn btn-signal" href="#agentes"><span data-i18n="hero.cta_main">Ver los agentes</span> <i class="ti ti-arrow-right"></i></a>
+        <a class="btn btn-signal" href="#tareas"><span data-i18n="hero.cta_main">Ver qué puede hacer por ti</span> <i class="ti ti-arrow-right"></i></a>
         <a class="btn btn-ghost" href="#como" data-i18n="hero.cta_alt">Cómo funciona</a>
       </div>
       <div class="hero-trust">
-        <span><i class="ti ti-lock"></i> <span data-i18n="hero.trust_data">Datos 100% locales</span></span>
+        <span><i class="ti ti-lock"></i> <span data-i18n="hero.trust_data">Solo local de arranque</span></span>
         <span><i class="ti ti-world"></i> <span data-i18n="hero.trust_world">Funciona en cualquier país</span></span>
         <span><i class="ti ti-credit-card"></i> <span data-i18n="hero.trust_pay">Licencia mensual</span></span>
       </div>
@@ -279,16 +297,72 @@
         <span class="stage-label" data-i18n="hero.stage_label">agente-local · tu-equipo</span>
       </div>
       <div class="term">
-        <span class="l"><span class="c" data-i18n="hero.term_c1"># el agente trabaja en TU máquina</span></span>
-        <span class="l"><span class="p">tuialista</span> <span class="w">activar</span> <span class="u">--agente=documentos</span></span>
+        <span class="l"><span class="c" data-i18n="hero.term_c1"># ejemplo ilustrativo · Agente de Facturas</span></span>
         <span class="l"><span class="o" data-i18n="hero.term_ok1">✓ licencia válida · firma verificada</span></span>
-        <span class="l"><span class="o" data-i18n="hero.term_ok2">✓ 1,240 documentos indexados (local)</span></span>
-        <span class="l"><span class="w" data-i18n="hero.term_q">&gt; ¿cuánto vendimos en marzo?</span></span>
-        <span class="l"><span class="o" data-i18n="hero.term_a1">Según ventas_q1.xlsx: $427,000 en marzo,</span></span>
-        <span class="l"><span class="o" data-i18n="hero.term_a2">14% arriba de febrero.</span></span>
-        <span class="l"><span class="c" data-i18n="hero.term_c2"># nada de esto salió de tu equipo</span></span>
+        <span class="l"><span class="p">▸</span> <span class="u" data-i18n="hero.term_q">[ Revisa mis facturas del mes ]</span></span>
+        <span class="l"><span class="w" data-i18n="hero.term_a1">📋 REVISIÓN DE FACTURAS — noviembre 2026</span></span>
+        <span class="l"><span class="o" data-i18n="hero.term_a2">• Totales: todos cuadran.</span></span>
+        <span class="l"><span class="o" data-i18n="hero.term_a3">• 2 posible(s) duplicada(s).</span></span>
+        <span class="l"><span class="o" data-i18n="hero.term_a4">48 facturas revisadas · 3 punto(s)</span></span>
+        <span class="l"><span class="o" data-i18n="hero.term_a5">requieren tu atención.</span></span>
+        <span class="l"><span class="o" data-i18n="hero.term_ok2">✓ Guardé el archivo aquí: Resultado.xlsx</span></span>
+        <span class="l"><span class="c" data-i18n="hero.term_c2"># solo local: tus archivos no salieron</span></span>
       </div>
-      <div class="badge-local"><i class="ti ti-shield-lock" style="font-size:14px"></i> <span data-i18n="hero.badge_local">Procesado localmente</span></div>
+      <div class="badge-local"><i class="ti ti-shield-lock" style="font-size:14px"></i> <span data-i18n="hero.badge_local">Hecho en tu equipo</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="tareas" style="background:var(--paper-2)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-eyebrow" data-i18n="tasks.eyebrow">POR TAREA</div>
+      <h2 class="sec-title" data-i18n="tasks.title">¿Qué quieres resolver hoy?</h2>
+      <p class="sec-sub" data-i18n="tasks.sub">Cada tarea es un botón dentro de su agente: lo pulsas y te entrega el resultado. No tienes que escribir instrucciones ni saber nada de IA.</p>
+    </div>
+    <div class="task-grid">
+      <a class="task" href="/herramientas/quien-te-debe/">
+        <span class="task-tag free" data-i18n="tasks.free">GRATIS · EN TU NAVEGADOR</span>
+        <h3><i class="ti ti-cash"></i> <span data-i18n="tasks.1.t">Descubre quién te debe</span></h3>
+        <div class="task-btn"><b data-i18n="tasks.1.where">En el agente de Excel:</b> <span data-i18n="tasks.1.btn">«Cuentas por cobrar: quién me debe y desde cuándo»</span></div>
+        <p data-i18n="tasks.1.d">Sube los XML de tus facturas CFDI y ve cuánto te debe cada cliente y desde cuándo. Se leen en tu navegador; no se suben a ningún servidor.</p>
+        <span class="task-cta"><span data-i18n="tasks.1.cta">Probar gratis</span> <i class="ti ti-arrow-right"></i></span>
+      </a>
+      <a class="task" href="/guia/facturas/" data-guide="facturas">
+        <span class="task-tag" data-i18n="tasks.local">EN TU COMPUTADORA</span>
+        <h3><i class="ti ti-file-invoice"></i> <span data-i18n="tasks.2.t">Revisa tus facturas del mes</span></h3>
+        <div class="task-btn"><b data-i18n="tasks.btn">Botón:</b> <span data-i18n="tasks.2.btn">«Revisa mis facturas del mes: auditoría completa con duplicados y descuadres»</span></div>
+        <p data-i18n="tasks.2.d">Te dice si los totales cuadran, cuáles están duplicadas, cuánto tienes por pagar y qué facturas PPD siguen sin complemento de pago. Te deja un Excel con hoja de AUDITORÍA.</p>
+        <span class="task-cta"><span data-i18n="tasks.cta">Ver cómo se hace</span> <i class="ti ti-arrow-right"></i></span>
+      </a>
+      <a class="task" href="/guia/contratos/" data-guide="contratos">
+        <span class="task-tag" data-i18n="tasks.local">EN TU COMPUTADORA</span>
+        <h3><i class="ti ti-file-certificate"></i> <span data-i18n="tasks.3.t">Pregúntale a tus contratos</span></h3>
+        <div class="task-btn"><b data-i18n="tasks.btn">Botón:</b> <span data-i18n="tasks.3.btn">«Partes, fechas y montos de cada contrato»</span></div>
+        <p data-i18n="tasks.3.d">Qué contratos tienes, cuándo vencen, cuáles se renuevan solos y qué cláusulas son de riesgo. Para preguntas libres sobre el texto, prendes la IA en la nube y cada respuesta te dice qué viajó.</p>
+        <span class="task-cta"><span data-i18n="tasks.cta">Ver cómo se hace</span> <i class="ti ti-arrow-right"></i></span>
+      </a>
+      <a class="task" href="/guia/excel/" data-guide="excel">
+        <span class="task-tag" data-i18n="tasks.local">EN TU COMPUTADORA</span>
+        <h3><i class="ti ti-table"></i> <span data-i18n="tasks.4.t">Cuadra tu Excel sin fórmulas</span></h3>
+        <div class="task-btn"><b data-i18n="tasks.btn">Botón:</b> <span data-i18n="tasks.4.btn">«Conciliar dos listas: qué falta en una y está en la otra»</span></div>
+        <p data-i18n="tasks.4.d">Cruza dos archivos, quita duplicados y saca totales por cliente o por mes sin escribir una sola fórmula. Las recetas corren en tu computadora, sin IA.</p>
+        <span class="task-cta"><span data-i18n="tasks.cta">Ver cómo se hace</span> <i class="ti ti-arrow-right"></i></span>
+      </a>
+      <a class="task" href="/guia/inventario/" data-guide="inventario">
+        <span class="task-tag" data-i18n="tasks.local">EN TU COMPUTADORA</span>
+        <h3><i class="ti ti-box-seam"></i> <span data-i18n="tasks.5.t">Inventario: qué resurtir</span></h3>
+        <div class="task-btn"><b data-i18n="tasks.btn">Botón:</b> <span data-i18n="tasks.5.btn">«Qué me falta comprar / qué está por acabarse (stock bajo y cuánto pedir)»</span></div>
+        <p data-i18n="tasks.5.d">Qué está por acabarse y cuánto pedir, qué no se mueve y cuánto vale tu mercancía, calculado en tu computadora.</p>
+        <span class="task-cta"><span data-i18n="tasks.cta">Ver cómo se hace</span> <i class="ti ti-arrow-right"></i></span>
+      </a>
+      <a class="task" href="/guia/as400/" data-guide="as400">
+        <span class="task-tag" data-i18n="tasks.network">EN TU RED</span>
+        <h3><i class="ti ti-server-2"></i> <span data-i18n="tasks.6.t">Consulta tu AS/400 sin ser experto</span></h3>
+        <div class="task-btn"><b data-i18n="tasks.btn">Botón:</b> <span data-i18n="tasks.6.btn">«Listar qué tablas y campos tiene una biblioteca»</span></div>
+        <p data-i18n="tasks.6.d">Lista tablas y campos de tu IBM i y te dice qué lee, escribe y llama un programa RPG o COBOL, sin mandar nada a la nube. Para preguntar por tus datos con tus palabras, prendes la nube: viajan tu pregunta y los nombres de tablas y campos; la consulta corre en tu IBM i, solo lectura.</p>
+        <span class="task-cta"><span data-i18n="tasks.cta">Ver cómo se hace</span> <i class="ti ti-arrow-right"></i></span>
+      </a>
     </div>
   </div>
 </section>
@@ -303,18 +377,18 @@
   <div class="wrap">
     <div class="sec-head">
       <div class="sec-eyebrow" data-i18n="how.eyebrow">CÓMO FUNCIONA</div>
-      <h2 class="sec-title" data-i18n="how.title">Tu equipo hace el trabajo. Nosotros solo validamos la licencia.</h2>
-      <p class="sec-sub" data-i18n="how.sub">El agente vive en tu máquina y opera con tus datos. Lo único que viaja por internet es una verificación firmada de que tu licencia está activa. Nada más.</p>
+      <h2 class="sec-title" data-i18n="how.title">Tu computadora hace el trabajo. La nube, solo si tú la prendes.</h2>
+      <p class="sec-sub" data-i18n="how.sub">El agente vive en tu computadora y trabaja con tus archivos. De arranque está en modo solo local: lo único que sale por internet es la verificación de tu licencia (tu clave y una huella del equipo) y la consulta de si hay una versión nueva. Ninguna de las dos lleva nada de tus archivos.</p>
     </div>
     <div class="flow">
       <div class="flow-side local">
         <span class="flow-tag l" data-i18n="flow.local_tag">EN TU EQUIPO</span>
         <h3 data-i18n="flow.local_h3">El agente y tus datos</h3>
-        <p data-i18n="flow.local_p">Todo el procesamiento ocurre aquí, en tu computadora o tu red.</p>
+        <p data-i18n="flow.local_p">Las recetas y la lectura de tus archivos ocurren aquí, en tu computadora o tu red.</p>
         <ul>
           <li><i class="ti ti-files"></i> <span data-i18n="flow.local_li1">Lee tus archivos y sistemas localmente</span></li>
-          <li><i class="ti ti-cpu"></i> <span data-i18n="flow.local_li2">Procesa con IA sin subir nada</span></li>
-          <li><i class="ti ti-shield-lock"></i> <span data-i18n="flow.local_li3">Tus datos nunca cruzan a la nube</span></li>
+          <li><i class="ti ti-cpu"></i> <span data-i18n="flow.local_li2">Los botones del catálogo funcionan en modo solo local</span></li>
+          <li><i class="ti ti-shield-lock"></i> <span data-i18n="flow.local_li3">Tus archivos no salen de tu computadora</span></li>
         </ul>
       </div>
       <div class="flow-mid">
@@ -322,12 +396,12 @@
       </div>
       <div class="flow-side core">
         <span class="flow-tag c" data-i18n="flow.core_tag">NÚCLEO TUIALISTA</span>
-        <h3 data-i18n="flow.core_h3">Solo la licencia</h3>
-        <p data-i18n="flow.core_p">Verificamos que tu suscripción esté al día. Nada de tus datos pasa por aquí.</p>
+        <h3 data-i18n="flow.core_h3">La licencia (y la IA, si la prendes)</h3>
+        <p data-i18n="flow.core_p">Verificamos que tu suscripción esté al día. Si escribes «usar la nube», por aquí pasan, cifrados, tu pregunta y los fragmentos de tus archivos que hacen falta; no se guardan ni se usan para entrenar, y cada respuesta te dice cuántos caracteres viajaron.</p>
         <ul>
           <li><i class="ti ti-key"></i> <span data-i18n="flow.core_li1">Valida tu licencia con firma criptográfica</span></li>
           <li><i class="ti ti-credit-card"></i> <span data-i18n="flow.core_li2">Gestiona tu pago mensual</span></li>
-          <li><i class="ti ti-eye-off"></i> <span data-i18n="flow.core_li3">No vemos tus archivos jamás</span></li>
+          <li><i class="ti ti-eye-off"></i> <span data-i18n="flow.core_li3">Con la nube apagada, nada de tus archivos llega aquí</span></li>
         </ul>
       </div>
     </div>
@@ -436,7 +510,7 @@
       <div class="agent">
         <div class="agent-ico"><i class="ti ti-inbox"></i></div>
         <h3 data-i18n="agent.correo.name">Correo</h3>
-        <p data-i18n="agent.correo.desc">Organiza, prioriza y redacta respuestas a tu correo procesándolo localmente. Tus emails nunca salen de tu equipo.</p>
+        <p data-i18n="agent.correo.desc">Organiza, prioriza y redacta respuestas a tu correo, en tu equipo. Tus correos no salen de tu equipo sin tu permiso.</p>
         <div class="price">$39 USD<span data-i18n="price.month"> / mes</span></div>
       </div>
     </div>
@@ -449,11 +523,11 @@
       <div class="commit-seal"><i class="ti ti-shield-lock"></i></div>
       <div class="commit-body">
         <div class="commit-eyebrow" data-i18n="commit.eyebrow">COMPROMISO POR ESCRITO</div>
-        <h2 class="commit-title" data-i18n="commit.title">Tus datos nunca salen de tu equipo.</h2>
-        <p class="commit-text" data-i18n="commit.text">Nuestros agentes procesan todo localmente, en tu propio equipo. Nunca recibimos ni almacenamos el contenido de tus archivos, contratos, facturas o correos. La plataforma solo valida tu licencia. La IA en la nube viene apagada: solo se usa si tú escribes «usar la nube», y el agente te dice en cada respuesta qué viajó. La apagas con «solo local».</p>
+        <h2 class="commit-title" data-i18n="commit.title">Tus archivos no salen de tu computadora.</h2>
+        <p class="commit-text" data-i18n="commit.text">De arranque, los agentes trabajan en modo solo local: leen y procesan tus archivos en tu computadora, y lo único que sale es la verificación de tu licencia y la consulta de versión nueva, sin nada de tus archivos. La IA en la nube viene apagada: solo se usa si tú escribes «usar la nube». Entonces viajan, cifrados, tu pregunta y los fragmentos que hacen falta; no se guardan ni se usan para entrenar, y cada respuesta te dice cuántos caracteres viajaron. La apagas con «solo local».</p>
         <div class="commit-actions">
           <a class="btn btn-signal" id="commit-link" href="legal/compromiso-local/compromiso_es.md" target="_blank" rel="noopener"><span data-i18n="commit.cta">Leer nuestro compromiso</span> <i class="ti ti-arrow-right"></i></a>
-          <span class="commit-note"><i class="ti ti-circle-check"></i><span data-i18n="commit.note">Arquitectura verificable · 100% local</span></span>
+          <span class="commit-note"><i class="ti ti-circle-check"></i><span data-i18n="commit.note">Solo local de arranque · aviso en cada respuesta que usa la nube</span></span>
         </div>
       </div>
     </div>
@@ -479,8 +553,8 @@
 
 <section class="final">
   <div class="wrap">
-    <h2 data-i18n="final.title">Pon la IA a trabajar sin entregar tus datos.</h2>
-    <p data-i18n="final.text">Elige tu primer agente y pruébalo gratis 7 días en tu propio equipo.</p>
+    <h2 data-i18n="final.title">Pon tu negocio en orden esta semana.</h2>
+    <p data-i18n="final.text">Elige la tarea que más tiempo te quita y prueba su agente gratis 7 días en tu propia computadora.</p>
     <a class="btn btn-signal" href="/catalogo/" style="font-size:16px;padding:14px 30px"><span data-i18n="final.cta">Ver los agentes</span> <i class="ti ti-arrow-right"></i></a>
   </div>
 </section>
@@ -519,6 +593,10 @@
       var l=(typeof localStorage!=="undefined"&&localStorage.getItem("tuialista_lang"))||"es";
       if(LANGS.indexOf(l)<0)l="es";
       a.setAttribute("href","legal/compromiso-local/compromiso_"+l+".md");
+      // Las tarjetas «Por tarea» llevan a la guía en el idioma elegido.
+      document.querySelectorAll("a[data-guide]").forEach(function(g){
+        g.setAttribute("href","/guia/"+g.getAttribute("data-guide")+"/"+(l==="es"?"":l+"/"));
+      });
     }
     document.addEventListener("DOMContentLoaded",function(){
       syncCommitLink();

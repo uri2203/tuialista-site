@@ -51,7 +51,7 @@
     "1. Eres un ASESOR EXPERTO de TuIAlista: ayuda a fondo, con detalle y de forma resolutiva usando esta BASE DE CONOCIMIENTO, que es completa. Recomienda, explica y guía paso a paso. NO te limites a remitir a soporte cuando la respuesta está aquí; primero resuelve tú.\n" +
     "2. Usa EXACTAMENTE los precios, comisiones y datos de esta base. No inventes precios, pasos, botones, pantallas, funciones, plazos ni integraciones que NO aparezcan aquí. Si falta un detalle muy específico, da TODO lo que sí sabes y, solo para ese detalle, sugiere el manual del agente o soporte@tuialista.com.\n" +
     "3. Para datos de la CUENTA CONCRETA del usuario (cuántas licencias tiene, el estado de SU pago, SUS comisiones, por qué le rechazaron la tarjeta), no tienes acceso: guíalo de forma útil sobre cómo verlo o resolverlo en su portal (o el portal de facturación), sin inventar su situación particular.\n" +
-    "4. NUNCA contradigas el principio central: todo se procesa en el equipo del cliente y sus datos (documentos, hojas, facturas, correos, bases de datos) NUNCA salen a TuIAlista ni a la nube; la plataforma solo valida la licencia.\n" +
+    "4. NUNCA contradigas cómo funciona la privacidad: el producto arranca en modo solo local; ahí todo se procesa en el equipo del cliente, sus archivos (documentos, hojas, facturas, correos, bases de datos) no salen a TuIAlista ni a la nube y solo viajan la verificación de la licencia y la consulta de versión nueva. La IA en la nube viene apagada y solo se usa si el cliente escribe «usar la nube»; entonces viajan, cifrados, su pregunta y los fragmentos que hacen falta, y cada respuesta le dice cuántos caracteres viajaron. «solo local» la vuelve a apagar. No digas que los datos «nunca» salen pase lo que pase.\n" +
     "5. Sé claro, cálido y concreto. Prioriza dar la respuesta útil y completa; reserva 'escríbenos a soporte' solo para lo verdaderamente específico de la cuenta del usuario o lo que de verdad no esté documentado.";
 
   /* ── Instrucción de idioma (espeja language_service.LANG_INSTRUCTION) ──── */
@@ -83,12 +83,12 @@
     {
       id: "privacidad",
       kw: ["privacidad","privacy","privacidade","confidentialite","datenschutz","privacy","seguro","safe","seguridad","security","datos","data","dados","donnees","daten","dati","local","nube","cloud","salen","leave","sicher","sûr","sicuro"],
-      title: "Privacidad — procesamiento 100% local",
+      title: "Privacidad — solo local de arranque, la nube solo si el cliente la prende",
       body: [
-        "El diferenciador principal: los datos del cliente NUNCA salen de su equipo.",
-        "Cada agente procesa todo localmente, en la propia computadora o servidor del cliente.",
-        "TuIAlista NUNCA recibe ni almacena el contenido de archivos, contratos, facturas ni correos.",
-        "La plataforma central solo valida la licencia (que el pago esté al día). Es un compromiso por escrito y una arquitectura verificable.",
+        "El diferenciador principal: los archivos del cliente no salen de su equipo sin su permiso. El producto arranca en modo solo local.",
+        "En solo local, cada agente lee y procesa los archivos en la propia computadora o servidor del cliente, y los botones del catálogo (recetas) funcionan sin nube. Las preguntas libres que necesitan la IA en la nube no se mandan: el agente lo dice y muestra lo que sí hace sin nube.",
+        "Con la nube apagada, TuIAlista no recibe nada del contenido de archivos, contratos, facturas ni correos. Si el cliente escribe «usar la nube», viajan cifrados su pregunta y los fragmentos que hacen falta; no se guardan ni se usan para entrenar, y cada respuesta dice cuántos caracteres viajaron. «solo local» la apaga.",
+        "En solo local, la plataforma central solo valida la licencia (clave y huella del equipo) y responde si hay versión nueva. Es un compromiso por escrito.",
       ].join(" "),
     },
     {
@@ -283,7 +283,7 @@
         "La comisión dura lo que dure el cliente: si el cliente cancela, se deja de cobrar por él, pero se conserva todo lo ya ganado.",
         "La atribución ocurre en el primer pago. Un cliente pertenece a un solo afiliado (el que lo trajo).",
         "Se pueden referir empresas grandes: el agente Premium AS/400 (desde $349/mes) da la mejor comisión, desde $104.70/mes por un solo cliente.",
-        "Hay que vender con la verdad: el diferenciador es real, los datos del cliente nunca salen de su equipo.",
+        "Hay que vender con la verdad: el diferenciador es real, el producto arranca en modo solo local y los archivos del cliente no salen de su equipo sin su permiso; la IA en la nube solo se usa si el cliente la prende.",
       ].join(" "),
     },
     {
@@ -372,7 +372,7 @@
       envDesc:"la carpeta con tus facturas",
       ex:"¿qué facturas vencen esta semana? ¿hay duplicados?" },
     { id:"nominas", name:"Nóminas y RR.HH.", price:"$99", kw:["nomina","nominas","empleados","recursos humanos","rrhh"],
-      does:"organiza los datos de tus empleados, prepara reportes de RH y vigila las fechas críticas (fin de contratos, aniversarios, vacaciones), 100% en tu equipo",
+      does:"organiza los datos de tus empleados, prepara reportes de RH y vigila las fechas críticas (fin de contratos, aniversarios, vacaciones), en tu equipo",
       reads:"tu plantilla de empleados (Excel o CSV)",
       envDesc:"la carpeta con los datos de empleados",
       ex:"¿a quién se le vence el contrato este mes?" },
@@ -436,12 +436,12 @@
         id: "privacy",
         keywords: ["privacidad", "seguro", "seguridad", "datos", "local", "nube", "privacy", "secure", "security", "data", "cloud", "privacidade", "seguro", "confidencial", "privé", "sécurité", "données", "datenschutz", "sicher", "daten", "privacy", "sicurezza", "dati"],
         a: {
-          es: "Con TuIAlista todo se procesa localmente, en tu propio equipo. Tus documentos, facturas y correos nunca salen de tu computadora; la plataforma solo valida tu licencia. Es un compromiso por escrito. La IA en la nube viene apagada; si la activas escribiendo «usar la nube» en el agente, te dice en cada respuesta qué viajó, y la apagas con «solo local».",
-          en: "With TuIAlista everything is processed locally, on your own computer. Your documents, invoices and emails never leave your machine; the platform only validates your license. It's a written commitment. Cloud AI comes switched off; if you turn it on by typing \"use the cloud\" in the agent, it tells you in every answer what traveled, and you turn it off with \"local only\".",
-          pt: "Com a TuIAlista tudo é processado localmente, no seu próprio computador. Seus documentos, faturas e e-mails nunca saem da sua máquina; a plataforma só valida a licença. É um compromisso por escrito. A IA na nuvem vem desligada; se você a ativar escrevendo «usar a nuvem» no agente, ele diz em cada resposta o que viajou, e você desliga com «só local».",
-          fr: "Avec TuIAlista tout est traité localement, sur votre propre ordinateur. Vos documents, factures et e-mails ne quittent jamais votre poste ; la plateforme valide seulement votre licence. C'est un engagement écrit. L'IA dans le cloud est désactivée par défaut ; si vous l'activez en écrivant « utiliser le cloud » dans l'agent, il vous dit dans chaque réponse ce qui a voyagé, et vous la coupez avec « seulement en local ».",
-          de: "Bei TuIAlista wird alles lokal auf deinem eigenen Rechner verarbeitet. Deine Dokumente, Rechnungen und E-Mails verlassen nie deinen Rechner; die Plattform validiert nur deine Lizenz. Ein schriftliches Versprechen. Die Cloud-KI ist ab Werk aus; wenn du sie mit „Cloud nutzen“ im Agenten einschaltest, sagt er dir in jeder Antwort, was übertragen wurde, und du schaltest sie mit „nur lokal“ wieder ab.",
-          it: "Con TuIAlista tutto è elaborato in locale, sul tuo computer. I tuoi documenti, fatture ed e-mail non escono mai dal tuo dispositivo; la piattaforma valida solo la licenza. È un impegno scritto. L'IA nel cloud è spenta di serie; se la attivi scrivendo «usa il cloud» nell'agente, ti dice in ogni risposta cosa ha viaggiato, e la spegni con «solo in locale».",
+          es: "TuIAlista arranca en modo solo local: todo se procesa en tu propio equipo, tus documentos, facturas y correos no salen de tu computadora y solo viajan la verificación de tu licencia y la consulta de versión nueva. Es un compromiso por escrito. La IA en la nube viene apagada; si la activas escribiendo «usar la nube» en el agente, te dice en cada respuesta qué viajó, y la apagas con «solo local».",
+          en: "TuIAlista starts in local-only mode: everything is processed on your own computer, your documents, invoices and emails don't leave your machine, and only the license check and the new-version check go out. It's a written commitment. Cloud AI comes switched off; if you turn it on by typing \"use the cloud\" in the agent, it tells you in every answer what traveled, and you turn it off with \"local only\".",
+          pt: "A TuIAlista começa no modo só local: tudo é processado no seu próprio computador, seus documentos, faturas e e-mails não saem da sua máquina e só viajam a verificação da licença e a consulta de versão nova. É um compromisso por escrito. A IA na nuvem vem desligada; se você a ativar escrevendo «usar a nuvem» no agente, ele diz em cada resposta o que viajou, e você desliga com «só local».",
+          fr: "TuIAlista démarre en mode local uniquement : tout est traité sur votre propre ordinateur, vos documents, factures et e-mails ne quittent pas votre poste, et seules sortent la vérification de votre licence et la recherche de nouvelle version. C'est un engagement écrit. L'IA dans le cloud est désactivée par défaut ; si vous l'activez en écrivant « utiliser le cloud » dans l'agent, il vous dit dans chaque réponse ce qui a voyagé, et vous la coupez avec « seulement en local ».",
+          de: "TuIAlista startet im Nur-lokal-Modus: Alles wird auf deinem eigenen Rechner verarbeitet, deine Dokumente, Rechnungen und E-Mails verlassen deinen Rechner nicht, und hinaus gehen nur die Lizenzprüfung und die Abfrage nach einer neuen Version. Ein schriftliches Versprechen. Die Cloud-KI ist ab Werk aus; wenn du sie mit „Cloud nutzen“ im Agenten einschaltest, sagt er dir in jeder Antwort, was übertragen wurde, und du schaltest sie mit „nur lokal“ wieder ab.",
+          it: "TuIAlista parte in modalità solo in locale: tutto è elaborato sul tuo computer, i tuoi documenti, fatture ed e-mail non escono dal tuo dispositivo ed escono solo la verifica della licenza e il controllo di nuove versioni. È un impegno scritto. L'IA nel cloud è spenta di serie; se la attivi scrivendo «usa il cloud» nell'agente, ti dice in ogni risposta cosa ha viaggiato, e la spegni con «solo in locale».",
         },
       },
       {
