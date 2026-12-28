@@ -73,7 +73,7 @@ These are the questions the customer will ask you. You can copy the answers as-i
 Specialized AI agents that help you with concrete tasks —reading contracts, analyzing Excel, reviewing invoices, querying your database— by talking to them in plain language.
 
 **Is it safe? Does my data go to the internet?**
-No. Everything is processed **locally, on your own computer**. Your documents, invoices, and emails **never leave** your machine. The central platform only validates that your license is current; we **never see or store** your information. It's a written commitment.
+By default, no. TuIAlista starts in **local-only mode**: everything is processed on your own computer, your documents, invoices, and emails **don't leave** your machine, and the central platform only validates that your license is current. Cloud AI is used only if you type "use the cloud"; then your question and the pieces it needs travel encrypted, they are not stored or used for training, and every answer tells you how many characters traveled. It's a written commitment.
 
 **Why don't I just use ChatGPT?**
 For ChatGPT to help with *your* contracts or invoices, you have to **upload them to someone else's server** and lose confidentiality. TuIAlista works with your real data **without taking it off your computer**, and each agent is specialized for a concrete job.

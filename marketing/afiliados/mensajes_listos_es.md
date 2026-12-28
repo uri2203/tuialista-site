@@ -13,7 +13,7 @@
 
 **A) General**
 ```
-Hola [nombre] 👋 Te comparto algo que me pareció útil para ti: TuIAlista, agentes de IA que trabajan con tus documentos, Excel y facturas... pero SIN subir nada a internet. Todo corre en tu propia compu, tus datos nunca salen. Desde $9 al mes y con 7 días gratis para probar. Aquí: TU_ENLACE
+Hola [nombre] 👋 Te comparto algo que me pareció útil para ti: TuIAlista, agentes de IA que trabajan con tus documentos, Excel y facturas... sin subir tus archivos a internet: todo corre en tu propia compu y la IA en la nube solo se usa si tú la prendes. Desde $9 al mes y con 7 días gratis para probar. Aquí: TU_ENLACE
 ```
 
 **B) Para un contador/despacho**
@@ -39,7 +39,7 @@ Oye [nombre], IA que corre en TU compu sin sacar tus datos a internet. Te dejo e
 ```
 ¿Quieres usar IA en tu empresa pero te frena subir información confidencial a la nube?
 
-Conocí TuIAlista y me hizo sentido: son agentes de IA especializados que corren 100% LOCALES, en el propio equipo del cliente. Los contratos, facturas y correos NUNCA salen de la empresa. La plataforma solo valida la licencia.
+Conocí TuIAlista y me hizo sentido: son agentes de IA especializados que corren en el propio equipo del cliente y arrancan en modo solo local. Los contratos, facturas y correos no salen de la empresa sin su permiso.
 
 Hay 16 agentes, cada uno para un dolor concreto:
 • Contratos y renovaciones (alerta cláusulas y vencimientos)
@@ -59,7 +59,7 @@ Para los que tienen negocio 👇
 
 Imagínate poder preguntarle a tus archivos: "¿qué contratos se vencen este mes?", "¿pagué esta factura dos veces?", "dame el total de ventas por producto"... y que te responda al instante.
 
-Eso hace TuIAlista. Y lo mejor: TODO se queda en tu computadora, tus datos nunca salen a internet. Desde $9 al mes y con 7 días gratis para probarlo.
+Eso hace TuIAlista. Y lo mejor: tus archivos se quedan en tu computadora y la IA en la nube solo se usa si tú la prendes. Desde $9 al mes y con 7 días gratis para probarlo.
 
 Te dejo el enlace 👉 TU_ENLACE
 ```
@@ -77,7 +77,7 @@ Más info: TU_ENLACE
 ```
 Abogados y despachos: ¿cuántas horas se van revisando contratos cláusula por cláusula?
 
-El agente de Contratos de TuIAlista extrae los términos clave, te alerta las renovaciones y marca las cláusulas riesgosas. Y como corre en tu propio equipo, la información de tus clientes jamás sale de tu oficina.
+El agente de Contratos de TuIAlista extrae los términos clave, te alerta las renovaciones y marca las cláusulas riesgosas. Y como corre en tu propio equipo, la información de tus clientes no sale de tu oficina sin tu permiso.
 
 7 días de prueba: TU_ENLACE
 ```
@@ -96,7 +96,7 @@ Te escribo porque creo que esto encaja con [su empresa/su trabajo].
 
 Se llama TuIAlista: son agentes de inteligencia artificial especializados que te ayudan con tareas concretas —leer contratos, analizar Excel, revisar facturas, consultar tu base de datos— hablándoles en español normal.
 
-Lo que lo hace distinto de otras herramientas de IA es que todo se procesa DE FORMA LOCAL, en tu propio equipo. Tus documentos, facturas y correos nunca salen de tu empresa; la plataforma solo valida la licencia. Es un compromiso por escrito.
+Lo que lo hace distinto de otras herramientas de IA es que arranca en modo solo local, en tu propio equipo: tus documentos, facturas y correos no salen de tu empresa, y la IA en la nube solo se usa si tú la prendes. Es un compromiso por escrito.
 
 Cada agente cuesta desde $9 al mes, pagas solo por el que uses y tienes 7 días gratis para probarlo con tus propios archivos.
 

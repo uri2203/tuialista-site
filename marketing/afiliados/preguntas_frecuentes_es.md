@@ -73,7 +73,7 @@ Estas son las preguntas que te hará el cliente. Puedes copiar las respuestas ta
 Son agentes de inteligencia artificial especializados que te ayudan con tareas concretas —leer contratos, analizar Excel, revisar facturas, consultar tu base de datos— hablándoles en español normal.
 
 **¿Es seguro? ¿Mis datos se van a internet?**
-No. Todo se procesa **localmente, en tu propio equipo**. Tus documentos, facturas y correos **nunca salen** de tu computadora. La plataforma central solo valida que tu licencia esté al día; **nunca vemos ni guardamos** tu información. Es un compromiso por escrito.
+De arranque, no. TuIAlista empieza en **modo solo local**: todo se procesa en tu propio equipo, tus documentos, facturas y correos **no salen** de tu computadora y la plataforma central solo valida que tu licencia esté al día. La IA en la nube solo se usa si escribes «usar la nube»; entonces viajan cifrados tu pregunta y los fragmentos que hacen falta, no se guardan ni se usan para entrenar, y cada respuesta te dice cuántos caracteres viajaron. Es un compromiso por escrito.
 
 **¿Por qué no simplemente uso ChatGPT?**
 Para que ChatGPT te ayude con *tus* contratos o facturas, tienes que **subirlos a un servidor ajeno** y pierdes la confidencialidad. TuIAlista trabaja con tus datos reales **sin sacarlos de tu equipo**, y cada agente está especializado en un trabajo concreto.
