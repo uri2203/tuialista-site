@@ -384,7 +384,7 @@
     { id:"as400", name:"AS/400 · IBM i", price:"$349", kw:["as400","as/400","ibm i","rpg","cobol","db2","iseries"],
       does:"es el puente entre tu IBM i (AS/400) y el lenguaje natural: consulta DB2 for i en lenguaje normal (solo lectura) y explica código RPG/COBOL; todo ocurre dentro de tu red",
       reads:"tu IBM i / DB2 for i y fuentes RPG/COBOL",
-      extraSetup:"agente empresarial: además de activar tu clave en la ventana, hay que configurar la conexión ODBC a tu IBM i (DB2 for i); conviene apoyo de tu área de TI. El manual del agente detalla la conexión exacta y soporte@tuialista.com acompaña la puesta en marcha.",
+      extraSetup:"además de activar tu clave, conectas tu IBM i desde el propio agente: escribe «configurar conexión» (o pide cualquier dato y se abre sola la ventana), pon servidor, usuario y contraseña y pulsa «Probar y guardar». En la PC debe estar el driver ODBC gratuito de IBM (IBM i Access Client Solutions, 64 bits). Si algo falla, escribe «probar conexión» y el agente dice qué está mal (driver, red, contraseña o permisos).",
       ex:"consulta las ventas del último trimestre en DB2" },
   ];
 
