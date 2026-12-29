@@ -68,6 +68,7 @@
       errAgent: pick({ es: "Ese agente no está disponible.", en: "That agent is not available.", pt: "Esse agente não está disponível.", fr: "Cet agent n'est pas disponible.", de: "Dieser Agent ist nicht verfügbar.", it: "Questo agente non è disponibile." }),
       errProvider: pick({ es: "Los pagos aún no están habilitados. Inténtalo en un momento.", en: "Payments are not enabled yet. Try again shortly.", pt: "Os pagamentos ainda não estão habilitados. Tente em instantes.", fr: "Les paiements ne sont pas encore activés. Réessayez bientôt.", de: "Zahlungen sind noch nicht aktiviert. Versuche es gleich erneut.", it: "I pagamenti non sono ancora abilitati. Riprova tra poco." }),
       errNet: pick({ es: "Error de conexión. Inténtalo de nuevo.", en: "Connection error. Try again.", pt: "Erro de conexão. Tente novamente.", fr: "Erreur de connexion. Réessayez.", de: "Verbindungsfehler. Versuche es erneut.", it: "Errore di connessione. Riprova." }),
+      errRate: pick({ es: "Demasiados intentos seguidos. Espera unos minutos y vuelve a intentarlo.", en: "Too many attempts in a row. Wait a few minutes and try again.", pt: "Muitas tentativas seguidas. Aguarde alguns minutos e tente novamente.", fr: "Trop de tentatives d'affilée. Patientez quelques minutes puis réessayez.", de: "Zu viele Versuche hintereinander. Bitte warten Sie einige Minuten und versuchen Sie es erneut.", it: "Troppi tentativi di seguito. Attendi qualche minuto e riprova." }),
       errGeneric: pick({ es: "Algo salió mal. Inténtalo de nuevo.", en: "Something went wrong. Try again.", pt: "Algo deu errado. Tente novamente.", fr: "Une erreur s'est produite. Réessayez.", de: "Etwas ist schiefgelaufen. Versuche es erneut.", it: "Qualcosa è andato storto. Riprova." })
     };
   }
@@ -75,6 +76,8 @@
   function errFor(code, t) {
     return ({
       legal_not_accepted: t.errLegal,
+      rate_limited: t.errRate,
+      missing_fields: t.errEmail,
       agent_not_found: t.errAgent,
       unknown_provider: t.errProvider,
       payment_provider_not_configured: t.errProvider,
