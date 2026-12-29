@@ -44,6 +44,8 @@ Refieres a un despacho que contrata el agente de **Contratos y Renovaciones** a 
 
 ### Comisión mensual por agente (30% del precio real)
 
+> Los precios del sitio ya traen incluido el impuesto del país del cliente (IVA, VAT, sales tax). Tu 30% se calcula sobre lo cobrado sin ese impuesto, como dicen los [Términos del Programa de Afiliados](https://tuialista.com/legal/afiliados/) (cláusula 4.2). La tabla muestra el 30% del precio completo, que es lo que ganas donde no se cobra impuesto; donde sí, es un poco menos (por ejemplo, con 16% de IVA en México, sobre $129 ganas $33.36).
+
 | Agente | Precio/mes | Tu comisión/mes | En 12 meses |
 |---|---|---|---|
 | Documentos | $19 | **$5.70** | $68.40 |

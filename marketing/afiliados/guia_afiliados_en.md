@@ -44,6 +44,8 @@ You refer a firm that subscribes to the **Contracts & Renewals** agent at **$129
 
 ### Monthly commission per agent (30% of the real price)
 
+> Site prices already include the customer's local tax (VAT, GST, sales tax). Your 30% is calculated on what was charged without that tax, as the [Affiliate Program Terms](https://tuialista.com/legal/afiliados/) say (clause 4.2). The table shows 30% of the full price, which is what you earn where no tax is charged; where it is, it's a bit less (for example, with Mexico's 16% VAT, on $129 you earn $33.36).
+
 | Agent | Price/mo | Your commission/mo | Over 12 months |
 |---|---|---|---|
 | Documents | $19 | **$5.70** | $68.40 |
