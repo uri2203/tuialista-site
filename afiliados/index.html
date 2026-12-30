@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>TuIAlista — Panel del Afiliado</title>
+<script src="/lang.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -2245,9 +2246,13 @@ document.addEventListener("DOMContentLoaded", () => {
     if($("aff-export-data")){
       $("aff-lbl-export").textContent=L("Descargar mis datos","Download my data","Baixar meus dados","Télécharger mes données","Meine Daten herunterladen","Scarica i miei dati");
       $("aff-lbl-delete").textContent=L("Eliminar mi cuenta","Delete my account","Excluir minha conta","Supprimer mon compte","Mein Konto löschen","Elimina il mio account");
-      $("aff-delete-hint").textContent=EN
-        ? "Deleting your account erases your personal and payout data. Your commissions and code are kept anonymized as required by law."
-        : "Eliminar tu cuenta borra tus datos personales y de cobro. Tus comisiones y tu código se conservan anonimizados por obligación legal.";
+      $("aff-delete-hint").textContent=L(
+        "Eliminar tu cuenta borra tus datos personales y de cobro. Tus comisiones y tu código se conservan anonimizados por obligación legal.",
+        "Deleting your account erases your personal and payout data. Your commissions and code are kept anonymized as required by law.",
+        "Excluir sua conta apaga seus dados pessoais e de pagamento. Suas comissões e seu código são mantidos anonimizados por obrigação legal.",
+        "Supprimer votre compte efface vos données personnelles et de paiement. Vos commissions et votre code sont conservés de façon anonymisée, comme l'exige la loi.",
+        "Wenn Sie Ihr Konto löschen, werden Ihre persönlichen Daten und Auszahlungsdaten entfernt. Ihre Provisionen und Ihr Code bleiben aus gesetzlichen Gründen anonymisiert erhalten.",
+        "Eliminare il tuo account cancella i tuoi dati personali e di pagamento. Le tue commissioni e il tuo codice restano anonimizzati per obbligo di legge.");
       $("aff-export-data").addEventListener("click",doAffExport);
       $("aff-delete-account").addEventListener("click",doAffDelete);
     }

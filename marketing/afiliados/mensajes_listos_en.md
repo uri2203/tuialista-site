@@ -13,7 +13,7 @@
 
 **A) General**
 ```
-Hi [name] 👋 Sharing something I thought you'd find useful: TuIAlista, AI agents that work with your documents, Excel, and invoices... without uploading your files to the internet: it all runs on your own computer, and cloud AI is used only if you turn it on. From $9 a month and with a 7-day free trial. Here: YOUR_LINK
+Hi [name] 👋 Sharing something I thought you'd find useful: TuIAlista, AI agents that work with your documents, Excel, and invoices... without uploading your files to the internet: it all runs on your own computer, and cloud AI is used only if you turn it on. From $19 a month and with a 7-day free trial. Here: YOUR_LINK
 ```
 
 **B) For an accountant/firm**
@@ -23,7 +23,7 @@ Hi [name] 👋 Sharing something I thought you'd find useful: TuIAlista, AI agen
 
 **C) For someone who lives in Excel**
 ```
-How much time do you lose building reports in Excel? There's an agent that analyzes your spreadsheets by talking to it: "give me the total by branch," "compare March vs April"... and it answers. $9 a month, try it free: YOUR_LINK
+How much time do you lose building reports in Excel? There's an agent that analyzes your spreadsheets by talking to it: "give me the total by branch," "compare March vs April"... and it answers. $59 a month, try it free: YOUR_LINK
 ```
 
 **D) Direct and short**
@@ -46,7 +46,7 @@ There are 16 agents, each for a concrete pain point:
 • Invoices (detects duplicates)
 • Tax compliance
 • Databases in natural language
-...and more, from $9/mo with a 7-day trial.
+...and more, from $19/mo with a 7-day trial.
 
 If you're interested in AI without giving up confidentiality, take a look: YOUR_LINK
 
@@ -59,7 +59,7 @@ For those of you who run a business 👇
 
 Imagine being able to ask your files: "which contracts expire this month?", "did I pay this invoice twice?", "give me total sales by product"... and getting an instant answer.
 
-That's what TuIAlista does. And the best part: your files stay on your computer, and cloud AI is used only if you turn it on. From $9 a month and with a 7-day free trial.
+That's what TuIAlista does. And the best part: your files stay on your computer, and cloud AI is used only if you turn it on. From $19 a month and with a 7-day free trial.
 
 Here's the link 👉 YOUR_LINK
 ```
@@ -68,7 +68,7 @@ Here's the link 👉 YOUR_LINK
 ```
 AI that works with YOUR real data... without your data ever leaving your computer. 🔒
 
-That's TuIAlista. 16 specialized agents, from $9/mo, 7-day free trial.
+That's TuIAlista. 16 specialized agents, from $19/mo, 7-day free trial.
 
 More info: YOUR_LINK
 ```
@@ -98,7 +98,7 @@ It's called TuIAlista: specialized AI agents that help you with concrete tasks �
 
 What makes it different from other AI tools is that it starts in local-only mode, on your own computer: your documents, invoices, and emails don't leave your company, and cloud AI is used only if you turn it on. It's a written commitment.
 
-Each agent costs from $9 a month, you pay only for the one you use, and you get 7 free days to try it with your own files.
+Each agent costs from $19 a month, you pay only for the one you use, and you get 7 free days to try it with your own files.
 
 If you'd like, go in here and try it at no cost:
 YOUR_LINK
@@ -117,7 +117,7 @@ Hi [name],
 
 A company with invoice volume almost always pays one twice without noticing. TuIAlista's Invoices agent reads your invoices, extracts amounts and dates, detects duplicates, and organizes them for payment — and it does it ALL on your own computer, without uploading anything to the internet.
 
-It costs $49 a month, and avoiding a single duplicate payment already pays for it. You have 7 free days to prove it with your own invoices:
+It costs $99 a month, and avoiding a single duplicate payment already pays for it. You have 7 free days to prove it with your own invoices:
 
 YOUR_LINK
 

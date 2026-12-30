@@ -35,40 +35,42 @@ Ganas el **30% del precio del agente, cada mes que el cliente siga activo**. No 
 
 ### Ejemplo base
 
-Refieres a un despacho que contrata el agente de **Contratos y Renovaciones** a **$99 USD/mes**:
+Refieres a un despacho que contrata el agente de **Contratos y Renovaciones** a **$129 USD/mes**:
 
-- Ganas **$99 × 30% = $29.70 USD** el primer mes.
-- El mes 2 sigue activo → ganas **otros $23.70**.
-- El mes 12 sigue activo → **$23.70** otra vez.
-- **En un año, ese único cliente te deja $284.40 USD.**
+- Ganas **$129 × 30% = $38.70 USD** el primer mes.
+- El mes 2 sigue activo → ganas **otros $38.70**.
+- El mes 12 sigue activo → **$38.70** otra vez.
+- **En un año, ese único cliente te deja $464.40 USD.**
 
 ### Comisión mensual por agente (30% del precio real)
 
+> Los precios del sitio ya traen incluido el impuesto del país del cliente (IVA, VAT, sales tax). Tu 30% se calcula sobre lo cobrado sin ese impuesto, como dicen los [Términos del Programa de Afiliados](https://tuialista.com/legal/afiliados/) (cláusula 4.2). La tabla muestra el 30% del precio completo, que es lo que ganas donde no se cobra impuesto; donde sí, es un poco menos (por ejemplo, con 16% de IVA en México, sobre $129 ganas $33.36).
+
 | Agente | Precio/mes | Tu comisión/mes | En 12 meses |
 |---|---|---|---|
-| Documentos | $9 | **$2.70** | $32.40 |
-| Excel y datos | $9 | **$2.70** | $32.40 |
-| Base de datos | $15 | **$4.50** | $54.00 |
-| Reclamaciones y Garantías | $19 | **$5.70** | $68.40 |
-| Trámites de Gobierno | $19 | **$5.70** | $68.40 |
-| Contratos Personales | $19 | **$5.70** | $68.40 |
-| Actas y Reuniones | $19 | **$5.70** | $68.40 |
-| Correo | $15 | **$4.50** | $54.00 |
-| Cumplimiento Fiscal | $35 | **$10.50** | $126.00 |
-| Inventario | $29 | **$8.70** | $104.40 |
-| Conocimiento Interno | $39 | **$11.70** | $140.40 |
-| Documentación Técnica | $49 | **$14.70** | $176.40 |
-| Facturas y Cuentas por Pagar | $49 | **$14.70** | $176.40 |
-| Nóminas y RR.HH. | $59 | **$17.70** | $212.40 |
-| Contratos y Renovaciones | $99 | **$29.70** | $356.40 |
-| AS/400 · IBM i (Premium) | desde $299 | **desde $89.70** | desde $1,076.40 |
+| Documentos | $19 | **$5.70** | $68.40 |
+| Excel y datos | $59 | **$17.70** | $212.40 |
+| Base de datos | $59 | **$17.70** | $212.40 |
+| Reclamaciones y Garantías | $29 | **$8.70** | $104.40 |
+| Trámites de Gobierno | $29 | **$8.70** | $104.40 |
+| Contratos Personales | $29 | **$8.70** | $104.40 |
+| Actas y Reuniones | $39 | **$11.70** | $140.40 |
+| Correo | $39 | **$11.70** | $140.40 |
+| Cumplimiento Fiscal | $119 | **$35.70** | $428.40 |
+| Inventario | $79 | **$23.70** | $284.40 |
+| Conocimiento Interno | $79 | **$23.70** | $284.40 |
+| Documentación Técnica | $89 | **$26.70** | $320.40 |
+| Facturas y Cuentas por Pagar | $99 | **$29.70** | $356.40 |
+| Nóminas y RR.HH. | $99 | **$29.70** | $356.40 |
+| Contratos y Renovaciones | $129 | **$38.70** | $464.40 |
+| AS/400 · IBM i (Premium) | desde $349 | **desde $104.70** | desde $1,256.40 |
 
 ### Por qué el modelo recurrente lo cambia todo
 
 Lo bonito no es una venta. Es la **acumulación**. Cada cliente que refieres se suma a los anteriores:
 
-- Refieres **10 clientes** del agente de Facturas ($49) → **$147/mes** recurrentes.
-- Refieres **1 empresa** con el agente AS/400 ($299) → **$89.70/mes** de un solo cliente.
+- Refieres **10 clientes** del agente de Facturas ($99) → **$297/mes** recurrentes.
+- Refieres **1 empresa** con el agente AS/400 ($349) → **$104.70/mes** de un solo cliente.
 - Una **cartera mixta de 25 clientes** con comisión promedio de $10 → **$250/mes** que llegan hagas o no una venta nueva ese mes.
 
 > Tu ingreso del mes que viene ya está trabajando hoy. Cada cliente activo es una comisión que se repite sola.
@@ -130,7 +132,7 @@ Resumen de estados que verás en tu panel:
 - **Se atribuye al primer pago.** El cliente queda ligado a tu código cuando hace su primera suscripción entrando por tu enlace.
 - **Un cliente, un afiliado.** El cliente pertenece al afiliado que lo trajo.
 - **No hay límite de ganancias ni de referidos.** Puedes referir 1 o 1,000 clientes.
-- **Puedes referir empresas grandes.** El agente Premium AS/400 (desde $299/mes) está pensado justo para eso, y tu comisión escala con el precio.
+- **Puedes referir empresas grandes.** El agente Premium AS/400 (desde $349/mes) está pensado justo para eso, y tu comisión escala con el precio.
 - **Vende con la verdad.** Nuestro diferenciador es real: los archivos del cliente no salen de su equipo sin su permiso; la IA en la nube solo se usa si él la prende. No prometas cosas que el producto no hace; no hace falta.
 
 ---

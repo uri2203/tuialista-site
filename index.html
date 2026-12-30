@@ -16,6 +16,7 @@
     if (ref) { try { localStorage.setItem("tuialista_ref", ref); localStorage.setItem("tuialista_ref_ts", String(Date.now())); } catch (e) {} }
     if (agent) {
       var p = new URLSearchParams(); p.set("agent", agent); if (ref) p.set("ref", ref);
+      if (q.get("lang")) p.set("lang", q.get("lang"));
       location.replace("/catalogo/?" + p.toString());
     } else if (ref) {
       location.replace("/portal/?ref=" + encodeURIComponent(ref) + "#register");
@@ -27,6 +28,7 @@
 <link rel="canonical" href="https://tuialista.com/">
 <link rel="alternate" hreflang="x-default" href="https://tuialista.com/">
 <meta name="description" data-i18n-content="meta.desc" content="Haz el papeleo de tu negocio en tu propia computadora: quién te debe, qué tienes que pagar, si tus facturas cuadran y qué dice un contrato. Tus archivos no salen de tu computadora; la IA en la nube, solo si tú la prendes.">
+<script src="/lang.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -524,7 +526,7 @@
         <h2 class="commit-title" data-i18n="commit.title">Tus archivos no salen de tu computadora.</h2>
         <p class="commit-text" data-i18n="commit.text">De arranque, los agentes trabajan en modo solo local: leen y procesan tus archivos en tu computadora, y lo único que sale es la verificación de tu licencia y la consulta de versión nueva, sin nada de tus archivos. La IA en la nube viene apagada: solo se usa si tú escribes «usar la nube». Entonces viajan, cifrados, tu pregunta y los fragmentos que hacen falta; no se guardan ni se usan para entrenar, y cada respuesta te dice cuántos caracteres viajaron. La apagas con «solo local».</p>
         <div class="commit-actions">
-          <a class="btn btn-signal" id="commit-link" href="legal/compromiso-local/compromiso_es.md" target="_blank" rel="noopener"><span data-i18n="commit.cta">Leer nuestro compromiso</span> <i class="ti ti-arrow-right"></i></a>
+          <a class="btn btn-signal" id="commit-link" href="/legal/compromiso-local/" target="_blank" rel="noopener"><span data-i18n="commit.cta">Leer nuestro compromiso</span> <i class="ti ti-arrow-right"></i></a>
           <span class="commit-note"><i class="ti ti-circle-check"></i><span data-i18n="commit.note">Solo local de arranque · aviso en cada respuesta que usa la nube</span></span>
         </div>
       </div>
@@ -590,7 +592,7 @@
       var a=document.getElementById("commit-link");if(!a)return;
       var l=(typeof localStorage!=="undefined"&&localStorage.getItem("tuialista_lang"))||"es";
       if(LANGS.indexOf(l)<0)l="es";
-      a.setAttribute("href","legal/compromiso-local/compromiso_"+l+".md");
+      a.setAttribute("href","/legal/compromiso-local/");   // la página legal sigue el idioma elegido
       // Las tarjetas «Por tarea» llevan a la guía en el idioma elegido.
       document.querySelectorAll("a[data-guide]").forEach(function(g){
         g.setAttribute("href","/guia/"+g.getAttribute("data-guide")+"/"+(l==="es"?"":l+"/"));

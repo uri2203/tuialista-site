@@ -46,75 +46,75 @@ Monthly price in USD. Remember: each has a 7-day free trial.
 
 ### Day-to-day productivity and data
 
-**Documents — $9/mo**
+**Documents — $19/mo**
 Ask in natural language about contracts, manuals, and records; it answers and cites the source.
 *For:* any professional or SMB with lots of documents. The cheapest way in.
 
-**Excel & Data — $9/mo**
+**Excel & Data — $59/mo**
 Analyze spreadsheets by talking: totals, comparisons, and findings without writing formulas.
 *For:* admins, business owners, analysts, anyone who lives in Excel.
 
-**Database — $15/mo**
+**Database — $59/mo**
 Query any database in natural language. Read-only: it never damages your data.
 *For:* businesses with a system/ERP where the info exists but nobody can pull it without a technician.
 
-**Email — $15/mo**
+**Email — $39/mo**
 Organizes, prioritizes, and drafts replies to your email on the customer's computer. Emails don't leave the computer without their permission.
 *For:* executives and teams drowning in email who wouldn't trust their inbox to a cloud service.
 
-**Minutes & Meetings — $19/mo**
+**Minutes & Meetings — $39/mo**
 Turns meetings into clear minutes and extracts tasks and agreements automatically.
 *For:* teams, boards, firms, anyone who holds meetings and loses track of the agreements.
 
 ### Finance, compliance, and contracts
 
-**Tax Compliance — $29/mo**
+**Tax Compliance — $119/mo**
 Monitors tax obligations and prepares documents, without your data leaving your computer.
 *For:* accountants, tax firms, and companies that don't want penalties for missed deadlines.
 
-**Invoices & Accounts Payable — $49/mo**
+**Invoices & Accounts Payable — $99/mo**
 Reads your invoices, extracts amounts and dates, detects duplicates, and organizes them for payment. All local.
 *For:* any company with invoice volume; the savings from caught duplicates pay the license by themselves.
 
-**Inventory — $29/mo**
+**Inventory — $79/mo**
 Analyzes your stock, predicts when to reorder, and detects shortages over your business data.
 *For:* retailers, distributors, manufacturing, restaurants.
 
-**Contracts & Renewals — $99/mo**
+**Contracts & Renewals — $129/mo**
 Extracts key terms, flags renewals, and detects risky clauses in your contracts.
-*For:* legal firms, real estate, companies with many suppliers/leases. **The highest standard commission: $23.70/month per customer.**
+*For:* legal firms, real estate, companies with many suppliers/leases. **The highest standard commission: $38.70/month per customer.**
 
-**Personal Contracts — $19/mo**
+**Personal Contracts — $29/mo**
 Reviews contracts you're about to sign and explains the problematic clauses.
 *For:* independent professionals, freelancers, anyone who signs contracts and isn't a lawyer.
 
-**Claims & Warranties — $19/mo**
+**Claims & Warranties — $29/mo**
 Detects expiring warranties and organizes claims to recover money.
 *For:* companies with equipment/machinery and organized consumers.
 
 ### Knowledge, HR, and technical
 
-**Internal Knowledge — $39/mo**
+**Internal Knowledge — $79/mo**
 Your team asks and the agent searches every company document and answers citing the source.
 *For:* mid-sized companies where "the person who knows" is a bottleneck; it turns files into answers.
 
-**Payroll & HR — $59/mo**
+**Payroll & HR — $99/mo**
 Organizes employee data, prepares reports, and monitors contract and vacation dates, without data leaving.
 *For:* HR teams handling sensitive staff data who can't upload it to the cloud.
 
-**Government Procedures — $19/mo**
+**Government Procedures — $29/mo**
 Guides you step by step through procedures and prepares the required documents.
 *For:* SMBs and individuals who lose hours deciphering official requirements.
 
-**Technical Documentation — $49/mo**
+**Technical Documentation — $89/mo**
 Generates and maintains technical documentation from your code and local files.
 *For:* development and software teams that hate documenting.
 
 ### Premium
 
-**AS/400 · IBM i — from $299/mo**
+**AS/400 · IBM i — from $349/mo**
 Query the legacy system and understand its RPG code without being an expert. The bridge from old to modern.
-*For:* banks, insurers, manufacturing, and large companies still running on AS/400. **Your best commission: from $89.70/month from a single customer.**
+*For:* banks, insurers, manufacturing, and large companies still running on AS/400. **Your best commission: from $104.70/month from a single customer.**
 
 ---
 
@@ -123,7 +123,7 @@ Query the legacy system and understand its RPG code without being an expert. The
 - **Accountant or tax firm?** → Tax Compliance + Invoices.
 - **Lawyer or real estate?** → Contracts & Renewals + Internal Knowledge.
 - **Retailer or distributor?** → Inventory + Excel + Invoices.
-- **General SMB?** → start cheap with Documents ($9) or Excel ($9); it's an easy "yes."
+- **General SMB?** → start cheap with Documents ($19) or Warranties ($29); it's an easy "yes."
 - **Large company with an old system?** → AS/400 (your biggest commission).
 - **Individual/freelancer?** → Personal Contracts, Government Procedures, Warranties.
 
@@ -141,7 +141,7 @@ This objection **is your best argument**. TuIAlista is the exact opposite of the
 > "ChatGPT is great for writing a generic email. But for it to help with **your** contracts or **your** invoices, you have to **upload them to someone else's server** — and you lose your clients' confidentiality. TuIAlista works with your real data **without taking it off your computer**, and each agent is specialized for a concrete job, not a do-everything assistant."
 
 ### "Isn't it expensive?"
-> "Agents start at **$9 a month** — less than a meal. And you only pay for the one you use. Compare it to the cost of: an invoice paid twice, a contract that renewed itself by mistake, or a whole afternoon building a report in Excel. The agent pays for itself with the first mistake it saves you. Plus you get **7 free days** to prove it with your own data before paying a cent."
+> "Agents start at **$19 a month** — less than a meal. And you only pay for the one you use. Compare it to the cost of: an invoice paid twice, a contract that renewed itself by mistake, or a whole afternoon building a report in Excel. The agent pays for itself with the first mistake it saves you. Plus you get **7 free days** to prove it with your own data before paying a cent."
 
 ### "I'm not technical, this must be complicated."
 > "You don't need to be. You talk to it in plain language, like you're talking to me, and it answers. No formulas, no code. And if something gets stuck, that's what support is for."

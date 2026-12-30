@@ -319,7 +319,7 @@
     { id:"database", name:"Base de datos", price:"$59", kw:["base de datos","sql","postgres","mysql","consultar la base"],
       does:"convierte tus preguntas en consultas de SOLO LECTURA a tu propia base de datos, sin que sepas SQL; la conexión no sale de tu red",
       reads:"tu base de datos (consultas SELECT, solo lectura)",
-      extraSetup:"además de activar tu clave en la ventana, define la variable de entorno TARGET_DB_URL con la conexión a tu base de datos (y TARGET_DB_TYPE con el motor: postgres, mysql, etc.); el manual trae el detalle exacto de cada motor.",
+      extraSetup:"además de activar tu clave, conectas tu base desde el propio agente: escribe «configurar conexión» (o pide cualquier dato y se abre sola la ventana), elige SQLite, MySQL/MariaDB o PostgreSQL (los tres vienen incluidos), pon el archivo o el servidor, usuario y contraseña y pulsa «Probar y guardar». Si algo falla, escribe «probar conexión» y el agente dice qué está mal.",
       ex:"¿cuántos clientes nuevos hubo este mes?" },
     { id:"correo", name:"Correo", price:"$39", kw:["correo","correos","email","emails","bandeja","mail"],
       does:"ordena tu bandeja de correo, te dice qué urge y te redacta respuestas, procesando todo en tu equipo",
@@ -384,7 +384,7 @@
     { id:"as400", name:"AS/400 · IBM i", price:"$349", kw:["as400","as/400","ibm i","rpg","cobol","db2","iseries"],
       does:"es el puente entre tu IBM i (AS/400) y el lenguaje natural: consulta DB2 for i en lenguaje normal (solo lectura) y explica código RPG/COBOL; todo ocurre dentro de tu red",
       reads:"tu IBM i / DB2 for i y fuentes RPG/COBOL",
-      extraSetup:"agente empresarial: además de activar tu clave en la ventana, hay que configurar la conexión ODBC a tu IBM i (DB2 for i); conviene apoyo de tu área de TI. El manual del agente detalla la conexión exacta y soporte@tuialista.com acompaña la puesta en marcha.",
+      extraSetup:"además de activar tu clave, conectas tu IBM i desde el propio agente: escribe «configurar conexión» (o pide cualquier dato y se abre sola la ventana), pon servidor, usuario y contraseña y pulsa «Probar y guardar». En la PC debe estar el driver ODBC gratuito de IBM (IBM i Access Client Solutions, 64 bits). Si algo falla, escribe «probar conexión» y el agente dice qué está mal (driver, red, contraseña o permisos).",
       ex:"consulta las ventas del último trimestre en DB2" },
   ];
 

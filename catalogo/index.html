@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Catálogo de agentes — TuIAlista</title>
+<script src="/lang.js"></script>
 <meta name="description" content="Elige tus agentes de IA local. Licencia mensual, 7 días de prueba, cancela cuando quieras.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -96,8 +97,9 @@
   </div>
 </main>
 
-<footer>&copy; <span id="y"></span> TuIAlista &middot; <a href="/soporte/">Soporte</a> &middot; <a href="/">Inicio</a></footer>
+<footer>&copy; <span id="y"></span> TuIAlista &middot; <a href="/soporte/" id="f-support">Soporte</a> &middot; <a href="/" id="f-home">Inicio</a></footer>
 
+<script src="/i18n.js"></script>
 <script src="/checkout.js"></script>
 <script>
 (function(){
@@ -114,21 +116,28 @@
   if(LANG!=="es"){
     document.documentElement.lang=LANG;
     document.getElementById("eyebrow").textContent=L({es:"EL CATÁLOGO",en:"THE CATALOG",pt:"O CATÁLOGO",fr:"LE CATALOGUE",de:"DER KATALOG",it:"IL CATALOGO"});
-    document.getElementById("title").textContent=L({es:"Elige tus agentes",en:"Choose your agents",pt:"Escolha seus agentes",fr:"Choisissez vos agents",de:"Wähle deine Agenten",it:"Scegli i tuoi agenti"});
-    document.getElementById("sub").textContent=L({es:"Licencia mensual, cada agente corre localmente en tu equipo. 7 días de prueba y cancelas cuando quieras.",en:"Monthly license, each agent runs locally on your machine. 7-day trial, cancel anytime.",pt:"Licença mensal, cada agente roda localmente na sua máquina. 7 dias de teste, cancele quando quiser.",fr:"Licence mensuelle, chaque agent s'exécute localement sur votre machine. Essai de 7 jours, annulez quand vous voulez.",de:"Monatliche Lizenz, jeder Agent läuft lokal auf deinem Gerät. 7 Tage Testphase, jederzeit kündbar.",it:"Licenza mensile, ogni agente gira localmente sul tuo dispositivo. 7 giorni di prova, annulla quando vuoi."});
+    document.getElementById("title").textContent=L({es:"Elige tus agentes",en:"Choose your agents",pt:"Escolha seus agentes",fr:"Choisissez vos agents",de:"Wählen Sie Ihre Agenten",it:"Scegli i tuoi agenti"});
+    document.getElementById("sub").textContent=L({es:"Licencia mensual, cada agente corre localmente en tu equipo. 7 días de prueba y cancelas cuando quieras.",en:"Monthly license, each agent runs locally on your machine. 7-day trial, cancel anytime.",pt:"Licença mensal, cada agente roda localmente na sua máquina. 7 dias de teste, cancele quando quiser.",fr:"Licence mensuelle, chaque agent s'exécute localement sur votre machine. Essai de 7 jours, annulez quand vous voulez.",de:"Monatliche Lizenz, jeder Agent läuft lokal auf Ihrem Gerät. 7 Tage Testphase, jederzeit kündbar.",it:"Licenza mensile, ogni agente gira localmente sul tuo dispositivo. 7 giorni di prova, annulla quando vuoi."});
     document.getElementById("t1").innerHTML='<i class="ti ti-lock"></i> '+L({es:"Solo local de arranque",en:"Local-only by default",pt:"Só local por padrão",fr:"Local uniquement par défaut",de:"Standardmäßig nur lokal",it:"Solo in locale di serie"});
     document.getElementById("t2").innerHTML='<i class="ti ti-calendar"></i> '+L({es:"7 días de prueba",en:"7-day trial",pt:"7 dias de teste",fr:"Essai de 7 jours",de:"7 Tage Testphase",it:"7 giorni di prova"});
     document.getElementById("t3").innerHTML='<i class="ti ti-ban"></i> '+L({es:"Cancela cuando quieras",en:"Cancel anytime",pt:"Cancele quando quiser",fr:"Annulez quand vous voulez",de:"Jederzeit kündbar",it:"Annulla quando vuoi"});
     document.getElementById("l-support").textContent=L({es:"Soporte",en:"Support",pt:"Suporte",fr:"Support",de:"Support",it:"Supporto"});
     document.getElementById("l-portal").textContent=L({es:"Entrar",en:"Sign in",pt:"Entrar",fr:"Se connecter",de:"Anmelden",it:"Accedi"});
+    document.getElementById("f-support").textContent=L({es:"Soporte",en:"Support",pt:"Suporte",fr:"Support",de:"Support",it:"Supporto"});
+    var ld=document.getElementById("loading"); if(ld)ld.textContent=L({es:"Cargando catálogo…",en:"Loading catalog…",pt:"Carregando catálogo…",fr:"Chargement du catalogue…",de:"Katalog wird geladen…",it:"Caricamento del catalogo…"});
+    document.getElementById("f-home").textContent=L({es:"Inicio",en:"Home",pt:"Início",fr:"Accueil",de:"Startseite",it:"Home"});
   }
   var FIN=L({es:"USD · precio final, sin cargos extra",en:"USD · final price, no extra fees",pt:"USD · preço final, sem taxas extras",fr:"USD · prix final, sans frais supplémentaires",de:"USD · Endpreis, ohne Zusatzkosten",it:"USD · prezzo finale, senza costi extra"});
   var BUY=L({es:"Suscribirme",en:"Subscribe",pt:"Assinar",fr:"S'abonner",de:"Abonnieren",it:"Abbonati"}), MO=L({es:" / mes",en:" / mo",pt:" / mês",fr:" / mois",de:" / Mon.",it:" / mese"});
   function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
   var byId={};
   var SOON=L({es:"Próximamente",en:"Coming soon",pt:"Em breve",fr:"Bientôt",de:"Demnächst",it:"Prossimamente"});
+  // El servidor manda nombre y descripción en español: aquí van en el idioma del
+  // cliente (mismas cadenas que la portada, i18n.js).
+  function nombre(a){return window.tuiaAgentText?tuiaAgentText(a.id,"name",a.name):a.name;}
+  function descr(a){return window.tuiaAgentText?tuiaAgentText(a.id,"desc",a.description):a.description;}
   function cardHTML(a,soon){
-    byId[a.id]={name:a.name,price:a.price_usd};
+    byId[a.id]={name:nombre(a),price:a.price_usd};
     var icon=ICON[a.id]||"robot";
     var foot = soon
       ? '<div class="soon-badge"><i class="ti ti-clock"></i> '+SOON+'</div>'
@@ -136,8 +145,8 @@
         '<button class="buy" data-agent="'+esc(a.id)+'"><i class="ti ti-arrow-right"></i> '+BUY+'</button>';
     return '<div class="card'+(soon?' is-soon':'')+'">'+
       '<div class="ico"><i class="ti ti-'+icon+'"></i></div>'+
-      '<h3>'+esc(a.name)+'</h3>'+
-      '<p>'+esc(a.description||"")+'</p>'+foot+'</div>';
+      '<h3>'+esc(nombre(a))+'</h3>'+
+      '<p>'+esc(descr(a)||"")+'</p>'+foot+'</div>';
   }
   function render(list,coming){
     var grid=document.getElementById("grid");

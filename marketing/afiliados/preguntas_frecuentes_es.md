@@ -9,7 +9,7 @@ Dos bloques: primero las dudas **tuyas como afiliado**, después las preguntas q
 ### Sobre el dinero
 
 **¿Cuánto gano por cada cliente?**
-El **30% del precio del agente, cada mes** que tu cliente siga pagando. Ejemplo: si refieres el agente de Contratos ($99/mes), ganas **$29.70 cada mes** mientras siga activo.
+El **30% del precio del agente, cada mes** que tu cliente siga pagando. Ejemplo: si refieres el agente de Contratos ($129/mes), ganas **$38.70 cada mes** mientras siga activo. El 30% se calcula sobre lo cobrado sin el impuesto que ya viene incluido en el precio (IVA, VAT…); donde no hay impuesto, es el precio completo.
 
 **¿La comisión es una sola vez o se repite?**
 Se **repite cada mes**. No es un bono de bienvenida: mientras tu cliente pague, tú cobras. Un cliente de 12 meses te paga 12 veces.
@@ -44,7 +44,7 @@ Dejas de cobrar por él a partir de esa cancelación, pero **conservas todo lo q
 Tu comisión se calcula sobre **lo que el cliente paga**. Usa siempre el mismo enlace: sirve para todos los agentes.
 
 **¿Puedo referir empresas grandes?**
-**Sí, y es tu mejor negocio.** El agente Premium **AS/400 (desde $299/mes)** está pensado para grandes empresas, y tu comisión escala con el precio (**desde $89.70/mes** por un solo cliente).
+**Sí, y es tu mejor negocio.** El agente Premium **AS/400 (desde $349/mes)** está pensado para grandes empresas, y tu comisión escala con el precio (**desde $104.70/mes** por un solo cliente).
 
 **¿Puedo referir a mi propia empresa o a mí mismo?**
 Consúltalo con nosotros antes; las reglas de autorreferido pueden variar. El programa está diseñado para que traigas clientes nuevos.
@@ -79,7 +79,7 @@ De arranque, no. TuIAlista empieza en **modo solo local**: todo se procesa en tu
 Para que ChatGPT te ayude con *tus* contratos o facturas, tienes que **subirlos a un servidor ajeno** y pierdes la confidencialidad. TuIAlista trabaja con tus datos reales **sin sacarlos de tu equipo**, y cada agente está especializado en un trabajo concreto.
 
 **¿Cuánto cuesta?**
-Los agentes van **desde $9 al mes**. Pagas **solo por los que usas** y cancelas cuando quieras. Cada uno se paga solo con el primer error o la primera hora de trabajo que te ahorra.
+Los agentes van **desde $19 al mes**. Pagas **solo por los que usas** y cancelas cuando quieras. Cada uno se paga solo con el primer error o la primera hora de trabajo que te ahorra.
 
 **¿Tengo que pagar por todo el catálogo?**
 No. Eliges los agentes que necesitas y pagas únicamente por esos.
